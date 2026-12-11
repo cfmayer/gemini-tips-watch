@@ -1,0 +1,206 @@
+{
+ "Antigravity": [
+  {
+   "name": "Agents & /swarm",
+   "keywords": [
+    "swarm"
+   ]
+  },
+  {
+   "name": "Remote agents",
+   "keywords": [
+    "remote"
+   ]
+  },
+  {
+   "name": "Commands & CLI",
+   "keywords": [
+    "/rewind",
+    "/btw",
+    "cli"
+   ]
+  },
+  {
+   "name": "Settings & visibility",
+   "keywords": [
+    "context window",
+    "quota",
+    "setting"
+   ]
+  },
+  {
+   "name": "Web debugging",
+   "keywords": [
+    "chrome",
+    "devtools"
+   ]
+  },
+  {
+   "name": "Skills & plugins",
+   "keywords": [
+    "skill",
+    "plugin"
+   ]
+  },
+  {
+   "name": "Releases & changelog",
+   "keywords": [
+    "release",
+    "changelog"
+   ]
+  }
+ ],
+ "Gemini API & AI Studio": [
+  {
+   "name": "System instructions & agents",
+   "keywords": []
+  },
+  {
+   "name": "Caching & cost",
+   "keywords": [
+    "cache",
+    "caching",
+    "cost",
+    "quota",
+    "spend"
+   ]
+  },
+  {
+   "name": "Decisions API",
+   "keywords": [
+    "decision"
+   ]
+  },
+  {
+   "name": "Audio & transcription",
+   "keywords": [
+    "transcribe",
+    "transcription",
+    "audio"
+   ]
+  },
+  {
+   "name": "Plans & third-party agents",
+   "keywords": []
+  },
+  {
+   "name": "Managed Agents",
+   "keywords": [
+    "managed agents"
+   ]
+  }
+ ],
+ "Nano Banana 3 & images": [
+  {
+   "name": "Image generation API",
+   "keywords": [
+    "nano banana",
+    "image_size"
+   ]
+  },
+  {
+   "name": "Editing & layers",
+   "keywords": [
+    "mask",
+    "layer",
+    "edit"
+   ]
+  },
+  {
+   "name": "Vision & perception",
+   "keywords": [
+    "segmentation",
+    "depth"
+   ]
+  },
+  {
+   "name": "In Antigravity & Workspace",
+   "keywords": []
+  }
+ ],
+ "Gemini app": [
+  {
+   "name": "Image styles & editing",
+   "keywords": []
+  }
+ ],
+ "Gemini Notebook (NotebookLM)": [
+  {
+   "name": "Chat & sources",
+   "keywords": []
+  },
+  {
+   "name": "Studio outputs",
+   "keywords": []
+  }
+ ],
+ "Gemini in Workspace": [
+  {
+   "name": "Gemini agent & minis",
+   "keywords": []
+  },
+  {
+   "name": "Gmail, Docs & Sheets",
+   "keywords": []
+  },
+  {
+   "name": "Meet & recaps",
+   "keywords": []
+  },
+  {
+   "name": "Gems & everyday workflows",
+   "keywords": []
+  }
+ ],
+ "ADK & Google Cloud": [
+  {
+   "name": "Decision models in ADK",
+   "keywords": [
+    "classifier",
+    "decision model"
+   ]
+  },
+  {
+   "name": "Evals & agent loops",
+   "keywords": [
+    "eval",
+    "loop",
+    "harness"
+   ]
+  },
+  {
+   "name": "Architecture",
+   "keywords": []
+  },
+  {
+   "name": "Security & monitoring",
+   "keywords": []
+  },
+  {
+   "name": "Firebase & app stacks",
+   "keywords": [
+    "firebase"
+   ]
+  }
+ ],
+ "Prompting & workflows": [
+  {
+   "name": "Evaluating outputs",
+   "keywords": []
+  },
+  {
+   "name": "Design & frontend",
+   "keywords": []
+  },
+  {
+   "name": "Agent harness design",
+   "keywords": [
+    "harness"
+   ]
+  },
+  {
+   "name": "Showcases",
+   "keywords": []
+  }
+ ]
+}
