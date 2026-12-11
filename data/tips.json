@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-11T16:19:51-07:00",
+ "last_run": "2026-12-11T16:27:53-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -39,6 +39,15 @@
    "tips_added": 86,
    "sources_added": 60,
    "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11",
+   "window": "2026-12-04/2026-12-11",
+   "tips_added": 21,
+   "sources_added": 0,
+   "source_summaries_updated": 29,
+   "note": "video summaries merged"
   }
  ],
  "tips": [
@@ -65,8 +74,8 @@
    "date": "2026-12-07",
    "topic": "Antigravity",
    "subcategory": "Settings & visibility",
-   "title": "Turn on context window visibility",
-   "tip": "Under Settings > Appearance > Advanced Settings you can turn on context window visibility to see how full your context window is, and click for a full breakdown.",
+   "title": "Turn on the context and quota indicator",
+   "tip": "Under Settings > Appearance > Advanced Settings, turn on the \"Context and quota indicator\" (off by default) to see how full your context window is. Click the small pie-chart indicator left of the send button for a breakdown: context window used, instructions and tools, conversation and free space, plus the 5-hour and weekly model quota remaining.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/antigravity/status/2130104762607484967",
@@ -92,22 +101,6 @@
    "edition": "2026-12-11"
   },
   {
-   "id": "x-2129716094382608864",
-   "posted_at": "2026-12-06T23:14:19Z",
-   "author": "kevinhou22",
-   "date": "2026-12-06",
-   "topic": "Antigravity",
-   "subcategory": "Settings & visibility",
-   "title": "Watch your quota with the new quota visualization",
-   "tip": "Antigravity now has quota visualization, shown in a short clip from the Antigravity product lead.",
-   "source_type": "post",
-   "tags": [],
-   "source_url": "https://x.com/kevinhou22/status/2129716094382608864",
-   "source_id": "x-2130104762607484967",
-   "added_at": "2026-12-11T16:19:51-07:00",
-   "edition": "2026-12-11"
-  },
-  {
    "id": "x-2131184327035658541",
    "posted_at": "2026-12-11T00:28:33Z",
    "author": "antigravity",
@@ -115,7 +108,7 @@
    "topic": "Antigravity",
    "subcategory": "Commands & CLI",
    "title": "Roll back experiments with /rewind",
-   "tip": "In the Antigravity app or CLI, use /rewind to roll back experiments. The example in the video is building a 3D Pop-Out Poster Studio from a flat poster that Nano Banana 3 splits into editable background, subject and text layers.",
+   "tip": "In the Antigravity app or CLI, /rewind reverts the conversation and project files to an earlier clean state after a failed experiment. The example is building a 3D Pop-Out Poster Studio from a flat poster that Nano Banana 3 splits into editable background, subject and text layers.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/antigravity/status/2131184327035658541",
@@ -131,7 +124,7 @@
    "topic": "Antigravity",
    "subcategory": "Commands & CLI",
    "title": "Draft swaps off-thread with /btw",
-   "tip": "In the Antigravity app or CLI, /btw lets you draft swaps off-thread. It is shown alongside /rewind in the Pop-Out Poster Studio example.",
+   "tip": "In the Antigravity app or CLI, /btw drafts an aside prompt without disrupting the main thread, and /copy btw copies it to the clipboard. It is shown alongside /rewind in the Pop-Out Poster Studio example.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/antigravity/status/2131184327035658541",
@@ -291,7 +284,7 @@
    "topic": "Gemini API & AI Studio",
    "subcategory": "System instructions & agents",
    "title": "Change instructions mid-conversation with a system_input step",
-   "tip": "The Gemini API now has mid-conversation system instructions: a new system_input step lets you change instructions or add and remove tools at any turn while earlier turns stay cached. It is in preview on Gemini 4 Carbon, Neon and Hydrogen.",
+   "tip": "The Gemini API now has mid-conversation system instructions: a new system_input step, inserted right before a user turn, lets you change instructions or add and remove tools at any turn while earlier turns stay cached. It is in preview on Gemini 4 Carbon, Neon and Hydrogen.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/_philschmid/status/2128766079128473762",
@@ -307,7 +300,7 @@
    "topic": "Gemini API & AI Studio",
    "subcategory": "System instructions & agents",
    "title": "Use system_input to steer agents and swap tools mid-session",
-   "tip": "Mid-conversation system instructions let you steer agents mid-session with system-instruction authority (for example plan, then build), add tools on demand like newly added MCP servers, unlock tools after a user signs in (such as write email), remove a tool during an outage and add it back, and apply limits found mid-session.",
+   "tip": "Mid-conversation system instructions let you steer agents mid-session with system-instruction authority (for example plan, then build), add tools on demand like newly added MCP servers, unlock tools after a user signs in (such as write email), remove a tool during an outage and add it back, and apply limits found mid-session. In the Interactions API, pass added_tools and removed_tools inside system_input to grant or restrict tools mid-session in long agent loops.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/_philschmid/status/2128766079128473762",
@@ -961,7 +954,7 @@
    "topic": "Gemini Notebook (NotebookLM)",
    "subcategory": "Studio outputs",
    "title": "Turn notes into revisable comics",
-   "tip": "In Gemini Notebook (formerly NotebookLM), Nano Banana 3 turns your notes and ideas into revisable multi-panel comics. You can customize the visual style, language, format and length. Comics are now rolled out to all users on web.",
+   "tip": "In Gemini Notebook (formerly NotebookLM), click \"Comic\" to turn a topic into an educational comic strip: Nano Banana 3 turns your notes and ideas into revisable multi-panel comics, and you can customize the visual style, language, format and length. A specific prompt steers the story, for example \"Summarize Act I of Macbeth highlighting key characters and plot points\".",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/Gemini_Notebook/status/2130352308068524537",
@@ -980,7 +973,7 @@
    "topic": "Gemini Notebook (NotebookLM)",
    "subcategory": "Chat & sources",
    "title": "Switch web search on or off in Notebook chat",
-   "tip": "In Gemini Notebook chat you can keep web search on for extra context from the web, or switch it off any time to stick to just your sources. It is available for everyone.",
+   "tip": "In Gemini Notebook chat, the \"Web\" toggle in the chat input decides the scope: off means your sources only, on means your sources plus the web. Turn Web on when your sources lack the answer; it can search and import external reports into your sources. It is available for everyone.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/Gemini_Notebook/status/2131519782327644372",
@@ -1031,7 +1024,7 @@
    "topic": "Gemini in Workspace",
    "subcategory": "Meet & recaps",
    "title": "Get a video recap of a recorded meeting",
-   "tip": "Google Meet now makes video recaps of recorded meetings that capture the details, decisions and action items in a short video, so you can catch up without rewatching the whole recording.",
+   "tip": "Google Meet now makes video recaps of recorded meetings that capture the details, decisions and action items in a short video. To watch one, open the auto-generated meeting summary email in Gmail and click \"Watch video recap\".",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/GoogleWorkspace/status/2131029963365060823",
@@ -1050,7 +1043,7 @@
    "topic": "Gemini in Workspace",
    "subcategory": "Gmail, Docs & Sheets",
    "title": "Open HTML files from Drive directly in Google Sites",
-   "tip": "HTML files in Google Drive now open directly in Google Sites without converting the file or losing formatting; edit, publish and share.",
+   "tip": "HTML files in Google Drive now open directly in Google Sites without converting the file or losing formatting; edit, publish and share. In Google Sites, use the right sidebar > Insert > Drive and pick the HTML file; it renders interactively in the page.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/Saboo_Shubham_/status/2131457322757357616",
@@ -1105,7 +1098,7 @@
    "topic": "Gemini in Workspace",
    "subcategory": "Gems & everyday workflows",
    "title": "Get a daily brief of overnight updates",
-   "tip": "Gemini can bring overnight updates from Gmail, Chat and Drive into a daily brief, so you spend less time catching up.",
+   "tip": "Gemini can bring overnight updates from Gmail, Chat and Drive into a daily brief, so you spend less time catching up. Connect Gmail, Docs and Drive to Gemini so it can pull context into one brief.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/GoogleWorkspace/status/2130392819688751446",
@@ -1322,7 +1315,7 @@
    "topic": "ADK & Google Cloud",
    "subcategory": "Evals & agent loops",
    "title": "Test ADK agents in CI/CD with pytest",
-   "tip": "With the Agent Development Kit you can build, test and automate custom evaluations for your agents: define success metrics and integrate agent tests directly into your CI/CD pipelines with pytest.",
+   "tip": "With the Agent Development Kit you can build, test and automate custom evaluations for your agents in four steps: define what to evaluate, set up comparators or checkers against reference requirements, build a custom metric, and run it automatically with pytest in your CI/CD pipelines.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/GoogleCloudTech/status/2131525760376512527",
@@ -1457,7 +1450,7 @@
    "topic": "ADK & Google Cloud",
    "subcategory": "Architecture",
    "title": "Choose between a single agent, an agent team or a graph workflow",
-   "tip": "Pick the agent architecture that best fits your use case, whether a single agent, agent teams or graph workflows, to maximize reliability and flexibility.",
+   "tip": "Pick the agent architecture by how much flexibility versus structure you need: a single agent, an agent team with a coordinator, or a graph workflow that connects steps in order, to maximize reliability and flexibility.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/GoogleCloudTech/status/2128878277624287385",
@@ -1495,7 +1488,7 @@
    "topic": "ADK & Google Cloud",
    "subcategory": "Firebase & app stacks",
    "title": "Secure Gemini API calls from Android with App Check",
-   "tip": "When building apps with coding agents, create native Android features with Firebase AI Logic while keeping Gemini Developer API calls secured with App Check attestation.",
+   "tip": "When building apps with coding agents, create native Android features with Firebase AI Logic while keeping Gemini Developer API calls secured with App Check attestation. When you have an agent implement Firebase AI Logic, also tell it to set up Firebase App Check with a debug provider for local development.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/Firebase/status/2130003939114332364",
@@ -1511,7 +1504,7 @@
    "topic": "ADK & Google Cloud",
    "subcategory": "Firebase & app stacks",
    "title": "Gear up coding agents to work with Firebase",
-   "tip": "Firebase's new Agentic Firebase series shows how to gear up coding agents like Antigravity, Claude and Codex to work with Firebase and take an app from vibe coded to fully deployed on Firebase and Google Cloud.",
+   "tip": "Instead of asking a coding agent to build things like offline sync or A/B testing from scratch, give it Firebase Agent Plugins, Skills and MCP servers so it uses existing Firebase services such as Firestore, Analytics and Remote Config. Firebase's Agentic Firebase series shows how to gear up coding agents like Antigravity, Claude and Codex and take an app from vibe coded to fully deployed on Firebase and Google Cloud.",
    "source_type": "post",
    "tags": [],
    "source_url": "https://x.com/Firebase/status/2131473179398820174",
@@ -1570,6 +1563,405 @@
    ],
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2128950191965266342-v011",
+   "posted_at": "2026-12-04T20:30:54Z",
+   "author": "antigravity",
+   "date": "2026-12-04",
+   "topic": "Antigravity",
+   "subcategory": "Web debugging",
+   "title": "Install Modern Web Guidance and Chrome DevTools for agents",
+   "tip": "Install \"Modern Web Guidance\" and \"Chrome DevTools for agents\" from Antigravity's Customizations menu (the CLI shown is npx modern-web-guidance@latest install) so the agent can analyze and test performance fixes.",
+   "source_type": "video",
+   "video_timestamp": "0:11",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2128950191965266342",
+   "source_id": "x-2128950191965266342",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131184327035658541-v018",
+   "posted_at": "2026-12-11T00:28:33Z",
+   "author": "antigravity",
+   "date": "2026-12-10",
+   "topic": "Antigravity",
+   "subcategory": "Commands & CLI",
+   "title": "Check the generated app with npm test",
+   "tip": "In the Antigravity CLI, run npm test to check that the generated app builds and passes its tests.",
+   "source_type": "video",
+   "video_timestamp": "0:18",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2131184327035658541",
+   "source_id": "x-2131184327035658541",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130793188353085868-v009",
+   "posted_at": "2026-12-09T22:34:18Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-09",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Plans & third-party agents",
+   "title": "Connect your Ultra plan from inside OpenCode with /connect",
+   "tip": "In the OpenCode terminal agent, type /connect to start linking a Google AI Ultra plan. Pick \"Google AI Ultra plan\" in the \"Connect Google\" menu and sign in through the browser (the alternative shown is \"Gemini API key\"), then choose a Gemini model from \"Select model\".",
+   "source_type": "video",
+   "video_timestamp": "0:09",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2130793188353085868",
+   "source_id": "x-2130793188353085868",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130408817766944946-v002",
+   "posted_at": "2026-12-08T21:06:57Z",
+   "author": "GeminiApp",
+   "date": "2026-12-08",
+   "topic": "Gemini app",
+   "subcategory": "Image styles & editing",
+   "title": "Apply a named style with @StyleName",
+   "tip": "Prompt \"Restyle this [image] in @StyleName\" (for example @Bloom, @Cyanotype or @Depth Map) to apply a named style to an uploaded image.",
+   "source_type": "video",
+   "video_timestamp": "0:02",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GeminiApp/status/2130408817766944946",
+   "source_id": "x-2130408817766944946",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130350485001437670-v007",
+   "posted_at": "2026-12-08T17:15:10Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Generate a product shot with \"Edit image with Gemini\"",
+   "tip": "Type a prompt in \"Edit image with Gemini\" to generate a product shot, for example \"create a professional product shot with my matcha\".",
+   "source_type": "video",
+   "video_timestamp": "0:07",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130350485001437670",
+   "source_id": "x-2130350485001437670",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130350485001437670-v018",
+   "posted_at": "2026-12-08T17:15:10Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Change one element with Replace",
+   "tip": "Select one element of the image (for example \"Left eye\") and use Replace with a new prompt to change only that part.",
+   "source_type": "video",
+   "video_timestamp": "0:18",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130350485001437670",
+   "source_id": "x-2130350485001437670",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130350485001437670-v032",
+   "posted_at": "2026-12-08T17:15:10Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Make an invitation with a Style",
+   "tip": "Make an invitation by describing the event and picking a Style.",
+   "source_type": "video",
+   "video_timestamp": "0:32",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130350485001437670",
+   "source_id": "x-2130350485001437670",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130350485001437670-v053",
+   "posted_at": "2026-12-08T17:15:10Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Recolor an image in Google Slides",
+   "tip": "In Google Slides, use \"Edit image with Gemini\" to recolor an image, for example \"Change the color scheme to neon yellow and blue\".",
+   "source_type": "video",
+   "video_timestamp": "0:53",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130350485001437670",
+   "source_id": "x-2130350485001437670",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130328927348433040-v024",
+   "posted_at": "2026-12-08T15:49:30Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gems & everyday workflows",
+   "title": "Have Gemini write a script that reacts to your calendar",
+   "tip": "Paste detailed instructions plus API variables into Gemini chat and ask it to write the script. The prompt shown: \"Build me a program that scans my calendar at 6:30am through an API connection... Have the program output the text 'canceled' if the meeting is canceled.\", followed by \"Once it outputs this, turn off the alarm\".",
+   "source_type": "video",
+   "video_timestamp": "0:24",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130328927348433040",
+   "source_id": "x-2130328927348433040",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130392819688751446-v030",
+   "posted_at": "2026-12-08T20:03:23Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gems & everyday workflows",
+   "title": "Build a skill for your own writing voice",
+   "tip": "Prompt: \"If you don't know my voice, study my recent emails first and compose a skill with rules, how I communicate in chats and email. Evaluate in a loop and don't stop until the work is done. Do this in parallel.\"",
+   "source_type": "video",
+   "video_timestamp": "0:30",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130392819688751446",
+   "source_id": "x-2130392819688751446",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130392819688751446-v050",
+   "posted_at": "2026-12-08T20:03:23Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-08",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gems & everyday workflows",
+   "title": "Save a refined prompt and schedule it",
+   "tip": "Save a refined prompt and schedule it, for example \"Please save and schedule this for 9 am every weekday.\"",
+   "source_type": "video",
+   "video_timestamp": "0:50",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130392819688751446",
+   "source_id": "x-2130392819688751446",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130672680235942376-v012",
+   "posted_at": "2026-12-09T14:35:27Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-09",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Ask the Gemini agent to schedule a meeting in plain language",
+   "tip": "Ask in plain language, for example \"Schedule a 30-min RFP final review with the team for tomorrow morning\". The agent checks calendars, drafts the proposal, and asks you to Allow, Always allow in this space, or Deny.",
+   "source_type": "video",
+   "video_timestamp": "0:12",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130672680235942376",
+   "source_id": "x-2130672680235942376",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130686732257448259-v036",
+   "posted_at": "2026-12-09T15:31:17Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-09",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Build a writing-style skill with parallel sub-agents",
+   "tip": "Prompt: \"Build a /peter-voice skill for my writing style by spinning up sub-agents to read my X, newsletter, and YouTube in parallel.\" Then invoke it, for example \"peter-voice write an example podcast guest pitch\".",
+   "source_type": "video",
+   "video_timestamp": "0:36",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130686732257448259",
+   "source_id": "x-2130686732257448259",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130686732257448259-v059",
+   "posted_at": "2026-12-09T15:31:17Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-09",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Pick a model per agent task, or leave it on Auto",
+   "tip": "Pick a model per agent task from the model dropdown, or choose \"Auto\" so Gemini chooses the model.",
+   "source_type": "video",
+   "video_timestamp": "0:59",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2130686732257448259",
+   "source_id": "x-2130686732257448259",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130003939114332364-v130",
+   "posted_at": "2026-12-07T18:18:07Z",
+   "author": "Firebase",
+   "date": "2026-12-07",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Install the Firebase Agent Plugin in your coding agent",
+   "tip": "Install the Firebase Agent Plugin in your coding agent so it has the docs and skills to implement Firebase resources safely.",
+   "source_type": "video",
+   "video_timestamp": "1:30",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130003939114332364",
+   "source_id": "x-2130003939114332364",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130003939114332364-v528",
+   "posted_at": "2026-12-07T18:18:07Z",
+   "author": "Firebase",
+   "date": "2026-12-07",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Register the agent's App Check debug token in the console",
+   "tip": "Register the agent-generated App Check debug token in Firebase Console > App Check > Manage debug tokens.",
+   "source_type": "video",
+   "video_timestamp": "5:28",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130003939114332364",
+   "source_id": "x-2130003939114332364",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130383851406987624-v135",
+   "posted_at": "2026-12-08T19:27:45Z",
+   "author": "Firebase",
+   "date": "2026-12-08",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Set up Crashlytics for web, by CLI or by agent",
+   "tip": "For Crashlytics for web, run firebase crashlytics:setup, or have your agent do it after running npx skills add firebase/agent-skills.",
+   "source_type": "video",
+   "video_timestamp": "1:35",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130383851406987624",
+   "source_id": "x-2130383851406987624",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130383851406987624-v315",
+   "posted_at": "2026-12-08T19:27:45Z",
+   "author": "Firebase",
+   "date": "2026-12-08",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Ask the agent to instrument Analytics",
+   "tip": "Use agent skills for Analytics, with a prompt such as \"Help me instrument my app to log screenviews using Google Analytics for Firebase.\"",
+   "source_type": "video",
+   "video_timestamp": "3:15",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130383851406987624",
+   "source_id": "x-2130383851406987624",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130383851406987624-v333",
+   "posted_at": "2026-12-08T19:27:45Z",
+   "author": "Firebase",
+   "date": "2026-12-08",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Start a Firebase project with an AI coding agent",
+   "tip": "In the Firebase console, \"Start with an AI coding agent\" gives CLI commands (for example npx skills add firebase/agent-skills --agent=antigravity) and a prefilled prompt with your project and app IDs.",
+   "source_type": "video",
+   "video_timestamp": "3:33",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130383851406987624",
+   "source_id": "x-2130383851406987624",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130383851406987624-v408",
+   "posted_at": "2026-12-08T19:27:45Z",
+   "author": "Firebase",
+   "date": "2026-12-08",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Implicit caching is on by default, and documents can be inputs",
+   "tip": "With the new Gemini models in Firebase AI Logic, implicit context caching is on by default, and you can upload .docx, .pptx, .xlsx, .odt and .pdf files as document inputs.",
+   "source_type": "video",
+   "video_timestamp": "4:08",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130383851406987624",
+   "source_id": "x-2130383851406987624",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2130383851406987624-v528",
+   "posted_at": "2026-12-08T19:27:45Z",
+   "author": "Firebase",
+   "date": "2026-12-08",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Preview a Firestore database with firebase deploy --dry-run",
+   "tip": "firebase deploy --dry-run (CLI v15.37.0 or later) reports which Firestore database would be created without deploying.",
+   "source_type": "video",
+   "video_timestamp": "5:28",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2130383851406987624",
+   "source_id": "x-2130383851406987624",
+   "added_at": "2026-12-11T16:27:53-07:00",
+   "edition": "2026-12-11"
   }
  ],
  "sources": [
@@ -1584,7 +1976,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Web performance in Antigravity with Modern Web Guidance and Chrome DevTools for agents: installing them, then having the agent trace and optimize until Core Web Vitals are in the Good range."
   },
   {
    "type": "video",
@@ -1597,7 +1990,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "The context and quota indicator in Antigravity: where to turn it on and the breakdown it shows when clicked."
   },
   {
    "type": "video",
@@ -1610,7 +2004,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "The Antigravity CLI builds a 3D Pop-Out Poster Studio with Nano Banana 3, showing npm test, /rewind and /btw along the way."
   },
   {
    "type": "post",
@@ -1693,7 +2088,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Mid-conversation system instructions in the Gemini API (Interactions API): inserting a system_input step before a user turn, and adding or removing tools with added_tools and removed_tools."
   },
   {
    "type": "post",
@@ -1756,7 +2152,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Walkthrough of connecting a Google AI Ultra plan inside a third-party coding agent (OpenCode): /connect, pick \"Google AI Ultra plan\", sign in, then choose a Gemini model."
   },
   {
    "type": "article",
@@ -1779,7 +2176,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Showcase of the Gemini Decisions API with Gemini Decision 1. No practical tips beyond the post."
   },
   {
    "type": "video",
@@ -1792,7 +2190,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Live transcription demo of Gemini Transcribe Live 1 extracting call codes from a customer-service call. No practical tips beyond the post."
   },
   {
    "type": "video",
@@ -1805,7 +2204,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Showcase of Gemini Transcribe 1, which separates up to 8 speakers. No practical tips beyond the post."
   },
   {
    "type": "post",
@@ -1838,7 +2238,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Nano Banana 3 image editing in Workspace: generating product shots, replacing one selected element, making invitations with a Style, and recoloring an image in Google Slides."
   },
   {
    "type": "post",
@@ -1881,7 +2282,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Demo of Nano Banana 3 alpha-matting a dog across frames of a clip and compositing it onto new backgrounds. The technique is described in the post."
   },
   {
    "type": "post",
@@ -1914,7 +2316,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Artist-created styles in Gemini: a demo of applying a named style to an uploaded image with a \"Restyle this [image] in @StyleName\" prompt."
   },
   {
    "type": "video",
@@ -1927,7 +2330,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "The Comic feature in Gemini Notebook: click Comic and steer the story with a specific prompt."
   },
   {
    "type": "video",
@@ -1940,7 +2344,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "The Web toggle in Gemini Notebook chat: off keeps to your sources, on adds the web and can import external reports."
   },
   {
    "type": "post",
@@ -1973,7 +2378,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Video recaps of missed meetings: open the meeting summary email in Gmail and click \"Watch video recap\"."
   },
   {
    "type": "video",
@@ -1986,7 +2392,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Shows embedding an interactive HTML file from Google Drive into Google Sites through the Insert > Drive menu."
   },
   {
    "type": "video",
@@ -1999,7 +2406,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Short AI Boost Bites intro about building a due-diligence agent with custom Gems. No practical tips beyond the post."
   },
   {
    "type": "video",
@@ -2012,7 +2420,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Short customer story from the AI Boost Bites series: using Gemini to stress-test ideas and turn briefs into tasks. No practical tips beyond the post."
   },
   {
    "type": "video",
@@ -2025,7 +2434,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Building a reusable skill for your own writing voice in Gemini, connecting Gmail, Docs and Drive, and saving and scheduling the prompt."
   },
   {
    "type": "video",
@@ -2038,7 +2448,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "The Gemini agent schedules a meeting from a plain-language request, checks calendars, drafts the proposal and asks for permission."
   },
   {
    "type": "thread",
@@ -2061,7 +2472,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "An always-on Gemini agent with a cloud brain that keeps state across platforms. No practical tips beyond the post."
   },
   {
    "type": "article",
@@ -2094,7 +2506,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Building a custom evaluator for ADK agents in four steps and running it automatically with pytest in CI/CD."
   },
   {
    "type": "post",
@@ -2137,7 +2550,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Annie Wang on choosing between a single agent, an agent team with a coordinator, and a graph workflow."
   },
   {
    "type": "post",
@@ -2160,7 +2574,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Firebase Agent Plugin and Antigravity build an Android app with Firebase AI Logic and App Check: installing the plugin, a setup prompt, and registering the App Check debug token in the console."
   },
   {
    "type": "video",
@@ -2173,7 +2588,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Overview of Agentic Firebase: giving coding agents Firebase Agent Plugins, Skills and MCP servers so they use existing Firebase services."
   },
   {
    "type": "video",
@@ -2186,7 +2602,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Firebase's November release notes: Crashlytics for web setup, Analytics agent skills, agent-assisted onboarding in the console, new Gemini models in AI Logic, and firebase deploy --dry-run."
   },
   {
    "type": "post",
@@ -2221,7 +2638,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Seven demos built with Gemini 4 Neon, including a 3D ski sim, Rube Goldberg physics, Blender through an MCP server, Sheets formulas for image processing, finding B-roll in video archives and JavaScript web art. Showcase only."
   },
   {
    "type": "video",
@@ -2236,7 +2654,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "Gemini for business: building a writing-style skill with parallel sub-agents, choosing a model per agent task or Auto, and the connectors shown."
   },
   {
    "type": "video",
@@ -2251,7 +2670,8 @@
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
-   "summary_status": "coming"
+   "summary_status": "done",
+   "summary": "A creator has Gemini write a smart-alarm program that scans her calendar and turns the alarm off when a meeting is canceled."
   },
   {
    "type": "video",
@@ -2262,12 +2682,13 @@
    "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
    "author": "_philschmid",
    "posted_in": "https://x.com/_philschmid/status/2130539342699667668",
-   "summary_status": "coming",
+   "summary_status": "skipped",
    "date": "2026-12-08",
    "duration_s": 959,
    "has_local_copy": true,
    "added_at": "2026-12-11T16:19:51-07:00",
-   "edition": "2026-12-11"
+   "edition": "2026-12-11",
+   "summary": "Philipp Schmid's AI Engineer Code talk on simplifying agent harnesses; general agent-harness material rather than Gemini-specific."
   }
  ],
  "schema_version": 2
