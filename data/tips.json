@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-11T16:27:53-07:00",
+ "last_run": "2026-12-13T05:02:04-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -48,6 +48,14 @@
    "sources_added": 0,
    "source_summaries_updated": 29,
    "note": "video summaries merged"
+  },
+  {
+   "at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13",
+   "window": "2026-12-12/2026-12-13",
+   "tips_added": 12,
+   "sources_added": 4,
+   "source_summaries_updated": 0
   }
  ],
  "tips": [
@@ -1962,6 +1970,231 @@
    "source_id": "x-2130383851406987624",
    "added_at": "2026-12-11T16:27:53-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131886820069662938",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Use Memory Bank when user facts change",
+   "tip": "Tell an agent you moved from New York to San Francisco, then ask where you live: vector RAG returns both cities, while Memory Bank in Gemini returns only the current one because it updates facts for you in the background.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2131886820069662938",
+   "source_id": "x-2131886820069662938",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8-v0612",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Let Memory Bank distill memory asynchronously",
+   "tip": "Vertex AI Memory Bank runs in the background so it doesn't block the agent's main loop, and handles entity extraction, deduplication and conflict resolution for you. In the Scribant agent it injects about 24 tokens of distilled memory instead of roughly 1,400 raw RAG tokens.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8&t=372s",
+   "source_id": "yt-RvJ6UpR2oj8",
+   "video_timestamp": "6:12",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8-v0716",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Be selective about what gets memorized",
+   "tip": "Ingest dialogue turns and thought summaries into long-term memory, but keep temporary items such as tasks and calendar events out. For live speech, ingest once a thought is finished rather than on every partial audio tick.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8&t=436s",
+   "source_id": "yt-RvJ6UpR2oj8",
+   "video_timestamp": "7:16",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8-v0740",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Retrieve memories with targeted queries",
+   "tip": "Instead of sending the whole rambling transcript as the memory search, detect a memory-recall intent and search with a targeted snippet. Hook the retrieval callback only into the sub-agents that need it (here the intent classifier and live summarizer) with a consistent user scope.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8&t=460s",
+   "source_id": "yt-RvJ6UpR2oj8",
+   "video_timestamp": "7:40",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8-v0906",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Feed the classifier a rolling ~40-word window",
+   "tip": "Cap the verbatim speech sent to the intent classifier at the most recent ~40 words and keep longer context in a continuous live summary. In the ADK pipeline this cut classifier tokens by 86%, and the rolling summary condensed about 200 spoken words into 92 tokens.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8&t=546s",
+   "source_id": "yt-RvJ6UpR2oj8",
+   "video_timestamp": "9:06",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8-v1030",
+   "posted_at": "2026-12-12T23:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Prune context the agent no longer needs",
+   "tip": "Use rule-based compaction to drop details the agent won't need again, such as the intermediate outputs of tool calls that already succeeded.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8&t=630s",
+   "source_id": "yt-RvJ6UpR2oj8",
+   "video_timestamp": "10:30",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0055",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Block leaked keys with pre-commit hooks",
+   "tip": "Never let API keys (a Gemini key is the example given) land in Git history: a pre-commit hook scans staged files and blocks the commit when it finds a secret, before the code leaves your machine.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=55s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "0:55",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0105",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Gate agent pushes with a PreToolUse hook",
+   "tip": "In the demo Antigravity project, a PreToolUse hook in .agents/security-test-writer/hooks.json matches \"git push*\" and runs ./.agents/security_gate_hook.sh (timeout 120) so the agent must pass a security gate before it can push.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=65s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "1:05",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0130",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Tell the agent why it was blocked",
+   "tip": "When a hook denies an agent action, return a descriptive reason so the agent understands what failed and can fix the problem itself.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=90s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "1:30",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0150",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Keep credentials in Secret Manager, not code",
+   "tip": "Have agents read secrets from environment variables or Google Cloud Secret Manager instead of hardcoding them.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=110s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "1:50",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0305",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Fix the skill, not just the code",
+   "tip": "When an agent makes a security mistake, update its SKILL.md so it doesn't repeat it. The example adds rules to load API keys only via os.environ or Secret Manager with no fallback literal, and to compare tokens with hmac.compare_digest instead of ==.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=185s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "3:05",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok-v0413",
+   "posted_at": "2026-12-12T14:00:01Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Loosen checks locally, enforce them in CI",
+   "tip": "To balance security with velocity, consider not hard-blocking every finding during early local work, where the agent is helping with work in progress, and enforce strict blocks later in the CI/CD pipeline.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=VzpbeVdS_ok&t=253s",
+   "source_id": "yt-VzpbeVdS_ok",
+   "video_timestamp": "4:13",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
   }
  ],
  "sources": [
@@ -2689,6 +2922,68 @@
    "added_at": "2026-12-11T16:19:51-07:00",
    "edition": "2026-12-11",
    "summary": "Philipp Schmid's AI Engineer Code talk on simplifying agent harnesses; general agent-harness material rather than Gemini-specific."
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Memory Bank vs vector RAG for changing facts",
+   "id": "x-2131886820069662938",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2131886820069662938",
+   "date": "2026-12-12",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-RvJ6UpR2oj8",
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "AI Agent Clinic ep. 4: agent memory with Memory Bank and context compaction (video)",
+   "url": "https://www.youtube.com/watch?v=RvJ6UpR2oj8",
+   "posted_in": "https://x.com/GoogleCloudTech/status/2131886820069662938",
+   "duration_s": 919,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Laxmi Harikumar and Miles Libbey give Scribant, an ADK voice-to-action agent, persistent memory with Vertex AI Memory Bank plus a 40-word rolling window and rolling-summary compaction, built in Antigravity and checked on a live token dashboard.",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Secure AI coding workflows: hooks and Secret Manager (clip)",
+   "duration_s": 16,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "16-second teaser for the full Google Cloud Tech video on keeping coding agents from committing secrets.",
+   "id": "x-2131750924313825410",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2131750924313825410",
+   "date": "2026-12-12",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "yt-VzpbeVdS_ok",
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Security & monitoring",
+   "title": "Security skills for AI agents, from Google security engineers (video)",
+   "url": "https://www.youtube.com/watch?v=VzpbeVdS_ok",
+   "posted_in": "https://x.com/GoogleCloudTech/status/2131750924313825410",
+   "duration_s": 366,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Tilde Thurium and Aron Eidelman show pre-commit and pre-tool hooks that stop coding agents from committing API keys, storing credentials in Google Cloud Secret Manager, and updating agent skills after a mistake.",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-12",
+   "added_at": "2026-12-13T05:02:04-07:00",
+   "edition": "2026-12-13"
   }
  ],
  "schema_version": 2

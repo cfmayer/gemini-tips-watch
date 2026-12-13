@@ -5,8 +5,63 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-11T16:27:53-07:00</updated>
+  <updated>2026-12-13T05:02:04-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>ADK &amp; Google Cloud › Architecture: Memory Bank vs vector RAG for changing facts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2131886820069662938"/>
+    <link rel="related" href="https://x.com/GoogleCloudTech/status/2131886820069662938"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2131886820069662938</id>
+    <published>2026-12-12T23:00:01Z</published>
+    <updated>2026-12-13T05:02:04-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>• Use Memory Bank when user facts change: Tell an agent you moved from New York to San Francisco, then ask where you live: vector RAG returns both cities, while Memory Bank in Gemini returns only the current one because it updates facts for you in the background. (Source: https://x.com/GoogleCloudTech/status/2131886820069662938)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Architecture: AI Agent Clinic ep. 4: agent memory with Memory Bank and context compaction (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-yt-RvJ6UpR2oj8"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=RvJ6UpR2oj8"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-yt-RvJ6UpR2oj8</id>
+    <published>2026-12-12T23:00:01Z</published>
+    <updated>2026-12-13T05:02:04-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>Laxmi Harikumar and Miles Libbey give Scribant, an ADK voice-to-action agent, persistent memory with Vertex AI Memory Bank plus a 40-word rolling window and rolling-summary compaction, built in Antigravity and checked on a live token dashboard.
+• 6:12 Let Memory Bank distill memory asynchronously: Vertex AI Memory Bank runs in the background so it doesn&#x27;t block the agent&#x27;s main loop, and handles entity extraction, deduplication and conflict resolution for you. In the Scribant agent it injects about 24 tokens of distilled memory instead of roughly 1,400 raw RAG tokens.
+• 7:16 Be selective about what gets memorized: Ingest dialogue turns and thought summaries into long-term memory, but keep temporary items such as tasks and calendar events out. For live speech, ingest once a thought is finished rather than on every partial audio tick.
+• 7:40 Retrieve memories with targeted queries: Instead of sending the whole rambling transcript as the memory search, detect a memory-recall intent and search with a targeted snippet. Hook the retrieval callback only into the sub-agents that need it (here the intent classifier and live summarizer) with a consistent user scope.
+• 9:06 Feed the classifier a rolling ~40-word window: Cap the verbatim speech sent to the intent classifier at the most recent ~40 words and keep longer context in a continuous live summary. In the ADK pipeline this cut classifier tokens by 86%, and the rolling summary condensed about 200 spoken words into 92 tokens.
+• 10:30 Prune context the agent no longer needs: Use rule-based compaction to drop details the agent won&#x27;t need again, such as the intermediate outputs of tool calls that already succeeded. (Source: https://www.youtube.com/watch?v=RvJ6UpR2oj8)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Security &amp; monitoring: Security skills for AI agents, from Google security engineers (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-yt-VzpbeVdS_ok"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=VzpbeVdS_ok"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-yt-VzpbeVdS_ok</id>
+    <published>2026-12-12T14:00:01Z</published>
+    <updated>2026-12-13T05:02:04-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>Tilde Thurium and Aron Eidelman show pre-commit and pre-tool hooks that stop coding agents from committing API keys, storing credentials in Google Cloud Secret Manager, and updating agent skills after a mistake.
+• 0:55 Block leaked keys with pre-commit hooks: Never let API keys (a Gemini key is the example given) land in Git history: a pre-commit hook scans staged files and blocks the commit when it finds a secret, before the code leaves your machine.
+• 1:05 Gate agent pushes with a PreToolUse hook: In the demo Antigravity project, a PreToolUse hook in .agents/security-test-writer/hooks.json matches &quot;git push*&quot; and runs ./.agents/security_gate_hook.sh (timeout 120) so the agent must pass a security gate before it can push.
+• 1:30 Tell the agent why it was blocked: When a hook denies an agent action, return a descriptive reason so the agent understands what failed and can fix the problem itself.
+• 1:50 Keep credentials in Secret Manager, not code: Have agents read secrets from environment variables or Google Cloud Secret Manager instead of hardcoding them.
+• 3:05 Fix the skill, not just the code: When an agent makes a security mistake, update its SKILL.md so it doesn&#x27;t repeat it. The example adds rules to load API keys only via os.environ or Secret Manager with no fallback literal, and to compare tokens with hmac.compare_digest instead of ==.
+• 4:13 Loosen checks locally, enforce them in CI: To balance security with velocity, consider not hard-blocking every finding during early local work, where the agent is helping with work in progress, and enforce strict blocks later in the CI/CD pipeline. (Source: https://www.youtube.com/watch?v=VzpbeVdS_ok)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Security &amp; monitoring: Secure AI coding workflows: hooks and Secret Manager (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2131750924313825410"/>
+    <link rel="related" href="https://x.com/GoogleCloudTech/status/2131750924313825410"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2131750924313825410</id>
+    <published>2026-12-12T00:00:00Z</published>
+    <updated>2026-12-13T05:02:04-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>16-second teaser for the full Google Cloud Tech video on keeping coding agents from committing secrets. (Source: https://x.com/GoogleCloudTech/status/2131750924313825410)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Commands &amp; CLI: Antigravity: 3D Pop-Out Poster Studio with /rewind and /btw (video)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2131184327035658541"/>
@@ -693,53 +748,5 @@
     <author><name>@Firebase</name></author>
     <category term="edition-2026-12-11"/>
     <summary>• A Google-stack path from design to production: To build a web app with Google&#x27;s tools: design responsive interfaces with Stitch, vibe code in AI Studio, persist user data in Firestore, and push to production via Cloud Run. (Source: https://x.com/Firebase/status/2128914251242742148)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: December Workspace Drops</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2128912974005842402"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2128912974005842402"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2128912974005842402</id>
-    <published>2026-12-04T18:03:00Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• December Workspace Drops: AI Inbox, Vids and Slides edits: December&#x27;s Workspace Drops include AI Inbox in Gmail for personalized briefings and to-dos, 15-second AI videos in Vids with one-prompt Slides edits, and automated post-meeting recaps in Chat. (Source: https://x.com/GoogleWorkspace/status/2128912974005842402)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Architecture: Single agents, agent teams and graph workflows (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2128878277624287385"/>
-    <link rel="related" href="https://x.com/GoogleCloudTech/status/2128878277624287385"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2128878277624287385</id>
-    <published>2026-12-04T15:45:08Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GoogleCloudTech</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Annie Wang on choosing between a single agent, an agent team with a coordinator, and a graph workflow.
-• Choose between a single agent, an agent team or a graph workflow: Pick the agent architecture by how much flexibility versus structure you need: a single agent, an agent team with a coordinator, or a graph workflow that connects steps in order, to maximize reliability and flexibility. (Source: https://x.com/GoogleCloudTech/status/2128878277624287385)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gems &amp; everyday workflows: Gemini as a technical sparring partner (Customer AI Boost Bite video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2128867711807631830"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2128867711807631830"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2128867711807631830</id>
-    <published>2026-12-04T15:03:09Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Short customer story from the AI Boost Bites series: using Gemini to stress-test ideas and turn briefs into tasks. No practical tips beyond the post.
-• Use Gemini as a sparring partner and turn briefs into tasks: An AI capabilities manager uses Gemini to stress-test ideas and turn briefs into tasks, saving 10 hours a week (her figure). (Source: https://x.com/GoogleWorkspace/status/2128867711807631830)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › System instructions &amp; agents: Gemini API mid-conversation system instructions (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2128766079128473762"/>
-    <link rel="related" href="https://x.com/_philschmid/status/2128766079128473762"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2128766079128473762</id>
-    <published>2026-12-04T08:19:18Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@_philschmid</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Mid-conversation system instructions in the Gemini API (Interactions API): inserting a system_input step before a user turn, and adding or removing tools with added_tools and removed_tools.
-• Change instructions mid-conversation with a system_input step: The Gemini API now has mid-conversation system instructions: a new system_input step, inserted right before a user turn, lets you change instructions or add and remove tools at any turn while earlier turns stay cached. It is in preview on Gemini 4 Carbon, Neon and Hydrogen.
-• Use system_input to steer agents and swap tools mid-session: Mid-conversation system instructions let you steer agents mid-session with system-instruction authority (for example plan, then build), add tools on demand like newly added MCP servers, unlock tools after a user signs in (such as write email), remove a tool during an outage and add it back, and apply limits found mid-session. In the Interactions API, pass added_tools and removed_tools inside system_input to grant or restrict tools mid-session in long agent loops. (Source: https://x.com/_philschmid/status/2128766079128473762)</summary>
   </entry>
 </feed>
