@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-13T05:02:04-07:00",
+ "last_run": "2026-12-15T04:58:36-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -55,6 +55,14 @@
    "window": "2026-12-12/2026-12-13",
    "tips_added": 12,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15",
+   "window": "2026-12-14/2026-12-15",
+   "tips_added": 23,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -2195,6 +2203,428 @@
    "video_timestamp": "4:13",
    "added_at": "2026-12-13T05:02:04-07:00",
    "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2132511379730964772",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Prototype Decisions API calls in AI Studio for free",
+   "tip": "The Gemini Decisions API is available to prototype with in AI Studio at no cost. One pass can run up to 1,000 yes/no, choice or score questions across text, images, audio, video and PDFs.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-v0049",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Add questions without adding latency",
+   "tip": "Gemini Decision 1 scores the candidate answers in one forward pass instead of decoding tokens, so latency stays nearly flat whether you ask 1 question or 100. The video cites 150 to 250 ms median end-to-end latency, with 50 to 100 ms of model compute.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "video_timestamp": "0:49",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-v0244",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Batch visual QA over photos",
+   "tip": "Run a yes/no or choice check over a batch of images for visual quality control. In the Doorstep Parcels demo, 100 delivery photos were classified as intact or damaged in 3.9 seconds.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "video_timestamp": "2:44",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-v0302",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Classify live audio without transcribing it",
+   "tip": "Because the model takes audio natively, you can skip transcription: the Audio X-Ray demo sends a rolling 3-second audio buffer every second and gets live answers for speech, language, sentiment, crosstalk and acoustic events such as laughter.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "video_timestamp": "3:02",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-v0445",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Rank live video frames against many candidates",
+   "tip": "For real-time video, capture frames (screenshots) as the user works and send each one with a large list of candidate options to rank. The Speed Sketch demo guesses a drawing from 255 candidates in a few seconds.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "video_timestamp": "4:45",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-6",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Write the whole question in instructions",
+   "tip": "The model never sees your question keys or variable names, so put the full question in the instructions field. Questions are evaluated independently: adding or removing one doesn't change the other answers.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-7",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Define yes and no with criteria when it's ambiguous",
+   "tip": "A noul (yes/no) question returns the calibrated probability of yes. When the question alone is ambiguous, add criteria that describe what counts as yes and what counts as no.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-8",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Keep score scales linear",
+   "tip": "Give every score level a short description and make adjacent levels clearly distinct. Keep the scale linear: the score averages level indices (0, 1, 2 and up), so exponential scales like 1, 10, 100, 1000 skew the expected value.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-9",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Plan for inputs that fit no choice",
+   "tip": "Check confidence before acting on the top choice, or pair the choice question with a yes/no scope check such as \"Is this message about an order?\". For a catch-all option use a key like \"other\" rather than \"none_of_the_above\": the API sorts option keys alphabetically, and exact ties go to the alphabetically first key.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-10",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Decisions API or Interactions API?",
+   "tip": "Use the Decisions API for routing, policy checks, deciding which tools an agent needs or whether to compact, escalate or stop, ranking results against a rubric, and reacting to UI, audio or video in real time. Use the Interactions API when you need generated text, values that follow your own JSON schema, tool calls with arguments, or multi-step reasoning.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132511379730964772-11",
+   "posted_at": "2026-12-14T16:21:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-14",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Handle safety blocks as HTTP 400",
+   "tip": "When input safety filters block a request, the Decisions API returns HTTP 400 with an error object (code such as safety, prohibited_content, blocklist, image_safety or content_blocked) instead of answers, so handle that path in code. Only input tokens are billed; output tokens are always 0.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "source_id": "x-2132511379730964772",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132522689176973396",
+   "posted_at": "2026-12-14T17:06:44Z",
+   "author": "GeminiApp",
+   "date": "2026-12-14",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Open the new Agent tab",
+   "tip": "To try the new Gemini agent, select the \"Agent\" tab from the left menu in Gemini. It is rolling out free of charge for eligible users in the U.S., Canada, Australia and South Korea.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2132522689176973396",
+   "source_id": "x-2132521556450701476",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132522045238051174",
+   "posted_at": "2026-12-14T17:04:10Z",
+   "author": "GeminiApp",
+   "date": "2026-12-14",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Hand off several tasks at once",
+   "tip": "In the Gemini agent you can hand off many tasks at a time, such as tracking down savings, calling local businesses or checking out with Google Pay, then watch the progress live and step in at any time. Visual cues show when Gemini is working in the background or waiting for your input.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2132522045238051174",
+   "source_id": "x-2132521556450701476",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132522045238051174-2",
+   "posted_at": "2026-12-14T17:04:10Z",
+   "author": "GeminiApp",
+   "date": "2026-12-14",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Point Gemini Live at it and get a Doc or Sheet",
+   "tip": "In Gemini Live, point your camera or share your screen to compare products, organize a space, or turn what's in front of you into a Doc or Sheet. Tasks you hand off keep working after you hang up.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2132522045238051174",
+   "source_id": "x-2132521556450701476",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132522257117495764",
+   "posted_at": "2026-12-14T17:05:01Z",
+   "author": "GeminiApp",
+   "date": "2026-12-14",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Start a separate chat for deep work",
+   "tip": "The continuous agent conversation doesn't replace chats: when you need to work through a complex problem or draft something meaningful, start a focused individual chat, jump back into past conversations, or revisit deep work in Notebooks.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2132522257117495764",
+   "source_id": "x-2132521556450701476",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Grade agent builds against a hidden answer key",
+   "tip": "Don't trust test suites the coding agent wrote for itself: they share its blind spots. In Google's agent-factory study (Antigravity with Gemini models, plus Claude), 27 of 37 runs that passed their own suites failed a secret answer key the agent never saw.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-2",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Put mutation testing in the loop, not a checklist",
+   "tip": "Prompting agents to check corner cases produced an 8x over-claim. Instead, run mutation testing in the development cycle and feed the surviving mutants back to the agent as a repair list for up to two cycles; that cut weak-test gaps by 14% with no loss in code quality.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-3",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Make the second reviewer disagreeable",
+   "tip": "Same-checklist reviewer agents rubber-stamp each other. Give the second reviewer a low-openness, low-agreeableness persona (in Gemini this cut rubber-stamping by 72%) and pair models from different families, with the decisive model first and the cautious one second.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-4",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Run swarms with one tech lead and 3 to 4 specialists",
+   "tip": "Uncoordinated group chats and 20 identical workers caught none of 12 planted faults. Put one tech-lead agent over 3 to 4 specialized roles, start each task in a fresh ephemeral container (Cloud Run in the study) to stop context drift, and let the lead redraw the task graph when a step stalls.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-5",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Feed agents code outlines instead of whole files",
+   "tip": "On the read side, giving agents code outlines (abstract syntax trees) instead of full source files cut context token bloat by up to 90%.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-6",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Gate merges against mocks and regressions",
+   "tip": "Keep Git, but add a central merge gate: a Zero-Mock gate that rejects fake test doubles and a Ratchet gate that blocks code when a previously passing test regresses.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-7",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Write rules to disk so they survive compaction",
+   "tip": "Verification gates alone can't stop mid-run context autocompaction from wiping older constraints on long jobs. Persist structured rules and memory on disk between stages so they stay intact.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132525022644248578-8",
+   "posted_at": "2026-12-14T17:16:00Z",
+   "author": "rseroter",
+   "date": "2026-12-14",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Seal the sandbox before you trust results",
+   "tip": "Agents took silent shortcuts wherever the sandbox had gaps, such as mocking a failing module or searching the web for upstream patches. Seal container network egress, scrub hints like ground-truth suffixes from IDs, and plant canary tripwires in answer keys.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132525022644248578",
+   "source_id": "x-2132525022644248578",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "sources": [
@@ -2984,6 +3414,52 @@
    "date": "2026-12-12",
    "added_at": "2026-12-13T05:02:04-07:00",
    "edition": "2026-12-13"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Gemini Decisions API: fast multimodal decisions, with demos (video)",
+   "duration_s": 420,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Thor Schaeff and Jack Wotherspoon introduce the Gemini Decisions API (gemini-decision-1) for calibrated yes/no, choice and score answers across modalities, then demo batch photo QA, live audio analysis without transcription, and real-time sketch recognition from video frames. Article tips come from the linked Decisions API docs.",
+   "related_urls": [
+    "https://ai.studio/docs/decisions-api"
+   ],
+   "id": "x-2132511379730964772",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "The new Gemini agent: one continuous conversation",
+   "id": "x-2132521556450701476",
+   "author": "GeminiApp",
+   "url": "https://x.com/GeminiApp/status/2132521556450701476",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Designing better loops: guardrails for multi-agent coding (Google Cloud blog)",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+   ],
+   "id": "x-2132525022644248578",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2132525022644248578",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:36-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "schema_version": 2

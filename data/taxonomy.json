@@ -122,6 +122,10 @@
   {
    "name": "Image styles & editing",
    "keywords": []
+  },
+  {
+   "name": "Gemini agent & Live",
+   "keywords": []
   }
  ],
  "Gemini Notebook (NotebookLM)": [
