@@ -48,6 +48,10 @@
     "release",
     "changelog"
    ]
+  },
+  {
+   "name": "Workspace & team plans",
+   "keywords": []
   }
  ],
  "Gemini API & AI Studio": [
@@ -88,6 +92,14 @@
    "keywords": [
     "managed agents"
    ]
+  },
+  {
+   "name": "Build & publish apps",
+   "keywords": []
+  },
+  {
+   "name": "Lyria music",
+   "keywords": []
   }
  ],
  "Nano Banana 3 & images": [
@@ -153,6 +165,10 @@
   },
   {
    "name": "Gems & everyday workflows",
+   "keywords": []
+  },
+  {
+   "name": "Skills, memory & schedules",
    "keywords": []
   }
  ],

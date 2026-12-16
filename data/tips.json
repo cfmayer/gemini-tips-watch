@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-15T04:58:36-07:00",
+ "last_run": "2026-12-16T05:13:20-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -63,6 +63,14 @@
    "window": "2026-12-14/2026-12-15",
    "tips_added": 23,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16",
+   "window": "2026-12-15/2026-12-16",
+   "tips_added": 56,
+   "sources_added": 14,
    "source_summaries_updated": 0
   }
  ],
@@ -2625,6 +2633,1049 @@
    ],
    "added_at": "2026-12-15T04:58:36-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132979003937968482",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Use Antigravity with a Workspace work account",
+   "tip": "Antigravity now works with Google Workspace accounts across the Antigravity app, the CLI and supported IDE extensions. Admins turn it on by picking a Gemini Team plan for per-user quotas, or by loading prepaid credits for pay-as-you-go access.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-2",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Skip the Google Cloud project setup",
+   "tip": "Using Antigravity with a Workspace account beyond the limited starter quota no longer needs the Google Cloud console, a project or IAM permissions. Once your admin enables a Team plan or prepaid credits, update to Antigravity desktop 2.41.1 or later (or CLI 1.5.31 or later) and sign in with your Workspace account.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-3",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Request an upgrade from inside Antigravity",
+   "tip": "If your organization hasn't turned on a Team plan or prepaid credits yet, send an upgrade request directly from Antigravity. Your Workspace admin gets an email with a direct link to enable a Team plan or add prepaid credits.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-4",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Team Standard vs Team Premium",
+   "tip": "Team Standard includes Gemini model entitlements for Antigravity comparable to Google AI Pro; Team Premium has 5x the quota of Team Standard, comparable to Google AI Ultra. Both include Gemini under one seat. Organizations that want to pay only for usage can turn on pay-as-you-go credits with no seat fee.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-5",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Let prepaid credits absorb overages",
+   "tip": "Opt into pay-as-you-go prepaid credits so usage past a Team plan's included quota (and any third-party model usage) draws from a prepaid balance, with optional monthly auto-reload caps. Third-party models are off by default; an admin must enable prepaid credits and allow third-party models (not available on Workspace Business Starter or Enterprise Starter).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-6",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Set org-wide Antigravity controls in Gemini's admin console",
+   "tip": "Admins can choose allowed AI models, set permission presets (including sandboxing), configure built-in browser and MCP server controls, set auto-reload limits, review usage and share the desktop and CLI downloads with developers from Gemini's admin console. Turning Antigravity access on or off and seat licensing stay in the Google Admin console.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-7",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Check eligibility before you buy",
+   "tip": "Team plans and pay-as-you-go credits are for Workspace Business and Enterprise customers who buy directly from Google on automatic online billing. Invoiced, reseller-managed and legacy Workspace accounts aren't supported yet.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132979003937968482-8",
+   "posted_at": "2026-12-15T23:19:58Z",
+   "author": "antigravity",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gems & everyday workflows",
+   "title": "Find approved AI tools in the AI discovery hub",
+   "tip": "Workspace users in eligible organizations can open approved AI apps such as Antigravity, Gemini and Gemini Notebook from the new AI discovery hub, see built-in features like Help me write in Docs and Audio Overviews in Drive, and check which models their organization has enabled.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2132979003937968482",
+   "source_id": "x-2132979003937968482",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928835847168097",
+   "posted_at": "2026-12-15T20:00:37Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Publish up to 10 AI Studio apps at no cost",
+   "tip": "Eligible Google Cloud Starter Tier accounts can now keep up to 10 live apps on Cloud Run at no cost from Google AI Studio, up from 2, with no billing account. Click Publish in AI Studio to deploy to Cloud Run and get a live link.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132928835847168097",
+   "source_id": "x-2132928835847168097",
+   "related_urls": [
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928835847168097-2",
+   "posted_at": "2026-12-15T20:00:37Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Watch your published app in the Analytics tab",
+   "tip": "Every app you share or publish from AI Studio gets an Analytics tab. Tracking starts automatically when the app goes live, with 24-hour, 7-day, 14-day and 30-day dashboards for visits and busiest period, error rates, top referrers, device breakdown and countries.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132928835847168097",
+   "source_id": "x-2132928835847168097",
+   "related_urls": [
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928835847168097-v0004",
+   "posted_at": "2026-12-15T20:00:37Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Open your Firestore data with View data",
+   "tip": "Once Firebase is enabled for an AI Studio app, click View data to open the Database view and inspect your app's live records next to the code.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132928835847168097",
+   "source_id": "x-2132928835847168097",
+   "video_timestamp": "0:04",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132946277021233212",
+   "posted_at": "2026-12-15T21:09:55Z",
+   "author": "Firebase",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Browse and edit Firestore without leaving the editor",
+   "tip": "For any AI Studio app with Cloud Firestore enabled, the Database view in the Build workspace lets you browse root collections from a dropdown, move into subcollections through breadcrumbs, and page through documents. Documents open read-only by default; click a field to edit it inline with typed controls (up to 3 levels deep, with a Firebase Console link for deeper nesting). Creating and deleting documents asks for confirmation.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2132946277021233212",
+   "source_id": "x-2132946277021233212",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132946277021233212-2",
+   "posted_at": "2026-12-15T21:09:55Z",
+   "author": "Firebase",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Tighten queries with the Optimize prompt",
+   "tip": "In the AI Studio Database view, run the Optimize prompt to tighten your app's queries. It works without sending database rows to the model.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2132946277021233212",
+   "source_id": "x-2132946277021233212",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132900999102878167",
+   "posted_at": "2026-12-15T18:10:00Z",
+   "author": "rseroter",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Know the Starter Tier limits",
+   "tip": "The Google Cloud Starter Tier lets eligible accounts publish up to 10 full-stack AI Studio apps without a Cloud project or billing account, all hosted in a single Cloud Run region. Accounts may be ineligible if you sign in with a Google Workspace account or have an active or prior paid Cloud billing account; if your app needs an unsupported service, use a standard Cloud project or upgrade the Starter Tier project.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2132900999102878167",
+   "source_id": "x-2132900999102878167",
+   "related_urls": [
+    "https://aistudio.google.com/docs/aistudio-deploying#about-the-starter-tier"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132965473541029939",
+   "posted_at": "2026-12-15T22:26:12Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Move to gemini-decision-2",
+   "tip": "Existing Gemini Decision users only need to change the model code to gemini-decision-2 (and follow the migration guide). The price is unchanged at $0.10 per 1M input tokens and $0 for output, with a 256K context and 120 to 170 ms end-to-end latency.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "source_id": "x-2132965473541029939",
+   "related_urls": [
+    "https://x.com/i/article/2132959203983560704"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132965473541029939-2",
+   "posted_at": "2026-12-15T22:26:12Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Score raw audio without a speech-to-text step",
+   "tip": "Gemini Decision 2 takes audio directly, so you can route support calls or run call quality and compliance checks straight from the recording instead of transcribing first.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "source_id": "x-2132965473541029939",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132965473541029939-3",
+   "posted_at": "2026-12-15T22:26:12Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Ask many questions about one input",
+   "tip": "Your shared input is billed once per request no matter how many questions you evaluate against it, with no output or thinking-token charges, so batch all your yes/no, choice and rubric questions about the same document, clip or transcript into one call.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "source_id": "x-2132965473541029939",
+   "related_urls": [
+    "https://x.com/i/article/2132959203983560704"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132965473541029939-4",
+   "posted_at": "2026-12-15T22:26:12Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Where a decision call fits in an agent",
+   "tip": "Use Gemini Decision 2 to verify screen state before an agent clicks, decide whether to call a tool, route a query to a faster Gemini model or escalate to deeper reasoning, rerank candidate documents or products in one request, and run dozens of compliance or rubric checks over contracts or agent histories of up to 256K tokens.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "source_id": "x-2132965473541029939",
+   "related_urls": [
+    "https://x.com/i/article/2132959203983560704"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132965473541029939-5",
+   "posted_at": "2026-12-15T22:26:12Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Use it from your existing framework",
+   "tip": "Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit and OpenCode as well as the google-genai SDKs. To start, get an API key in Google AI Studio and test prompts in the Decisions API Playground; enterprise teams can try it in public preview in Gemini for business.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "source_id": "x-2132965473541029939",
+   "related_urls": [
+    "https://x.com/i/article/2132959203983560704"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132956308865523830-v0019",
+   "posted_at": "2026-12-15T21:49:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Read the confidence next to each answer",
+   "tip": "Each Decisions API answer comes back with a calibrated score and a separate confidence value. In the demo a collision-risk score of 1.41 out of 2.00 came back with confidence 0.36, a signal to look closer before acting.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132956308865523830",
+   "source_id": "x-2132956308865523830",
+   "video_timestamp": "0:19",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132956308865523830-v0002",
+   "posted_at": "2026-12-15T21:49:47Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Up to 1,000 questions per call",
+   "tip": "One Decisions API call takes up to 256K tokens of text, JSON, PDF, image, audio or video input and up to 1,000 questions, each a noul (yes/no), choice or score question.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132956308865523830",
+   "source_id": "x-2132956308865523830",
+   "video_timestamp": "0:02",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132956254595322110-v0016",
+   "posted_at": "2026-12-15T21:49:34Z",
+   "author": "_philschmid",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Mix video, image and audio in one call",
+   "tip": "client.decisions.create with model gemini-decision-2 accepts a single input list that mixes video, image and audio parts, so one call can judge all of them together.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/_philschmid/status/2132956254595322110",
+   "source_id": "x-2132956254595322110",
+   "video_timestamp": "0:16",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132956254595322110-v0006",
+   "posted_at": "2026-12-15T21:49:34Z",
+   "author": "_philschmid",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Score long PDFs in one pass",
+   "tip": "Decision 2 can score a whole long document in one request: the demo checks a 210-page, 198K-token SOC 2 audit PDF against a security-policy question.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/_philschmid/status/2132956254595322110",
+   "source_id": "x-2132956254595322110",
+   "video_timestamp": "0:06",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132958819831726556-v0006",
+   "posted_at": "2026-12-15T21:59:45Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Replace JSON-writing classifiers with one decision call",
+   "tip": "Instead of asking a generative model to write JSON labels, ask Decision 2 a choice question (category), a yes/no (indoor or outdoor) and a 0 to 4 score (shot framing) in one call per clip. Sorting 240 clips into 6 folders took about 700 ms per clip, over 80x faster than Gemini Flash writing JSON, and cost under $0.02 in total.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/DynamicWebPaige/status/2132958819831726556",
+   "source_id": "x-2132958819831726556",
+   "video_timestamp": "0:06",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132899664890343450",
+   "posted_at": "2026-12-15T18:04:42Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Lyria music",
+   "title": "Generate, extend and restyle songs with Lyria 4",
+   "tip": "Lyria 4 in the Gemini API and AI Studio can generate and extend songs up to 5 minutes at 48 kHz, restyle a track into a new genre (for example UK Garage, R&B or Island Pop) and translate lyrics into other languages while keeping the melody. Uploading audio with vocals isn't supported through the API yet.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+   "source_id": "x-2132899664890343450",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132899753675628698",
+   "posted_at": "2026-12-15T18:05:03Z",
+   "author": "OfficialLoganK",
+   "date": "2026-12-15",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Lyria music",
+   "title": "Steer Lyria 4 with short audio references",
+   "tip": "Lyria 4 accepts 5 to 20 second audio references and supports section editing, stem editing, genre swap and music translation, so you can rework parts of a track instead of regenerating it.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/OfficialLoganK/status/2132899753675628698",
+   "source_id": "x-2132899664890343450",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132838844898709899",
+   "posted_at": "2026-12-15T14:03:01Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Turn a Sheet into a mini-app with canvas",
+   "tip": "To build a Sheets canvas: add your data to Google Sheets, open the Ask Gemini side panel (top-right corner of the Sheet), select Tools in the prompt bar, then click Create canvas. Canvas is available in 29 languages for Google AI Pro and Ultra subscribers and eligible Workspace business and education customers.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleWorkspace/status/2132838844898709899",
+   "source_id": "x-2132838839962022398",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132909639134040118-v0236",
+   "posted_at": "2026-12-15T18:44:20Z",
+   "author": "Firebase",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Give your coding agent Firebase skills",
+   "tip": "Firebase Agent Skills give a coding agent focused Firebase instructions so it doesn't burn tokens on generic requests. The list includes firebase-ai-logic-basics (integrating Firebase AI Logic, the Gemini API, into web apps), firebase-firestore-standard, firebase-auth-basics and firebase-security-rules-auditor for auditing Firestore security rules.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2132909639134040118",
+   "source_id": "x-2132909639134040118",
+   "video_timestamp": "2:36",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132909639134040118-v0344",
+   "posted_at": "2026-12-15T18:44:20Z",
+   "author": "Firebase",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Let the agent act through the Firebase MCP server",
+   "tip": "Add the Firebase MCP server so your coding agent can take real actions: create and manage Firebase projects, run database queries and manage user authentication.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2132909639134040118",
+   "source_id": "x-2132909639134040118",
+   "video_timestamp": "3:44",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132909639134040118-v0441",
+   "posted_at": "2026-12-15T18:44:20Z",
+   "author": "Firebase",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Install skills and MCP together as the Firebase plugin",
+   "tip": "The Firebase Agent plugin bundles the skills and the MCP server in one install. Antigravity's setup wizard lists Firebase among its optional add-ons, and the Firebase docs have install tabs for Antigravity, Claude Code, Codex, Cursor and other agents.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2132909639134040118",
+   "source_id": "x-2132909639134040118",
+   "video_timestamp": "4:41",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132894351852232961-v0044",
+   "posted_at": "2026-12-15T17:43:35Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Start from a brain dump",
+   "tip": "You don't need an engineered prompt: dictate or paste an unstructured brain dump of the goal (here, an SF founders dinner) and let Gemini work out the steps.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "source_id": "x-2132894351852232961",
+   "video_timestamp": "0:44",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132894351852232961-v0102",
+   "posted_at": "2026-12-15T17:43:35Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Build a whole launch kit from one prompt",
+   "tip": "One prompt had Gemini use its Drive, Docs, Sheets, Forms, Slides, Gmail and Calendar skills to build a Drive folder with a run of show, a planning hub, an RSVP form, a welcome deck, a draft invite email and a calendar hold.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "source_id": "x-2132894351852232961",
+   "video_timestamp": "1:02",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132894351852232961-v0307",
+   "posted_at": "2026-12-15T17:43:35Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Keep sends in draft mode",
+   "tip": "For sensitive actions like invite emails and calendar holds, have the agent create drafts only so you review them before anything goes out.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "source_id": "x-2132894351852232961",
+   "video_timestamp": "3:07",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132894351852232961-v0347",
+   "posted_at": "2026-12-15T17:43:35Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Let the agent fan out and keep steering",
+   "tip": "You don't have to ask for orchestration: the agent spins up parallel subagents for the different pieces. While it works you can send follow-ups, such as asking it to plan fixes for the risks it found.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "source_id": "x-2132894351852232961",
+   "video_timestamp": "3:47",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132894351852232961-v0511",
+   "posted_at": "2026-12-15T17:43:35Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Use it as a planning thought partner",
+   "tip": "Read the agent's risk notes: unprompted, it flagged gaps such as a 15-day lead time for custom swag. Start with one repetitive chore, hand it off, and iterate.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "source_id": "x-2132894351852232961",
+   "video_timestamp": "5:11",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935442076958812",
+   "posted_at": "2026-12-15T20:26:52Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Pick where the agent's loop runs on GKE",
+   "tip": "Choose co-located (loop and tools in one sandbox) for heavy local file work, monolithic CLI harnesses or air-gapped clusters; decoupled (loop outside, driving one or more sandboxes) for untrusted code, 1:N parallel sandboxes or a managed agent service driving sandboxes in your VPC; and multi-agent handoff when steps need separation of duties.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132935442076958812",
+   "source_id": "x-2132935442076958812",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935442076958812-2",
+   "posted_at": "2026-12-15T20:26:52Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Keep model keys out of the sandbox",
+   "tip": "Inject model API keys and tokens at the egress gateway on approved outbound calls instead of putting them in the container. Agent Substrate and AX verify each sandbox's workload identity outside the container, and Agent Substrate's checkpoint and suspend primitives let you release compute for idle sandboxes and restore them later.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132935442076958812",
+   "source_id": "x-2132935442076958812",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935442076958812-3",
+   "posted_at": "2026-12-15T20:26:52Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Hand off to an independent verifier",
+   "tip": "So a prompt-injected coder agent can't approve its own pull request, hand its work to a verifier agent with separate credentials in another sandbox, passing an immutable copy-on-write workspace snapshot over MCP, A2A or a Task API rather than sharing live sockets or memory.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132935442076958812",
+   "source_id": "x-2132935442076958812",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935442076958812-4",
+   "posted_at": "2026-12-15T20:26:52Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Declare agent work once with AX",
+   "tip": "In the AX developer preview you declare a Task (the unit of work) and a Workspace (repos and tools packaged as a warm snapshot). The specs don't depend on the cluster, so you can test on a laptop and move the same manifest to GKE with ax promote.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132935442076958812",
+   "source_id": "x-2132935442076958812",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents"
+   ],
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v0348",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Bootstrap a self-maintaining wiki from a template",
+   "tip": "Paste the instructions URL https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/self-maintaining-wiki into Gemini and ask it to follow them to create your personal wiki, a Google Doc that tracks your priorities, tasks and meeting notes. Then ask it to look through your recent emails and meeting notes and deduce your priorities.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "3:48",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v0729",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Correct the agent with Doc comments",
+   "tip": "To fix what Gemini wrote in a Doc, highlight the text and leave a comment that starts with @gemini (for example \"@gemini I actually don't care about this!\"). Ask Gemini to set up a comment watcher that runs every minute and a nightly \"dreaming pass\" (for example at 2 am) that reconciles the day's work and updates your priorities.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "7:29",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v1720",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Redline contracts against your own playbook",
+   "tip": "With a contract-review skill, ask Gemini to review and redline a vendor agreement in Drive against your negotiation playbook doc, say which clauses to enforce strictly (AI model training, liability, indemnity, term), and have it apply a color-coded redline directly in the Google Doc.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "17:20",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v1825",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Call skills with / and @, then check what ran",
+   "tip": "Type / or @ in the prompt bar to invoke a specific skill or plugin. Expand the \"Worked for...\" dropdown above a response to see each step Gemini took, such as which skill it used and the code it ran.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "18:25",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v2140",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Audit several videos against a policy PDF",
+   "tip": "Point Gemini at a Drive folder of .mp4 camera feeds plus a guidelines PDF, give it a role, and ask for a compliance table with named columns (location, observed incident, policy violated with exact quote and section, severity, corrective action). It analyzes all the videos against the PDF in one request.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "21:40",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v2423",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Turn findings into a report, email and meeting in one prompt",
+   "tip": "Number the deliverables in a single prompt: draft a Google Doc report ending with recommended actions, create a Gmail draft to the right person linking the report, and place a calendar event with the high-priority items in the description. Gemini creates drafts, so you review before anything is sent.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "24:23",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v2834",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Track your accomplishments all year with a skill",
+   "tip": "Use a performance-review skill that scans your email, Drive and code repositories for accomplishments against your goals, then ask Gemini to activate monthly tracking so the tracker Doc stays current instead of being rebuilt at review time.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "28:34",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v3325",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Edit and inspect skills with Gemini itself",
+   "tip": "Invoke the skill-creator skill to edit another skill (\"@skill-creator Edit my @perf-review-companion\"), and if you don't know what a skill does, ask \"read skill @<name> and tell me how it works\" or \"who can use this skill?\".",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "33:25",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v5028",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Edit Gemini's memory file directly",
+   "tip": "Gemini keeps your preferences in a file called user_preferences.md on the Memory tab under Customize. Edit it to enforce rules, for example changing a report's bullet order to Risks, Progress, then Next steps.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "50:28",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v5445",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Ask what Gemini remembers, and trace it",
+   "tip": "Ask Gemini what it knows about a task (\"What do you know about how I like my weekly pulse?\") to see the rules it applies. When an answer uses memory it shows a Memory citation chip; click it to open the Memory logs and see which entry it came from.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "54:45",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v5555",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Schedule recurring work in plain language",
+   "tip": "Ask for a schedule in the prompt, such as \"Do this every Friday at 4 PM: draft my weekly pulse for the Meridian team from my Project Meridian notes doc,\" and Gemini creates a recurring background task.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "55:55",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v5849",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Review how memory changed over time",
+   "tip": "On the Memory tab, click the clock icon (View edit history) to see a timestamped log of edits to user_preferences.md made by you and by Gemini.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "58:49",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v10121",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Chain skills with a master skill",
+   "tip": "Write a master skill that acts as a playbook and calls your other skills, so one prompt (for example \"Run my youtube content pipeline on this docs page\") produces a video script, YouTube metadata and social posts in parallel.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "1:01:21",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v10353",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Give a skill your voice with a real sample",
+   "tip": "To keep a writing skill from sounding generic, describe your tone in its instructions, or better, paste in something you wrote yourself, such as a past script, for it to match.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "1:03:53",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v10828",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Manage and change skills without rewriting them",
+   "tip": "The Skills menu lists skills you created and lets you switch experimental ones to Inactive instead of deleting them. To change a skill, chat in the skill editor (\"I want this skill to generate scripts of two person conversations\") and Gemini updates its instructions.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "1:08:28",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v11459",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Analyze a whole mixed-format Drive folder",
+   "tip": "Point Gemini and a custom skill at a Drive folder holding a spreadsheet, docs, a PDF and a photo, state your gut assumptions and ask it to call you out if they're wrong. In one request it added a summary tab to the Sheet, built a 6-slide deck and made an HTML page in Canvas; a follow-up drafted the email and calendar invite.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "1:14:59",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928664312680457-v12711",
+   "posted_at": "2026-12-15T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-15",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Change Gemini's theme",
+   "tip": "In Gemini, click the Settings gear at the bottom left and choose Theme to switch color palettes.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "source_id": "x-2132928664312680457",
+   "video_timestamp": "1:27:11",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "sources": [
@@ -3460,6 +4511,222 @@
    "date": "2026-12-14",
    "added_at": "2026-12-15T04:58:36-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "type": "post",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Antigravity for Google Workspace accounts: plans, setup and admin controls",
+   "related_urls": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "id": "x-2132979003937968482",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2132979003937968482",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "AI Studio: 10 free apps, Firestore Database view and built-in analytics (video)",
+   "duration_s": 37,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Short launch clip: enabling Firebase, opening the Firestore Database view with View data, publishing up to 10 apps, and the Analytics dashboards (visits, errors, countries, traffic sources, devices). Article tips come from the Google AI Studio launch post.",
+   "related_urls": [
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "https://x.com/i/article/2132925152341983232"
+   ],
+   "id": "x-2132928835847168097",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2132928835847168097",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Firestore Database view in AI Studio's Build workspace",
+   "id": "x-2132946277021233212",
+   "author": "Firebase",
+   "url": "https://x.com/Firebase/status/2132946277021233212",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Build & publish apps",
+   "title": "Publishing from AI Studio on the Cloud Starter Tier",
+   "related_urls": [
+    "https://aistudio.google.com/docs/aistudio-deploying#about-the-starter-tier"
+   ],
+   "id": "x-2132900999102878167",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2132900999102878167",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Gemini Decision 2: what changed and where to use it (X article)",
+   "related_urls": [
+    "https://x.com/i/article/2132959203983560704"
+   ],
+   "id": "x-2132965473541029939",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2132965473541029939",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Gemini Decision 2 in the Decisions API (video)",
+   "duration_s": 37,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Diagram-led clip: up to 256K tokens of multimodal input and up to 1,000 noul, choice or score questions per call, 0 output tokens, calibrated answers with confidence, then audio routing, robot-video risk scoring, shelf images and a 100-PDF signature check.",
+   "id": "x-2132956308865523830",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2132956308865523830",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Gemini Decision 2 use-case montage (video)",
+   "duration_s": 20,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Montage: PDF signature checks, live robot-video probability, a 210-page audit PDF scored against a security policy, audio call routing, tool ranking, and a Python call mixing video, image and audio inputs.",
+   "id": "x-2132956254595322110",
+   "author": "_philschmid",
+   "url": "https://x.com/_philschmid/status/2132956254595322110",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Sorting 240 video clips with Gemini Decision 2 (video)",
+   "duration_s": 42,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Narrated demo: one Decision 2 call per clip answers a category choice, an indoor/outdoor yes/no and a 0-4 framing score, sorting 240 clips into 6 folders; compares latency and cost with a generative model writing JSON.",
+   "id": "x-2132958819831726556",
+   "author": "DynamicWebPaige",
+   "url": "https://x.com/DynamicWebPaige/status/2132958819831726556",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Lyria music",
+   "title": "Lyria 4 music model in the Gemini API and AI Studio (video)",
+   "duration_s": 51,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Launch clip showing Lyria 4 extending a track, swapping genres (UK Garage, Island Pop) and translating lyrics across languages. Tips come from the posts' own text.",
+   "id": "x-2132899664890343450",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Sheets canvas: turn data into a mini-app in 3 steps",
+   "id": "x-2132838839962022398",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2132838839962022398",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Agentic Firebase, episode 2: skills, MCP server and plugins (video)",
+   "duration_s": 389,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Rosário Fernandes explains Firebase Agent Skills (specialized instructions that save tokens), the Firebase MCP server (create projects, query databases, manage auth) and the Firebase Agent plugin that bundles both, with install paths for Antigravity, Claude Code and Codex.",
+   "id": "x-2132909639134040118",
+   "author": "Firebase",
+   "url": "https://x.com/Firebase/status/2132909639134040118",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gemini agent & minis",
+   "title": "Advent of Agents day 15: an event launch kit from one prompt (video)",
+   "duration_s": 422,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Shubham Saboo gives Gemini an unstructured brain dump for a founders dinner; the agent spins up parallel subagents and uses Workspace skills to produce a Drive folder with a run of show, planning hub, RSVP form, welcome deck, draft invite and calendar hold, and flags planning risks.",
+   "id": "x-2132894351852232961",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2132894351852232961",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Skills, memory & schedules",
+   "title": "Teach Gemini how you work: skills, memory and workflow demos (livestream)",
+   "duration_s": 5633,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Google Cloud Tech livestream (Advent of Agents) with seven Gemini for business demos: Dale Markowitz's self-maintaining wiki, Holt Skinner's contract redlining and video compliance audit, Pedro Melendez's performance-review tracker, Debanshu Das on editable memory and scheduled tasks, Smitha Kolan's skill pipelines, and a mixed-file business analysis by @anniewangtech. Watched in three parts; timestamps are from the full replay.",
+   "id": "x-2132928664312680457",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2132928664312680457",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Choose the right topology for AI agents on GKE (Google Cloud blog)",
+   "related_urls": [
+    "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents"
+   ],
+   "id": "x-2132935442076958812",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2132935442076958812",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:13:20-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "schema_version": 2
