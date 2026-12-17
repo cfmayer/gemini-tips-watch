@@ -5,8 +5,187 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-16T05:13:20-07:00</updated>
+  <updated>2026-12-17T04:56:29-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Decisions API: Decisions API recap: question types and an agent-friendly guide</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133468323325325703"/>
+    <link rel="related" href="https://x.com/_philschmid/status/2133468323325325703"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133468323325325703</id>
+    <published>2026-12-17T07:44:20Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@_philschmid</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Feed the Decisions guide to your agent as Markdown: The Decisions API guide has 9 multimodal examples and is agent friendly: add .md to the URL to get a Markdown version for your coding agent.
+• Know the limits of each question type: choice questions take 2 to 255 fixed options; score questions are an ordered rubric with 2 to 10 levels recommended; noul is a yes/no gate. One pass can answer 1,000 questions with 0 output tokens, over text, image, video, audio or PDF. (Source: https://x.com/_philschmid/status/2133468323325325703)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Building with Gemini Live Duplex 1 and Live 1 on Interactions (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133367314980782579"/>
+    <link rel="related" href="https://x.com/_philschmid/status/2133367314980782579"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133367314980782579</id>
+    <published>2026-12-17T01:02:58Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@_philschmid</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Code walkthrough: backend creates an interaction and mints an auth token, the browser connects over WebRTC with the @google/genai SDK, JSON control events (transcripts, function calls) arrive on a data channel, WebSockets for backends, and reconnecting long sessions.
+• Keep your API key off clients with scoped auth tokens: The Gemini Live API now runs on Interactions. Your backend creates an Interaction and mints a scoped auth_token for the client, so your API key never reaches the browser. The browser posts one SDP offer over HTTPS and then streams straight to Gemini with no backend media relay.
+• Use WebRTC with echo cancellation in client apps: Use WebRTC for browser and mobile clients and turn on echoCancellation so the model&#x27;s own playback doesn&#x27;t trigger false barge-ins. Use WebSockets for backends.
+• On WebSockets, stream silence and keep buffers short: When using Gemini Live Duplex 1 over WebSockets, stream zero-PCM silence every 100 to 500 ms and keep playback buffers near 250 ms.
+• Render transcripts as rolling captions: Show transcripts as rolling captions keyed by transcript_id, and read the source field (&quot;user&quot; or &quot;model&quot;) to label who is speaking.
+• Call .complete() when the call ends: Call .complete() when a call ends; paid-tier Duplex 1 bills per second.
+• Pick gemini-live-1 or gemini-live-duplex-1: Use gemini-live-1 for 70+ languages, mid-session text turns, manual VAD or partner SDKs. Use gemini-live-duplex-1 (tuned for English) when you need overlapping dialogue and live vision.
+• 0:33 Listen on the data channel for transcripts and tool calls: Over WebRTC, control events arrive as JSON on a data channel separate from the audio, so you can update captions from transcript events and run backend logic when a function_call event arrives.
+• 0:43 Reconnect by reusing the interaction: For long sessions, add reconnection logic: a dropped stream can resume by reusing the same interaction id and auth token. (Source: https://x.com/_philschmid/status/2133367314980782579)</summary>
+  </entry>
+  <entry>
+    <title>Gemini app › Gemini agent &amp; Live: The new Gemini agent: everything it can do (thread with clips)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133298338791645281"/>
+    <link rel="related" href="https://x.com/GeminiApp/status/2133298338791645281"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133298338791645281</id>
+    <published>2026-12-16T20:29:41Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GeminiApp</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Seven short UI clips (4-18 s each): one running chat with prompts like a recurring Monday email check, a proactive calendar-conflict alert, parallel tasks with a Working on it status, Gemini Live inventorying bins into a Sheet, 1-tap approval, standard chats, and the Agent tab.
+• Keep errands in one ongoing agent chat: In the Gemini agent, keep everything in one running conversation: ask what time a museum opens, hand off getting tickets, and move on while Gemini does the legwork in the same chat.
+• Let the agent give you a morning rundown: The agent sends a tailored rundown of priorities, schedule clashes and key updates in the morning, then stays quiet unless something needs a heads-up, like a double-booking or an urgent email. In the demo it spots a calendar conflict and offers to reschedule it and draft the replies.
+• Choose which Google apps it can use; it asks before acting: Pick the Google apps the agent may use, such as Gmail and Calendar, and it connects context across them. It always asks for your 1-tap approval before it sends, books or buys anything.
+• 0:13 Set up recurring checks with a plain prompt: Ask the agent for a repeating task in plain words. The demo prompt is &quot;Check my emails for my bookings and tickets every Monday&quot;; the same chat also handles one-off asks like finding a live event or making a poster. (Source: https://x.com/GeminiApp/status/2133298338791645281)</summary>
+  </entry>
+  <entry>
+    <title>Nano Banana 3 &amp; images › Editing &amp; layers: Nano Banana 3 in Google Pics: remove backgrounds and make wrapping paper (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133294847255588954"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2133294847255588954"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133294847255588954</id>
+    <published>2026-12-16T20:15:00Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Five steps at pics.new: upload, Refine &gt; Remove background, prompt a new background, queue area edits and apply them together, then turn the image into a repeating pattern and print.
+• 0:07 Remove a background in one click in Google Pics: Open pics.new, upload an image (drag and drop, or from Drive or Photos), then choose Refine &gt; Remove background to cut out the subject with Nano Banana 3. Paid subscription required.
+• 0:15 Queue several area edits, then apply them together: Draw a selection over part of the image and type what to add; you can queue several edits and then click Apply to run them all at once (the demo applies 4 edits).
+• 0:23 Turn an image into a repeating pattern to print: After editing, use the main prompt bar to turn the image into a repeating wrapping-paper pattern, then click Print. (Source: https://x.com/GoogleWorkspace/status/2133294847255588954)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Gemini Live 1 and Live Duplex 1 launch clip (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291819282886742"/>
+    <link rel="related" href="https://x.com/OfficialLoganK/status/2133291819282886742"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291819282886742</id>
+    <published>2026-12-16T20:02:59Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@OfficialLoganK</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Short demo: chatting about objects on camera, the model correcting a user who calls an orange an apple, and natural interruptions. Same clip was also posted by @Saboo_Shubham_.
+• Gemini Live 1 has 70 languages and 2,000 voices: Gemini Live 1 supports 70 languages and 2,000 voices and is production ready; Gemini Live Duplex 1 can see, listen and talk at the same time. (Source: https://x.com/OfficialLoganK/status/2133291819282886742)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Gemini Live Duplex 1 and Gemini Live 1 in AI Studio (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291717407494608"/>
+    <link rel="related" href="https://x.com/GoogleAIStudio/status/2133291717407494608"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291717407494608</id>
+    <published>2026-12-16T20:02:34Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GoogleAIStudio</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Live-action promo, no UI: Duplex 1 interrupting a pitch rehearsal on request, rapid back-and-forth debate, guessing whiteboard drawings live and judging outfits through the camera. Try it at ai.studio/live-duplex.
+• 0:07 Try Duplex in AI Studio and give it rules for when to jump in: Try Gemini Live Duplex 1 at ai.studio/live-duplex. Because it listens while it talks, you can give it a rule up front, such as telling it to interrupt you whenever you slip into jargon during a pitch rehearsal, and it will cut in mid-sentence. (Source: https://x.com/GoogleAIStudio/status/2133291717407494608)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Decisions API: Sorting 20,000 wedding photos with Gemini Decision 2 (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133282246601912774"/>
+    <link rel="related" href="https://x.com/DynamicWebPaige/status/2133282246601912774"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133282246601912774</id>
+    <published>2026-12-16T19:24:56Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@DynamicWebPaige</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Demo app: a client.decisions.create call with gemini-decision-2 runs five mixed checks per photo in one pass with 0 output tokens, sorts 20,000 files into buckets, and compares latency and cost with a model writing JSON; 3,000 album keepers selected.
+• 0:16 Cull a huge photo and video archive in one pass per file: Run several mixed checks on each photo in one Decisions call, for example a yes/no is_sharp, a moment category and a candid score, then sort files into buckets like Ceremony, Portraits and Reception. Sorting 20,000 mixed photos and videos with five checks per file cost $1.78 in total. (Source: https://x.com/DynamicWebPaige/status/2133282246601912774)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Evals &amp; agent loops: Agent eval gates: from PR to production sizing (X article)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133265804770619735"/>
+    <link rel="related" href="https://x.com/GoogleCloudTech/status/2133265804770619735"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133265804770619735</id>
+    <published>2026-12-16T18:19:36Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Put a free pre-merge gate before any eval tokens: Run ruff, pip-audit and pytest on a plain CPU runner when a PR opens (under 30 seconds, no cloud credentials), so broken or vulnerable changes stop before containers are built or evaluation tokens are spent.
+• Stage agents on a zero-traffic Cloud Run tag: Deploy each staging revision behind a tagged dark URL (--tag sha-&lt;commit&gt; with --no-traffic), require IAM bearer tokens, and use --session-affinity so multi-turn sessions stay on one revision while checks run.
+• Use Gemini as an independent judge with adk eval: Don&#x27;t let a model grade itself. The guide keeps a Gemma 4 endpoint as the agent under test and runs adk eval with Gemini 3.8 Flash as the auto-rater, checking exact tool trajectory, semantic equivalence (5 samples, pass on 3 of 5), tool-use efficiency, groundedness (hallucinations_v1) and policy safety.
+• Load-test with the tool-call multiplier in mind: Each tool-using question can trigger several sequential LLM calls (K = 2 here), so U concurrent users produce 2U model calls. Run a small concurrent multi-turn smoke test against the dark revision with a P95 latency ceiling, and size capacity with Little&#x27;s Law: required RPCs/sec = concurrent users x K / target P95.
+• Use Workload Identity Federation instead of JSON keys: Let GitHub Actions exchange a short-lived OIDC token for temporary Google Cloud permissions instead of storing service account JSON keys in GitHub Secrets. Scrub any production prompts with Sensitive Data Protection before adding them to your golden eval set. (Source: https://x.com/GoogleCloudTech/status/2133265804770619735)</summary>
+  </entry>
+  <entry>
+    <title>Gemini Notebook (NotebookLM) › Studio outputs: Immersive Audio Overviews in Gemini Notebook (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133255134331502683"/>
+    <link rel="related" href="https://x.com/Gemini_Notebook/status/2133255134331502683"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133255134331502683</id>
+    <published>2026-12-16T17:37:12Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@Gemini_Notebook</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Promo clip: music and sound effects, accents in 80+ languages, up to 10 speakers, then the Customize Audio Overview flow (Immersive beta format, Suggested shows or Custom prompt, Generate now) producing a dramatized history episode.
+• Set hosts, roles, music and sound effects: Immersive Audio Overviews add music and sound effects, and you can set up to 10 hosts and their roles (single speaker, co-anchors, host plus guest and so on). Available to Pro and Ultra users on mobile and web first, rolling out to Free users over the coming weeks.
+• 0:20 Make an Immersive Audio Overview: Click Audio Overview to open Customize Audio Overview, choose the Immersive (beta) format, then pick one of the Suggested shows or choose Custom and describe the show you want before clicking Generate now. (Source: https://x.com/Gemini_Notebook/status/2133255134331502683)</summary>
+  </entry>
+  <entry>
+    <title>Gemini app › Desktop apps (Mac &amp; Windows): Gemini app for Windows: Alt+G mini chat, window sharing and connected folders</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133248076739661946"/>
+    <link rel="related" href="https://x.com/GeminiApp/status/2133248076739661946"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133248076739661946</id>
+    <published>2026-12-16T17:09:09Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GeminiApp</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Press Alt+G for mini chat on Windows: In the Gemini app for Windows, press Alt+G to open mini chat over any app, share a window to get help with what&#x27;s on screen, and connect local folders so Gemini can organize and edit files on your PC. Mini chat and window sharing work with Workspace accounts too; connected folders are for personal accounts (18+) and not available in the EEA, UK, Switzerland or Nigeria. (Source: https://x.com/GeminiApp/status/2133248076739661946)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Agents &amp; /swarm: Migrating 110+ WordPress posts to Hugo with Antigravity /swarm (Mete Atamel)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133239227991351739"/>
+    <link rel="related" href="https://x.com/rseroter/status/2133239227991351739"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133239227991351739</id>
+    <published>2026-12-16T16:34:00Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Kick off a big migration with one /swarm prompt: Mete Atamel moved 110+ WordPress posts to Hugo with a single prompt: &quot;/swarm Yes please import all missing blog posts from wordpress and also make sure the formatting/links from oldly and newly imported blog posts are good as much as possible. In the end, tell me what you did.&quot; The whole audit, import, cleanup, deploy and verification took about 15 minutes of wall-clock time.
+• Audit before migrating: Before changing files, have Antigravity compare the old site with your repo. Querying the public WordPress.com REST API instead of scraping pages surfaced missing posts, a near-duplicate title and local posts that weren&#x27;t imports at all.
+• Give workers disjoint ownership plus a read-only verifier: The swarm coordinator split the work by directory so no two workers could edit the same file (two importers by year range and a polisher for existing posts), and added a read-only verifier that waited for every author to post done, then built the site and checked every image and link. Result: no merge conflicts.
+• Spot-check a diverse sample before pushing: Before committing, ask Antigravity to pick around 10 varied pages (code blocks, embeds, galleries, rewritten links) to check in a local preview.
+• Point the agent at the browser tab with the error: When a deploy failed, telling Antigravity &quot;There&#x27;s a netlify error, you can see in one of my tabs&quot; was enough: through Chrome DevTools MCP it read the open deploy page, found the error and handed the fix back to the right worker. (Source: https://x.com/rseroter/status/2133239227991351739)</summary>
+  </entry>
+  <entry>
+    <title>Gemini app › Desktop apps (Mac &amp; Windows): Gemini app for Mac: free computer use, Apple app connections and files beside chat (thread)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133238511910396355"/>
+    <link rel="related" href="https://x.com/GeminiApp/status/2133238511910396355"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133238511910396355</id>
+    <published>2026-12-16T16:31:09Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@GeminiApp</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Hand off clicking and form-filling to computer use on Mac: Computer use in the Gemini app for Mac is now free of charge. Hand it clicking, typing and form-filling across your files, apps and the web, such as prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.
+• Connect Apple Mail, Notes, Reminders, Calendar and Messages: On Mac you can connect Apple Mail, Notes, Reminders, Calendar and Messages to Gemini. Use it to pull follow-ups from texts and emails into Reminders, turn trip notes into Calendar events, or prep for tomorrow&#x27;s meetings from your Notes.
+• Turn local files into docs, decks and sheets beside the chat: Connected folders, notes, CSVs or PDFs can be turned into a doc, deck, spreadsheet or web app in Google Workspace, or into .docx, .pptx and .xlsx files. Each draft opens in a tab next to your chat so you can review and refine it before saving. (Source: https://x.com/GeminiApp/status/2133238511910396355)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Evals &amp; agent loops: Tuning evaluation metrics to your agent&#x27;s domain (Google Developers blog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133226896515289339"/>
+    <link rel="related" href="https://x.com/rseroter/status/2133226896515289339"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133226896515289339</id>
+    <published>2026-12-16T15:45:00Z</published>
+    <updated>2026-12-17T04:56:29-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Start with a built-in AutoRater, then add domain graders: A built-in AutoRater in the Gemini platform Evaluation Service needs no rubrics or reference answers: it writes a checklist from each conversation and your agent&#x27;s instructions, which is good for triage. To hill-climb fixes reliably, add graders tuned to your domain.
+• Use the simplest grader for each check: Use Python for rules you can check directly in the trace, fixed yes/no rubrics for rules that need judgment but hold in every session, and a two-step judge (first write a checklist for this conversation, then grade it) when each conversation has its own goal. Add weights in Python when some failures are worse than others.
+• Count missed failures and false alarms separately: Calibrate judges against human labels from a domain expert, not another model. Overall agreement misleads when failures are rare: if 2 of 20 sessions fail, a judge that passes all 20 still agrees 90% of the time while missing both failures.
+• Pin fixed rubrics for rules that never change: Built-in AutoRaters write new rubrics every run, which adds noise for stable rules: across three identical runs, 7 of 24 sessions changed verdict. Register calibrated metrics as shared, read-only resources so a score change means the agent changed.
+• Grade each sub-agent by filtering the trace: A StepBasedLLMMetric can preprocess the trace in Python, for example keeping only the user&#x27;s turns, hand-offs and one sub-agent&#x27;s events, so the judge isn&#x27;t distracted and you can see which sub-agent caused a failure.
+• Let your coding agent build the metrics with the customization skill: The agent-platform-autorater-customization skill inspects your session traces, proposes checks with failure counts and quotes, writes the grader code and reruns it during calibration. You sign off three times: what counts as good, Agree/Disagree on each grade, and the calibrated metrics before they&#x27;re registered. (Source: https://x.com/rseroter/status/2133226896515289339)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Workspace &amp; team plans: Antigravity for Google Workspace accounts: plans, setup and admin controls</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132979003937968482"/>
@@ -651,163 +830,5 @@
     <author><name>@rseroter</name></author>
     <category term="edition-2026-12-11"/>
     <summary>• Use two-layer IAM with keyless identities for agent-to-agent access: To keep autonomous multi-agent systems from having over-privileged access, the linked guide (with code) uses two-layer IAM with keyless identities for securing machine-to-machine access to Gemini Enterprise agents. (Source: https://x.com/rseroter/status/2131056514018504842)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Skills &amp; plugins: AlphaFold Kinome and an Antigravity skill</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2131030343545442684"/>
-    <link rel="related" href="https://x.com/osanseviero/status/2131030343545442684"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2131030343545442684</id>
-    <published>2026-12-10T14:16:41Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@osanseviero</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• AlphaFold Kinome comes with a skill for Antigravity: Google DeepMind&#x27;s AlphaFold Kinome release (150 million+ kinase signaling predictions across six species in the AlphaFold Database) ships with a skill for Antigravity. (Source: https://x.com/osanseviero/status/2131030343545442684)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Meet &amp; recaps: Video recaps in Google Meet (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2131029963365060823"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2131029963365060823"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2131029963365060823</id>
-    <published>2026-12-10T14:15:10Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Video recaps of missed meetings: open the meeting summary email in Gmail and click &quot;Watch video recap&quot;.
-• Get a video recap of a recorded meeting: Google Meet now makes video recaps of recorded meetings that capture the details, decisions and action items in a short video. To watch one, open the auto-generated meeting summary email in Gmail and click &quot;Watch video recap&quot;. (Source: https://x.com/GoogleWorkspace/status/2131029963365060823)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Remote agents: Inside the new Antigravity remote agents cloud workbench</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130778010223567186"/>
-    <link rel="related" href="https://x.com/rseroter/status/2130778010223567186"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130778010223567186</id>
-    <published>2026-12-09T21:34:00Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Remote agents work across web, desktop app and CLI: Remote agents give you a full cloud development workbench that works across the web, the Antigravity Desktop App, and the Antigravity CLI (agy). The linked walkthrough demonstrates remote agent sessions. (Source: https://x.com/rseroter/status/2130778010223567186)</summary>
-  </entry>
-  <entry>
-    <title>Gemini app › Image styles &amp; editing: Edit images in Gemini with Nano Banana 3</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130728393855398019"/>
-    <link rel="related" href="https://x.com/GeminiApp/status/2130728393855398019"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130728393855398019</id>
-    <published>2026-12-09T18:16:50Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GeminiApp</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Edit one element and keep the rest: In the Gemini app, Nano Banana 3 lets you select, recolor, resize or erase specific elements while keeping the rest of your image intact, free of charge. (Source: https://x.com/GeminiApp/status/2130728393855398019)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › Vision &amp; perception: Promptable visual perception with Nano Banana 3</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130704471000834083"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2130704471000834083"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130704471000834083</id>
-    <published>2026-12-09T16:41:47Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Use Nano Banana 3 for segmentation, depth and surface normals: Nano Banana 3 handles 2D segmentation, depth estimation and 3D surface normals out of the box, steered in plain English. It beats the prior best zero-shot models on all 6 segmentation benchmarks listed in the guide.
-• Define the RGB contract, generate a PNG, then decode: To get a dense map from Nano Banana 3: (1) in the prompt, say what to predict and how to encode it in RGB (for example distinct solid colors on pure black for segmentation); (2) call the model with mime_type image/png; (3) run lightweight post-processing that decodes the pixels into masks, depth or surface normals.
-• Add a clause to resolve ambiguous 3D geometry: Add a clause to the perception prompt to settle ambiguous geometry, for example predicting surface normals as if the closest foreground cart had disappeared (treated as transparent), or choosing whether depth stops at a glass surface or goes through it. (Source: https://x.com/GoogleAIStudio/status/2130704471000834083)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gemini agent &amp; minis: Gemini agent is multiplayer: 10 things to know</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130689521482362935"/>
-    <link rel="related" href="https://x.com/Saboo_Shubham_/status/2130689521482362935"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130689521482362935</id>
-    <published>2026-12-09T15:42:22Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@Saboo_Shubham_</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Build coworker agents called minis in plain language: In the Gemini agent you can build specialized coworker agents (minis) in plain language, giving them standing responsibilities, feedback and new skills. Personal minis run on your behalf, access only what you grant and talk only to you.
-• Team minis start with no access to anything private: Team minis get their own verified corporate identity and their own Workspace account. They start with zero access to anything private and see only what you share.
-• Hand off work from AI Inbox or @mention a mini: Hand off multi-step work in one click from Gmail&#x27;s AI Inbox, or @ mention a mini in Chat or Docs.
-• Save any process as a skill; use partner plugins: In the Gemini agent, save any process as a skill your team can run. There are 20+ partner plugins, including Atlassian, GitHub, HubSpot, ServiceNow and Stripe.
-• Admins can manage agents, models and spend in one console: One admin console manages or blocks every agent, connector and skill and tracks spend in real time, and every task runs in its own sandbox. The agent is optimized for Gemini 4 Neon; admins can opt in to Claude Opus 5.5 and Sonnet 5.5, with OpenAI models coming soon. (Source: https://x.com/Saboo_Shubham_/status/2130689521482362935)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Caching &amp; cost: How Google Cloud spend caps work</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130453596978454975"/>
-    <link rel="related" href="https://x.com/rseroter/status/2130453596978454975"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130453596978454975</id>
-    <published>2026-12-09T00:04:54Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Set Google Cloud spend caps to pause Gemini API usage: Google Cloud spend caps let you pause usage on the Gemini API, the Gemini platform or Cloud Run when you reach your spending limit. The linked post explains how they work. (Source: https://x.com/rseroter/status/2130453596978454975)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › Editing &amp; layers: Rotoscope a video into a transparent overlay with Nano Banana 3 (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130418102714425777"/>
-    <link rel="related" href="https://x.com/DynamicWebPaige/status/2130418102714425777"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130418102714425777</id>
-    <published>2026-12-08T21:43:51Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@DynamicWebPaige</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Demo of Nano Banana 3 alpha-matting a dog across frames of a clip and compositing it onto new backgrounds. The technique is described in the post.
-• Rotoscope a video into a transparent overlay for about $0.40: Batch-rotoscope an 8-second video into a transparent overlay for roughly $0.40: pull the subject out of the video with background TRANSPARENT, then run Nano Banana 3 (background TRANSPARENT, 2K). Drop the resulting .mov or .webm alpha layer onto any video. (Source: https://x.com/DynamicWebPaige/status/2130418102714425777)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Releases &amp; changelog: Antigravity 2.39.0 release highlights</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130407542497173511"/>
-    <link rel="related" href="https://x.com/rseroter/status/2130407542497173511"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130407542497173511</id>
-    <published>2026-12-08T21:01:53Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Antigravity 2.39.0 highlights: Antigravity 2.39.0 adds forking of local conversations, personal Gemini API key support, a redesigned sidebar with status groups and pinned items, instant setting search, and consolidated request/review permissions. (Source: https://x.com/rseroter/status/2130407542497173511)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › In Antigravity &amp; Workspace: Nano Banana 3 in Antigravity</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130383646628417612"/>
-    <link rel="related" href="https://x.com/antigravity/status/2130383646628417612"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130383646628417612</id>
-    <published>2026-12-08T19:26:56Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@antigravity</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Generate project assets with Antigravity&#x27;s image subagent: Nano Banana 3 is built into Antigravity through an image generation subagent that supports exact hex codes and font faces, transparent backgrounds, crisper text rendering, and stronger consistency across multi-turn edits. (Source: https://x.com/antigravity/status/2130383646628417612)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › Image generation API: Developer&#x27;s guide to Nano Banana 3</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130355530116092109"/>
-    <link rel="related" href="https://x.com/rseroter/status/2130355530116092109"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130355530116092109</id>
-    <published>2026-12-08T17:35:13Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>• Choose size and thinking level for Nano Banana 3: In the Nano Banana 3 API, generate at 1K or 2K natively or upscale to 4K or 8K; 2K is recommended for dense text or fine texture. Set thinking_level to high for complex multi-step prompts, medium for balance, or minimal for fast simple generations.
-• Set background to transparent to guarantee transparency: Set background to transparent in the image response format (with mime_type image/png or unset) when you need a transparent image. With background auto, the model decides from your prompt.
-• Ground images in web or image search: For prompts that depend on live web content, recent events or real-world landmarks, enable GoogleSearch in tools with search_types web_search (time-sensitive or factual prompts), image_search (visual fidelity to a landmark or object), or both.
-• Mask edits: PNG mask at the base image&#x27;s exact size, 2K or under: For binary mask edits, supply a lossless PNG mask the same pixel size as the base image (white = edit, black = keep), mark it with reference_type mask and the opaque base image with base_image, and keep base images at 2K or under, then upsample afterward.
-• Sketch on the image for softer edits: For more natural blending than a strict mask, pass an image annotated with sketches, doodles, arrows or boxes along with a text prompt (soft-mask editing); Nano Banana 3 edits the marked region and blends the lighting and shadows across the rest. (Source: https://x.com/rseroter/status/2130355530116092109)</summary>
-  </entry>
-  <entry>
-    <title>Gemini Notebook (NotebookLM) › Studio outputs: Comics in Gemini Notebook (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130352308068524537"/>
-    <link rel="related" href="https://x.com/Gemini_Notebook/status/2130352308068524537"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130352308068524537</id>
-    <published>2026-12-08T17:22:24Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@Gemini_Notebook</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>The Comic feature in Gemini Notebook: click Comic and steer the story with a specific prompt.
-• Turn notes into revisable comics: In Gemini Notebook (formerly NotebookLM), click &quot;Comic&quot; to turn a topic into an educational comic strip: Nano Banana 3 turns your notes and ideas into revisable multi-panel comics, and you can customize the visual style, language, format and length. A specific prompt steers the story, for example &quot;Summarize Act I of Macbeth highlighting key characters and plot points&quot;. (Source: https://x.com/Gemini_Notebook/status/2130352308068524537)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Settings &amp; visibility: Antigravity: context window visibility (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130104762607484967"/>
-    <link rel="related" href="https://x.com/antigravity/status/2130104762607484967"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130104762607484967</id>
-    <published>2026-12-06T20:36:34Z</published>
-    <updated>2026-12-11T16:19:51-07:00</updated>
-    <author><name>@antigravity</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>The context and quota indicator in Antigravity: where to turn it on and the breakdown it shows when clicked.
-• A bigger context window is not automatically better: Antigravity&#x27;s team notes that a larger context window doesn&#x27;t mean better quality and can purely increase quota usage, which is why you can now enable context window usage and quota visualization in settings.
-• Turn on the context and quota indicator: Under Settings &gt; Appearance &gt; Advanced Settings, turn on the &quot;Context and quota indicator&quot; (off by default) to see how full your context window is. Click the small pie-chart indicator left of the send button for a breakdown: context window used, instructions and tools, conversation and free space, plus the 5-hour and weekly model quota remaining. (Source: https://x.com/antigravity/status/2130104762607484967)</summary>
   </entry>
 </feed>
