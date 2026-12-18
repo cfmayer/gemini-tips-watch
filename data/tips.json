@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-17T04:56:29-07:00",
+ "last_run": "2026-12-18T05:04:43-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -78,6 +78,14 @@
    "edition": "2026-12-17",
    "window": "2026-12-16/2026-12-17",
    "tips_added": 42,
+   "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18",
+   "window": "2026-12-17/2026-12-18",
+   "tips_added": 26,
    "sources_added": 13,
    "source_summaries_updated": 0
   }
@@ -4431,6 +4439,498 @@
    ],
    "added_at": "2026-12-17T04:56:29-07:00",
    "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133725822980616416-v0010",
+   "posted_at": "2026-12-18T00:47:33Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Manage Remote Control chats and paired computers in the sidebar",
+   "tip": "When you run Antigravity on more than one computer, active Remote Control conversations appear in the app sidebar alongside local and cloud chats. Click the environment picker in the composer to target This computer, a Remote cloud sandbox, or any online paired machine, and use the web Plugins page computer switcher to view and toggle plugins, skills, and MCP servers per machine.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725822980616416",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:10",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133725850440802570-v0001",
+   "posted_at": "2026-12-18T00:47:40Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Dictate prompts on Antigravity web with Ctrl+M",
+   "tip": "Click the microphone icon in the Antigravity web composer or press Ctrl+M to dictate prompts with real-time transcription, built to stay responsive even on slower connections.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725850440802570",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133725877850546527-v0003",
+   "posted_at": "2026-12-18T00:47:46Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Start a two-way Live Voice session on Antigravity web",
+   "tip": "Click the audio-wave button in the Antigravity web composer to launch a two-way spoken conversation powered by Gemini Live, with live captions, saved transcripts, and selectable voices (Fola, Arlo, Cleo, Finn) that you can change later in Settings.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725877850546527",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:03",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133725905440673923-v0002",
+   "posted_at": "2026-12-18T00:47:53Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Preview HTML, CSV, and SVG artifacts right in the web side pane",
+   "tip": "In Antigravity web's Artifacts side pane, preview interactive HTML dashboards, formatted CSV and TSV tables, and zoomable images and SVGs without leaving the chat. Toggle between Preview and raw Code (< >), filter the file tree, and inspect version-control change indicators.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725905440673923",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:02",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133725932485566607-v0007",
+   "posted_at": "2026-12-18T00:47:59Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Commands & CLI",
+   "title": "Ask read-only side questions with /btw without interrupting your agent",
+   "tip": "Type /btw in Antigravity web chats or remote CLI sessions to ask a quick, read-only side question while an agent is still working. On the web, the answer appears in an isolated Side Question card above the composer so it never interrupts or clutters the main conversation thread.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725932485566607",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:07",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133725982578078196-v0002",
+   "posted_at": "2026-12-18T00:48:11Z",
+   "author": "antigravity",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Commands & CLI",
+   "title": "Cycle Antigravity CLI modes with Shift+Tab and expand logs with Ctrl+O",
+   "tip": "In the Antigravity CLI, press Shift+Tab to cycle between default, accept-edits, and plan modes, and press Ctrl+O to expand collapsed shell command output while the agent runs.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133725982578078196",
+   "source_id": "x-2133725794681725145",
+   "video_timestamp": "0:02",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133673008145498177",
+   "posted_at": "2026-12-17T21:17:41Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-17",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Managed Agents",
+   "title": "Provision a hosted Linux agent sandbox in one Interactions API call",
+   "tip": "Call client.interactions.create(agent=\"antigravity-preview-09-2026\", environment=\"remote\", input=...) with api_version=\"v1beta\" to spin up a hosted Linux sandbox where the agent can write and execute code, manage files, search the web, create triggers, and run on schedules.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "source_id": "x-2133673008145498177",
+   "related_urls": [
+    "https://aistudio.google.com/docs/managed-agents-quickstart"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133673008145498177-v0014",
+   "posted_at": "2026-12-17T21:17:41Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-17",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Managed Agents",
+   "title": "Swap Managed Agent models and built-in tools in place in AI Studio",
+   "tip": "Open a Managed Agent's Configuration tab in Google AI Studio (aistudio.google.com/agent-dashboard) to switch models (such as upgrading to Gemini 4 Neon) and toggle built-in tools like Code Execution, Google Search, and URL Context without redeploying.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "source_id": "x-2133673008145498177",
+   "video_timestamp": "0:14",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133673008145498177-v0028",
+   "posted_at": "2026-12-17T21:17:41Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-17",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Managed Agents",
+   "title": "Schedule Cron or Webhook triggers and run them on demand",
+   "tip": "Under the Triggers tab in Google AI Studio, create recurring Cron schedules or Webhook triggers for a Managed Agent, or click the Run icon on any trigger row to execute it immediately.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "source_id": "x-2133673008145498177",
+   "video_timestamp": "0:28",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133673008145498177-v0043",
+   "posted_at": "2026-12-17T21:17:41Z",
+   "author": "GoogleAIStudio",
+   "date": "2026-12-17",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Managed Agents",
+   "title": "Inspect /workspace files, network allowlists, and bound credentials",
+   "tip": "Use the Interactions tab to inspect every turn, tool call, and token count; browse persistent /workspace files in Files & environment; and manage outbound domain allowlists and bound Bearer token credentials under Network & credentials.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "source_id": "x-2133673008145498177",
+   "video_timestamp": "0:43",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Run parallel AI code reviewers with severity voting",
+   "tip": "Before opening a massive agent-generated PR, run multiple automated AI reviewers in parallel and have them vote on severity so only issues multiple reviewers agree on get flagged, cutting single-reviewer noise.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843-2",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Interrogate massive diffs interactively in Antigravity",
+   "tip": "Instead of reading thousands of generated lines sequentially, open the PR in Antigravity and ask targeted questions against the diff—how data flow changes across modified modules, why a state transition holds, or whether a function can be simplified—alongside a side-by-side diff of the riskiest modules.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843-3",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Audit test coverage through a generated TESTING.md first",
+   "tip": "Have your AI assistant generate a TESTING.md summarizing every test suite run in the PR, what behaviors each suite verifies, and how tests executed. Scan TESTING.md for missing edge cases or mocked-out assertions, then open only the questionable test files.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843-4",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Inspect PR architecture visually with repo-walkthrough",
+   "tip": "Turn a large PR diff or repository into an interactive dependency graph and video walkthrough with the open-source repo-walkthrough tool so you can trace how files connect and catch structural issues before merging.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843-5",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Run parallel Gemini sub-agents for multi-viewport visual QA",
+   "tip": "Launch your web app across phone, tablet, and laptop viewports simultaneously and have Gemini sub-agents inspect screenshots and video recordings in parallel; let a coordinator agent filter false positives and surface only actionable UI defects.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133604470655180843-6",
+   "posted_at": "2026-12-17T16:45:20Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-17",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "Use audio review and a final cleanup pass on huge PRs",
+   "tip": "Reduce reading fatigue by converting long PR notes into an audio-review webpage with per-paragraph playback and completion checkboxes, then finish with a dedicated prompt asking your AI assistant to simplify over-engineered code, remove dead code and unused imports, and add varied-type data tests.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "source_id": "x-2133604470655180843",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133578801363784147-v0015",
+   "posted_at": "2026-12-17T15:03:20Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-17",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Tap the Gemini sparkle in Gmail for hands-free Gmail Live prep",
+   "tip": "Tap the Gemini sparkle icon in the top-right corner of the Gmail app to open Gmail Live and ask spoken questions across your inbox—such as pulling flight numbers and times for an upcoming trip or asking a follow-up to extract client meeting prep and action items from recent emails.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2133578801363784147",
+   "source_id": "x-2133578801363784147",
+   "video_timestamp": "0:15",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133634586261262414-v0004",
+   "posted_at": "2026-12-17T18:45:01Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-17",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Turn Docs, PDFs, or Word files into narrated videos in Google Vids",
+   "tip": "On desktop in Google Vids, choose Docs to video, pick a Google Doc, PDF, or Word file from Drive, set the video type (such as Summary), duration, and visual style (for example, 3D illustration), then review and edit the Gemini-generated scene script and AI voiceover before clicking Create.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2133634586261262414",
+   "source_id": "x-2133634586261262414",
+   "video_timestamp": "0:04",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133623536015360270",
+   "posted_at": "2026-12-17T18:01:06Z",
+   "author": "GeminiApp",
+   "date": "2026-12-17",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Connect Gmail, Photos, Drive, Calendar, and Maps in Gemini agent",
+   "tip": "Tap Agent in Gemini's left menu (free for eligible users in the U.S., Canada, Australia, and South Korea on Android, iOS, web, macOS, and Windows) to catch expiring credits buried in old emails, pair reminders with documents pulled from Google Photos, file a photographed document into the right Google Drive folder, or pull nearby Google Maps ideas ahead of a trip.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2133623536015360270",
+   "source_id": "x-2133623342573949182",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133608662740418984",
+   "posted_at": "2026-12-17T17:02:00Z",
+   "author": "rseroter",
+   "date": "2026-12-17",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Access 25 Google doc sets via Developer Knowledge API and MCP with no auth",
+   "tip": "Point your coding agent at Google's Developer Knowledge API or MCP server without authentication to search and fetch up-to-date Markdown across 25 Google developer doc sets using documents.searchDocumentChunks, documents.get, documents.batchGet, and citation-grounded answerQuery.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2133608662740418984",
+   "source_id": "x-2133608662740418984",
+   "related_urls": [
+    "https://developers.google.com/knowledge/api#unauthenticated-access"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133645910496436310",
+   "posted_at": "2026-12-17T19:30:00Z",
+   "author": "rseroter",
+   "date": "2026-12-17",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Grade sandbox agent outcomes with Harbor on the Gemini platform",
+   "tip": "Use the preview of Harbor support in the Google Cloud Gemini platform Evaluation Service to test agents against actual container outcomes rather than chat replies or logs: package each task with instruction.md, environment/Dockerfile, task.toml, and a post-run tests/test.sh verifier.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2133645910496436310",
+   "source_id": "x-2133645910496436310",
+   "related_urls": [
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133705550709846412",
+   "posted_at": "2026-12-17T23:27:00Z",
+   "author": "rseroter",
+   "date": "2026-12-17",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Build deterministic JVM agents with ADK for Java 2.0 graph workflows",
+   "tip": "ADK for Java 2.0 (Java 17+) lets you compose LlmAgent, FunctionNodes, ToolNodes.asNode, and nested sub-workflows in a strongly typed graph that validates port types at construction time, passes typed return values directly between nodes, sets per-node retries/timeouts via NodeConfig, and pauses for human approval with FunctionNodes.requestInput(...).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2133705550709846412",
+   "source_id": "x-2133705550709846412",
+   "related_urls": [
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133629243128938661",
+   "posted_at": "2026-12-17T18:23:47Z",
+   "author": "Firebase",
+   "date": "2026-12-17",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Generate and edit images in-app with Nano Banana 3 in Firebase AI Logic",
+   "tip": "Call model gemini-nano-banana-3 through the Firebase AI Logic SDKs for image generation and conversational editing directly from mobile and web apps (billing required; gemini-4-hydrogen stays available without billing for general multimodal tasks).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2133629243128938661",
+   "source_id": "x-2133629243128938661",
+   "related_urls": [
+    "https://goo.gle/3XlLhGa"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133650437274534200",
+   "posted_at": "2026-12-17T19:48:00Z",
+   "author": "rseroter",
+   "date": "2026-12-17",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Give Antigravity Compose Previews, Crashlytics, and profiling via Android CLI",
+   "tip": "Install the official Android CLI plugin and 40+ Android skills for Antigravity so your coding agent can render Compose Previews without an emulator, inspect live Firebase Crashlytics crashes and heap dumps, mirror physical devices via Android Device Hub, and run system traces or APK/R8 analysis.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2133650437274534200",
+   "source_id": "x-2133650437274534200",
+   "related_urls": [
+    "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+   ],
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133765971722862673-v0007",
+   "posted_at": "2026-12-18T03:27:05Z",
+   "author": "Saboo_Shubham_",
+   "date": "2026-12-17",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Automate weekly PR testing with a 3-agent Gemini 4 Neon + Google ADK team",
+   "tip": "Split scheduled PR triage across three Google ADK agents running Gemini 4 Neon on Google Cloud: a Product Manager agent hands out the week's PRs, an Engineer agent clones (git clone --depth 50) and tests each PR in a terminal, and a Reporter agent renders an interactive A2UI review table for a quick human first-pass check before merging.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Saboo_Shubham_/status/2133765971722862673",
+   "source_id": "x-2133765971722862673",
+   "video_timestamp": "0:07",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133259181268615501",
+   "posted_at": "2026-12-16T17:53:17Z",
+   "author": "PicardParis",
+   "date": "2026-12-16",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Build a multi-layer parallax game with Nano Banana 3 layers and Antigravity /goal",
+   "tip": "Combine Nano Banana 3's layer generation with an Antigravity /goal plan.md workflow to generate separated parallax background layers and wire up a playable 16-bit game in under 30 minutes.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/PicardParis/status/2133259181268615501",
+   "source_id": "x-2133259181268615501",
+   "related_urls": [
+    "https://medium.com/google-cloud/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-2e49a2123a28"
+   ],
+   "credit": "rseroter",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
   }
  ],
  "sources": [
@@ -5675,6 +6175,206 @@
    "date": "2026-12-16",
    "added_at": "2026-12-17T04:56:29-07:00",
    "edition": "2026-12-17"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Five Antigravity remote updates across app, web, and CLI (thread with 7 clips)",
+   "duration_s": 18,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Seven short UI clips (6-18 s each): Remote Control conversations in the sidebar with environment switcher (This computer, Remote cloud, paired machines), Ctrl+M voice dictation on web, Gemini Live Voice with selectable voices (Fola, Arlo, Cleo, Finn), Artifacts side-pane preview for HTML/CSV/SVG with Code toggle, and /btw side questions in both web and Antigravity CLI (also showing Shift+Tab mode cycling and Ctrl+O log expansion).",
+   "id": "x-2133725794681725145",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2133725794681725145",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Managed Agents",
+   "title": "Gemini Managed Agents in Google AI Studio (video)",
+   "duration_s": 56,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "related_urls": [
+    "https://aistudio.google.com/docs/managed-agents-quickstart"
+   ],
+   "summary": "UI walkthrough of Gemini Managed Agents in AI Studio: Configuration tab (editing model to Gemini 4 Neon and toggling built-in tools), Triggers tab (creating Cron/Webhook schedules and running on demand), Interactions log, persistent /workspace file viewer, and Network & credentials (domain allowlists and bound Bearer tokens).",
+   "id": "x-2133673008145498177",
+   "author": "GoogleAIStudio",
+   "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "Prompting & workflows",
+   "subcategory": "Evaluating outputs",
+   "title": "7 practical ways to review massive agent-generated PRs (YK Sugi, X article)",
+   "related_urls": [
+    "https://x.com/i/article/2133601984108171264"
+   ],
+   "id": "x-2133604470655180843",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Using Gmail Live (Gemini Live in Gmail) for business travel (video)",
+   "duration_s": 60,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Mobile walkthrough: tapping the Gemini sparkle icon in Gmail opens Gmail Live for hands-free voice queries that pull flight numbers/times and client meeting prep items from recent emails.",
+   "id": "x-2133578801363784147",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2133578801363784147",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Turn Docs, PDFs, or Word files into videos in Google Vids (video)",
+   "duration_s": 47,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Desktop UI demo of Google Vids Docs to video: pick a Drive document, choose video type (Summary), duration (1 min), and visual style (3D illustration), then review/edit the Gemini-generated script and AI voiceover before creating.",
+   "id": "x-2133634586261262414",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2133634586261262414",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Real-world Gemini agent workflows across Google apps (thread)",
+   "id": "x-2133623342573949182",
+   "author": "GeminiApp",
+   "url": "https://x.com/GeminiApp/status/2133623342573949182",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Google Developer Knowledge API & MCP with unauthenticated access",
+   "related_urls": [
+    "https://developers.google.com/knowledge/api#unauthenticated-access"
+   ],
+   "id": "x-2133608662740418984",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2133608662740418984",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Evaluating sandbox agents with Harbor on Gemini platform (Google Developers blog)",
+   "related_urls": [
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+   ],
+   "id": "x-2133645910496436310",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2133645910496436310",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "ADK for Java 2.0: graph-based workflows for production JVM agents (Google Developers blog)",
+   "related_urls": [
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"
+   ],
+   "id": "x-2133705550709846412",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2133705550709846412",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Firebase AI Logic SDK adds Nano Banana 3 image generation",
+   "related_urls": [
+    "https://goo.gle/3XlLhGa"
+   ],
+   "id": "x-2133629243128938661",
+   "author": "Firebase",
+   "url": "https://x.com/Firebase/status/2133629243128938661",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Android CLI updates, 40+ skills, and official Antigravity plugin (Android Developers blog)",
+   "related_urls": [
+    "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+   ],
+   "id": "x-2133650437274534200",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2133650437274534200",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Evals & agent loops",
+   "title": "Open-source weekly PR-testing AI team on Gemini 4 Neon + Google ADK (video)",
+   "duration_s": 39,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Fast demo of a 3-agent OpenBot workflow built on Gemini 4 Neon, Google ADK, A2UI 1.0, and Google Cloud: Product Manager dispatches weekly PRs, Engineer clones and tests each PR in a terminal, and Reporter outputs an interactive review table.",
+   "id": "x-2133765971722862673",
+   "author": "Saboo_Shubham_",
+   "url": "https://x.com/Saboo_Shubham_/status/2133765971722862673",
+   "date": "2026-12-17",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Building a 12-layer parallax game with Nano Banana 3 layers and Antigravity",
+   "related_urls": [
+    "https://medium.com/google-cloud/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-2e49a2123a28"
+   ],
+   "id": "x-2133259181268615501",
+   "author": "PicardParis",
+   "url": "https://x.com/PicardParis/status/2133259181268615501",
+   "date": "2026-12-16",
+   "added_at": "2026-12-18T05:04:43-07:00",
+   "edition": "2026-12-18"
   }
  ],
  "schema_version": 2
