@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-18T05:04:43-07:00",
+ "last_run": "2026-12-19T05:03:34-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -87,6 +87,14 @@
    "window": "2026-12-17/2026-12-18",
    "tips_added": 26,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19",
+   "window": "2026-12-18/2026-12-19",
+   "tips_added": 16,
+   "sources_added": 8,
    "source_summaries_updated": 0
   }
  ],
@@ -4931,6 +4939,316 @@
    "credit": "rseroter",
    "added_at": "2026-12-18T05:04:43-07:00",
    "edition": "2026-12-18"
+  },
+  {
+   "id": "x-2133982099204145365",
+   "posted_at": "2026-12-18T17:45:54Z",
+   "author": "patloeber",
+   "date": "2026-12-18",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "System instructions & agents",
+   "title": "Use model ID gemini-helium and paste the official migration prompt",
+   "tip": "Call model gemini-helium (no '4' prefix) on free or paid tiers across GenerateContent and the Interactions API (1M context window, 64K synchronous output limit, default high thinking). To upgrade an existing codebase, paste the official docs migration prompt referencing aistudio.google.com/docs/models/gemini-helium.md and the gemini-api-dev SKILL.md into your coding agent.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/patloeber/status/2133982099204145365",
+   "source_id": "x-2133982099204145365",
+   "related_urls": [
+    "https://aistudio.google.com/docs/whats-new-gemini-helium?e=0"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133982099204145365-2",
+   "posted_at": "2026-12-18T17:45:54Z",
+   "author": "patloeber",
+   "date": "2026-12-18",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Caching & cost",
+   "title": "Dial latency and spend with five thinking levels including minimal",
+   "tip": "gemini-helium supports five thinking levels: minimal (near-off thinking for fast chat, extraction, and classification), low (high-throughput light reasoning), medium (interactive coding and UI prototyping), high (default), and xhigh (hard multi-step coding and agents). Evaluate across levels with a high max_output_tokens so answers are not truncated, then pick the lowest thinking_level that meets your quality bar.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/patloeber/status/2133982099204145365",
+   "source_id": "x-2133982099204145365",
+   "related_urls": [
+    "https://aistudio.google.com/docs/whats-new-gemini-helium?e=0"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133982099204145365-3",
+   "posted_at": "2026-12-18T17:45:54Z",
+   "author": "patloeber",
+   "date": "2026-12-18",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "System instructions & agents",
+   "title": "Use automatic video processing by default—pass it explicitly on background calls",
+   "tip": "Omitting processing on a video part with gemini-helium defaults to 'auto' on synchronous requests, routing short clips statically and long recordings agentically for up to 88% token savings. Requests with background=true fall back to 'static', so pass processing='auto' explicitly on background video calls, or override individual parts with 'static' or 'agentic'.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/patloeber/status/2133982099204145365",
+   "source_id": "x-2133982099204145365",
+   "related_urls": [
+    "https://aistudio.google.com/docs/whats-new-gemini-helium?e=0"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133982099204145365-4",
+   "posted_at": "2026-12-18T17:45:54Z",
+   "author": "patloeber",
+   "date": "2026-12-18",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Caching & cost",
+   "title": "Keep default rendered-page PDF processing to avoid double-billing text tokens",
+   "tip": "When processing options are omitted on gemini-helium, PDFs send rendered 288 DPI page_image layers only instead of duplicating extracted embedded text. Only set content_layers to ['page_image', 'page_text'] when you explicitly need extracted PDF text alongside rendered images, because requesting page_text bills the extra extracted text tokens.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/patloeber/status/2133982099204145365",
+   "source_id": "x-2133982099204145365",
+   "related_urls": [
+    "https://aistudio.google.com/docs/whats-new-gemini-helium?e=0"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134105894296444929",
+   "posted_at": "2026-12-19T01:57:49Z",
+   "author": "_philschmid",
+   "date": "2026-12-18",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "System instructions & agents",
+   "title": "Pick the right model across the current Gemini lineup",
+   "tip": "Use gemini-helium for fast everyday agentic work and chat (replacing last-generation Hydrogen), neon for coding and complex work, carbon for deepest long-horizon debugging (use Carbon or Neon in place of last-generation Argon), and titanium for frontier cyber via Fairwind. Pair Neon or Carbon as planner with Helium for parallel subagents and scoped edits.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/_philschmid/status/2134105894296444929",
+   "source_id": "x-2134105894296444929",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133990061561553301-v0000",
+   "posted_at": "2026-12-18T18:17:32Z",
+   "author": "antigravity",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Map a large repo before your first PR with /swarm on Gemini Helium High",
+   "tip": "Start a new conversation on Gemini Helium High, run /swarm, and assign four read-only workers non-overlapping areas (such as @triggers-map, @test-runners, @cache-artifacts, and @docs-repro) to scan directories like .github/workflows/ in parallel instead of reading dozens of files sequentially.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133990061561553301",
+   "source_id": "x-2133990061561553301",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133990061561553301-v0015",
+   "posted_at": "2026-12-18T18:17:32Z",
+   "author": "antigravity",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Track parallel workers in the Board UI Overview and Graph tabs",
+   "tip": "Click Open the Board UI after starting a /swarm to monitor per-worker progress bars on the Overview tab, then switch to the Graph tab to inspect the coordinator-to-worker topology and live timestamped coordination logs.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133990061561553301",
+   "source_id": "x-2133990061561553301",
+   "video_timestamp": "0:15",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133990061561553301-v0034",
+   "posted_at": "2026-12-18T18:17:32Z",
+   "author": "antigravity",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Require file:line citations, an unverified list, and a handoff brief",
+   "tip": "Prompt your read-only /swarm to return a Mermaid flowchart LR diagram, a Markdown findings table citing exact file:line evidence, a 'Could not verify from local files' section (for external items like branch protection rulesets or runner queue times) with Status: 0 files edited, and a concise handoff brief with local pre-PR test commands before starting edits.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2133990061561553301",
+   "source_id": "x-2133990061561553301",
+   "video_timestamp": "0:34",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134015827892658548-v2922",
+   "posted_at": "2026-12-18T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Choose between /orchestrator, /swarm, and /teamwork—or combine them",
+   "tip": "Use /orchestrator as a daily driver for planning, testing, and repo edits (defaulting to Gemini Neon High as planner plus a faster executor that hands test failures back to the planner); use /swarm for parallel, non-overlapping tasks (avoid pointing multiple swarm workers at the same file); and use /teamwork for multi-hour or multi-day tasks. You can also select Orchestrator in the model picker and run /swarm so the planner delegates parallel sub-tasks.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2134015827892658548",
+   "source_id": "x-2134015827892658548",
+   "video_timestamp": "29:22",
+   "related_urls": [
+    "https://x.com/i/broadcasts/2EmXENLjVpaoWA"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134015827892658548-v1641",
+   "posted_at": "2026-12-18T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Pair cross-provider workers and judges—and know waiting agents sleep free",
+   "tip": "In a multi-model swarm, assign fast Gemini workers to generate separate deliverables in parallel and a judge from another provider (such as Claude Sonnet 5.5) to score them on a rubric and post a scoreboard—cross-model verification catches single-model blind spots, and waiting agents sleep on the message board without burning tokens until mentioned or unblocked.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2134015827892658548",
+   "source_id": "x-2134015827892658548",
+   "video_timestamp": "16:41",
+   "related_urls": [
+    "https://x.com/i/broadcasts/2EmXENLjVpaoWA"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134015827892658548-v1914",
+   "posted_at": "2026-12-18T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Web debugging",
+   "title": "Preview HTML inline or open an embedded /browser inside Antigravity",
+   "tip": "Run /browser to launch an embedded browser directly inside your Antigravity workspace for local web pages, or click the Toggle preview icon in the top-right corner of an HTML file's code tab to render it inline.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2134015827892658548",
+   "source_id": "x-2134015827892658548",
+   "video_timestamp": "19:14",
+   "related_urls": [
+    "https://x.com/i/broadcasts/2EmXENLjVpaoWA"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134015827892658548-v0619",
+   "posted_at": "2026-12-18T19:59:56Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Enable third-party models, centralize Skills, and separate Antigravity quotas",
+   "tip": "Third-party models like Claude are opt-in: enable them at console.cloud.google.com/gemini/settings (AI developer tools → Model availability) or gemini.admin.google.com (Configurations → Third-party and partner models), where execution stays inside Google's infrastructure. Share Connectors, Agents, Skills, and Plugins once under Workspace Library, assign user licenses manually after admin setup, and remember AI Studio and Antigravity prepaid credit buckets are separate (and even 100% Claude chats log minor Gemini context-compression tokens).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleCloudTech/status/2134015827892658548",
+   "source_id": "x-2134015827892658548",
+   "video_timestamp": "06:19",
+   "related_urls": [
+    "https://x.com/i/broadcasts/2EmXENLjVpaoWA"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134033773813739994",
+   "posted_at": "2026-12-18T21:11:14Z",
+   "author": "rseroter",
+   "date": "2026-12-18",
+   "topic": "Antigravity",
+   "subcategory": "Releases & changelog",
+   "title": "Use Antigravity v2.42.0's sectioned settings, browser Add to Chat, and image zoom",
+   "tip": "Antigravity v2.42.0 reorganizes settings into Preferences, Agent, and System sections, adds Add to Chat context directly from the built-in browser picker, enables trackpad pinch zoom on images, introduces interactive in-chat automation cards, and adds 16 new partner plugins to the Marketplace.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2134033773813739994",
+   "source_id": "x-2134033773813739994",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2133929091329822816-v0004",
+   "posted_at": "2026-12-18T14:15:16Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-18",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Triage mornings with Gmail AI Inbox's To-dos, Topics, and Bundled views",
+   "tip": "Gmail AI Inbox replaces the chronological list with three sections: Suggested to-dos (action items scanned in the background with one-click Open, checkmark, and pin controls), Topics to catch up on (project-grouped one-line email summaries), and Bundled for you Beta (lower-priority categories like Newsletters, Delivery tracking, and Calendar updates labeled Read Often, Read Occasionally, or Rarely Open).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2133929091329822816",
+   "source_id": "x-2133929091329822816",
+   "video_timestamp": "0:04",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134044779034079659-v0029",
+   "posted_at": "2026-12-18T21:54:58Z",
+   "author": "Gemini_Notebook",
+   "date": "2026-12-18",
+   "topic": "Gemini Notebook (NotebookLM)",
+   "subcategory": "Studio outputs",
+   "title": "Switch Audio Overviews to Immersive BETA and customize hosts and tone",
+   "tip": "Click Audio Overview in Gemini Notebook on web or mobile and select the Immersive BETA format card (alongside Deep Dive and Brief) to add music and soundscapes, then customize tone, accent, music, sound effects, and 1–10 hosts across 80+ languages.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Gemini_Notebook/status/2134044779034079659",
+   "source_id": "x-2134044779034079659",
+   "video_timestamp": "0:29",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134103938714804496",
+   "posted_at": "2026-12-19T01:50:03Z",
+   "author": "GeminiApp",
+   "date": "2026-12-18",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Delegate inbox-to-browser paperwork tasks to Gemini Helium",
+   "tip": "Start a task with Gemini Helium in the Gemini app (now the default model for the Gemini agent, and selectable via Auto or the model menu for Plus, Pro, and Ultra subscribers) to pull records like vet paperwork from your inbox, compare options such as pet insurance plans, and with your permission fill enrollment details in your browser before handing control back to you to finish.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2134103938714804496",
+   "source_id": "x-2134103938714804496",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
   }
  ],
  "sources": [
@@ -6375,6 +6693,127 @@
    "date": "2026-12-16",
    "added_at": "2026-12-18T05:04:43-07:00",
    "edition": "2026-12-18"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "System instructions & agents",
+   "title": "What's new in Gemini Helium: model ID, minimal thinking, auto video & PDF defaults (Google AI Studio docs)",
+   "related_urls": [
+    "https://aistudio.google.com/docs/whats-new-gemini-helium?e=0"
+   ],
+   "id": "x-2133982099204145365",
+   "author": "patloeber",
+   "url": "https://x.com/patloeber/status/2133982099204145365",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "System instructions & agents",
+   "title": "Current Gemini model lineup: Helium, Neon, Carbon, and Titanium",
+   "id": "x-2134105894296444929",
+   "author": "_philschmid",
+   "url": "https://x.com/_philschmid/status/2134105894296444929",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Using Gemini Helium with /swarm in Google Antigravity to map a repo (video)",
+   "duration_s": 59,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "59s walkthrough on Google's JAX repo: running /swarm on Gemini Helium High spawns 4 read-only workers across 37 .github/workflows/ files in parallel, tracked in the Board UI Overview and Graph tabs, producing a Mermaid PR CI architecture diagram, file:line evidence table, unverified local-files list, and pre-PR handoff brief.",
+   "id": "x-2133990061561553301",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2133990061561553301",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "How to build multi-model swarms in Google Antigravity (Google Cloud Tech broadcast)",
+   "duration_s": 2053,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "related_urls": [
+    "https://x.com/i/broadcasts/2EmXENLjVpaoWA"
+   ],
+   "summary": "34m broadcast covering Antigravity Enterprise/Workspace setup (prepaid credits, enabling Claude in Cloud/Workspace admin, centralized Library for skills/plugins, quota buckets), live /orchestrator and multi-model /swarm demos (Gemini workers + Claude judge, Swarm UI Graph & Message Board, /browser and inline HTML preview), and Q&A on when to use /orchestrator vs /swarm vs /teamwork.",
+   "id": "x-2134015827892658548",
+   "author": "GoogleCloudTech",
+   "url": "https://x.com/GoogleCloudTech/status/2134015827892658548",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "post",
+   "topic": "Antigravity",
+   "subcategory": "Releases & changelog",
+   "title": "Antigravity v2.42.0 changelog: 17 quality-of-life improvements",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "id": "x-2134033773813739994",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2134033773813739994",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Behind the scenes of Gmail AI Inbox with UX Designer Alice Yu (video)",
+   "duration_s": 47,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "47s walkthrough of Gmail AI Inbox's centralized card view: Suggested to-dos with Open/checkmark/pin actions, Topics to catch up on with project-grouped one-line summaries, and Bundled for you Beta grouping low-priority mail by reading habit.",
+   "id": "x-2133929091329822816",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2133929091329822816",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini Notebook (NotebookLM)",
+   "subcategory": "Studio outputs",
+   "title": "Immersive Audio Overviews rolled out to all Gemini Notebook users (video)",
+   "duration_s": 40,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "40s clip showcasing Immersive Audio Overviews with sound effects, music, and multiple voices, plus selecting the Immersive BETA format card inside the Audio Overview menu alongside Deep Dive and Brief.",
+   "id": "x-2134044779034079659",
+   "author": "Gemini_Notebook",
+   "url": "https://x.com/Gemini_Notebook/status/2134044779034079659",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
+  },
+  {
+   "type": "post",
+   "topic": "Gemini app",
+   "subcategory": "Gemini agent & Live",
+   "title": "Running multi-step inbox-to-browser tasks with Gemini Helium in the Gemini app",
+   "id": "x-2134103938714804496",
+   "author": "GeminiApp",
+   "url": "https://x.com/GeminiApp/status/2134103938714804496",
+   "date": "2026-12-18",
+   "added_at": "2026-12-19T05:03:34-07:00",
+   "edition": "2026-12-19"
   }
  ],
  "schema_version": 2
