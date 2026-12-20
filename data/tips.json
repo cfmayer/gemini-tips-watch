@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-19T05:03:34-07:00",
+ "last_run": "2026-12-20T04:58:31-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -95,6 +95,14 @@
    "window": "2026-12-18/2026-12-19",
    "tips_added": 16,
    "sources_added": 8,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20",
+   "window": "2026-12-19/2026-12-20",
+   "tips_added": 10,
+   "sources_added": 2,
    "source_summaries_updated": 0
   }
  ],
@@ -5249,6 +5257,196 @@
    "source_id": "x-2134103938714804496",
    "added_at": "2026-12-19T05:03:34-07:00",
    "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134374159211741691",
+   "posted_at": "2026-12-19T19:43:48Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Build a custom Antigravity app theme with /theme",
+   "tip": "Type /theme in Antigravity app chat and describe a prompt, mood board, or screenshot; the agent turns it into a shareable theme with light and dark palettes, syntax highlighting, and animated Home and Chat wallpapers that you can apply in one click.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2134374159211741691",
+   "source_id": "x-2134374159211741691",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374159211741691-2",
+   "posted_at": "2026-12-19T19:43:48Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Apply a new theme from the plugin link, and revert under Appearance",
+   "tip": "In Antigravity App v2.42.0 or later (desktop app only; not yet in Antigravity Web), /theme saves the theme as a global plugin under ~/.gemini/config/plugins/ and refreshes it without switching your active theme. Click the plugin link the agent returns (or open Plugins > Installed) and click Apply on the theme card under Themes; switch presets or revert to Default anytime under Settings > Appearance > Preset.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2134374159211741691",
+   "source_id": "x-2134374159211741691",
+   "related_urls": [
+    "https://antigravity.google/docs/themes/"
+   ],
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374159211741691-3",
+   "posted_at": "2026-12-19T19:43:48Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Describe mood, palette, mode, and wallpapers in the /theme prompt",
+   "tip": "Tell /theme the mood, palette, light or dark mode, and whether you want Home or Chat wallpapers. The docs' starter prompts ask for paired light and dark themes, CSS-animated SVG wallpapers, keeping the reading column clear and legible, WCAG AA contrast, and honoring prefers-reduced-motion. Ask /theme again to adjust colors, syntax highlighting, contrast, or wallpapers, or edit the generated themes/<id>.json and assets/ files directly.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2134374159211741691",
+   "source_id": "x-2134374159211741691",
+   "related_urls": [
+    "https://antigravity.google/docs/themes/"
+   ],
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374189876367820-v0005",
+   "posted_at": "2026-12-19T19:43:56Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Import terminal themes into the Antigravity CLI with /theme import",
+   "tip": "Custom themes are live in the Antigravity CLI: use /theme import to pull in terminal themes from GitHub or a local file, or /theme new to build and live-preview your own. The demo imports https://github.com/tinted-theming/schemes/blob/spec-0.11/base16/catppuccin-mocha.yaml, which is saved as ~/.gemini/antigravity-cli/themes/catppuccin-mocha.json and applied right away.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134374189876367820",
+   "source_id": "x-2134374159211741691",
+   "video_timestamp": "0:05",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374189876367820-v0013",
+   "posted_at": "2026-12-19T19:43:56Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Preview and switch CLI color schemes in the /theme picker",
+   "tip": "Run /theme with no arguments to open the Color Scheme picker: the list on the left (built-in schemes such as terminal, solarized, tokyo night, and adaptive, plus your custom themes) updates a live preview on the right as you arrow through it, and Enter applies the highlighted scheme. adaptive follows the terminal's background, drawing with the Light scheme while it is light and the Dark scheme while it is dark.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134374189876367820",
+   "source_id": "x-2134374159211741691",
+   "video_timestamp": "0:13",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374189876367820-v0029",
+   "posted_at": "2026-12-19T19:43:56Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Add a theme from the picker's + New custom theme… option",
+   "tip": "In the /theme picker, choose + New custom theme…, then Import from local file or GitHub URL, and paste a path or a https://github.com/.../blob/... URL (or pick Create new theme in editor). Imported themes such as Dracula are appended to the picker list so you can switch back and forth.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134374189876367820",
+   "source_id": "x-2134374159211741691",
+   "video_timestamp": "0:29",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134374193865031913",
+   "posted_at": "2026-12-19T19:43:57Z",
+   "author": "antigravity",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Know which theme formats the CLI imports and how to tweak native JSON",
+   "tip": "/theme import auto-detects Base16/Base24 YAML, Ghostty, Windows Terminal JSON, iTerm2 .itermcolors, and native Antigravity JSON; remote imports must be https:// GitHub URLs. Native JSON can set base (inherit a built-in scheme), paintScreen (paint the terminal background with the scheme's bg color), colors (UI roles such as accent, diff, and search highlights), and code (syntax tokens). Sessions watch ~/.gemini/antigravity-cli/themes/ and reload changes automatically; /theme delete removes a custom scheme. You can also ask the CLI agent to write a native JSON theme file into that directory.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/antigravity/status/2134374193865031913",
+   "source_id": "x-2134374159211741691",
+   "related_urls": [
+    "https://antigravity.google/docs/themes/"
+   ],
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134346049582227679-v0001",
+   "posted_at": "2026-12-19T17:52:07Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Add DeepMind's Science plugin from Customizations",
+   "tip": "To use Google DeepMind's open-source science skills in Antigravity, open Customizations in the left sidebar, go to the Build with Google tab, and click Add next to Science; the plugin's Skills tab (Skills 40) lists the included skills, such as chembl-database, clinvar-database, and alphafold-database.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/DynamicWebPaige/status/2134346049582227679",
+   "source_id": "x-2134346049582227679",
+   "video_timestamp": "0:01",
+   "related_urls": [
+    "https://github.com/google-deepmind/science-skills"
+   ],
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134346049582227679-v0008",
+   "posted_at": "2026-12-19T17:52:07Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Ask science questions in plain language and let the skills run",
+   "tip": "With the Science plugin enabled, start a new conversation and describe the analysis: the demo asks the agent to analyze a COL6A2 variant for splicing impact and check ClinVar (returning a Ref vs Alt junction plot), to fetch the AlphaFold structure for TP53, analyze pLDDT and PAE domains, run Foldseek, and render it in PyMOL, and to profile EGFR across Open Targets, ChEMBL inhibitors, and clinical trials (returning a markdown profile). The agent picks and runs the relevant science skills itself.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/DynamicWebPaige/status/2134346049582227679",
+   "source_id": "x-2134346049582227679",
+   "video_timestamp": "0:08",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134346049582227679-3",
+   "posted_at": "2026-12-19T17:52:07Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-19",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Install science skills with npx, and keep custom skills outside the plugin folder",
+   "tip": "Outside the app UI, install the bundle with npx skills add google-deepmind/science-skills/. Skills use the uv package manager, so the agent asks approval to install uv the first time a skill runs (restart Antigravity afterwards); some skills such as AlphaGenome need an API key, while others such as ClinVar and OpenAlex work without one but get higher rate limits with one. Put customized or new skills in ~/.gemini/config/skills/ rather than the plugin installation directory, where updates overwrite changes.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/DynamicWebPaige/status/2134346049582227679",
+   "source_id": "x-2134346049582227679",
+   "related_urls": [
+    "https://github.com/google-deepmind/science-skills"
+   ],
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
   }
  ],
  "sources": [
@@ -6814,6 +7012,45 @@
    "date": "2026-12-18",
    "added_at": "2026-12-19T05:03:34-07:00",
    "edition": "2026-12-19"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Custom themes in the Antigravity app and CLI: /theme, imports, and the themes guide (thread with clips)",
+   "duration_s": 14,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "related_urls": [
+    "https://antigravity.google/docs/themes/",
+    "https://x.com/antigravity/status/2134374189876367820"
+   ],
+   "summary": "Thread introducing custom themes. The 14s app clip cycles through animated theme wallpapers (Kyoto midnight rain, abyssal jellyfish, sunken dragon) without showing steps; the 52s CLI clip (linked from the thread) shows /theme import with a GitHub Base16 URL, the /theme Color Scheme picker with live preview and adaptive mode, and adding Dracula via + New custom theme…. The linked docs cover applying app theme plugins, example /theme prompts, supported CLI import formats, and native JSON theme files.",
+   "id": "x-2134374159211741691",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2134374159211741691",
+   "date": "2026-12-19",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Google DeepMind science skills in Antigravity: install and genomics, structure, and drug-discovery demos (video)",
+   "duration_s": 45,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "related_urls": [
+    "https://github.com/google-deepmind/science-skills"
+   ],
+   "summary": "45s demo: adding the Science plugin under Customizations > Build with Google and browsing its 40 skills, then three prompts that run science skills for COL6A2 splicing analysis with ClinVar, TP53 AlphaFold structure analysis with Foldseek and PyMOL, and an EGFR drug and trials profile from Open Targets, ChEMBL, and ClinicalTrials.gov. The linked repo README covers npx install, uv and API-key prerequisites, and where to keep custom skills.",
+   "id": "x-2134346049582227679",
+   "author": "DynamicWebPaige",
+   "url": "https://x.com/DynamicWebPaige/status/2134346049582227679",
+   "date": "2026-12-19",
+   "added_at": "2026-12-20T04:58:31-07:00",
+   "edition": "2026-12-20"
   }
  ],
  "schema_version": 2
