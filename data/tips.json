@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-20T04:58:31-07:00",
+ "last_run": "2026-12-21T04:57:20-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -101,6 +101,14 @@
    "at": "2026-12-20T04:58:31-07:00",
    "edition": "2026-12-20",
    "window": "2026-12-19/2026-12-20",
+   "tips_added": 10,
+   "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21",
+   "window": "2026-12-20/2026-12-21",
    "tips_added": 10,
    "sources_added": 2,
    "source_summaries_updated": 0
@@ -5447,6 +5455,190 @@
    ],
    "added_at": "2026-12-20T04:58:31-07:00",
    "edition": "2026-12-20"
+  },
+  {
+   "id": "x-2134855269050163462",
+   "posted_at": "2026-12-21T03:35:34Z",
+   "author": "GeminiApp",
+   "date": "2026-12-20",
+   "topic": "Gemini app",
+   "subcategory": "Memory & chat import",
+   "title": "Import your memories from another AI app",
+   "tip": "To bring your preferences, style, and the key things your old AI knows about you: in Gemini, go to Settings → Import memory to Gemini, copy Gemini's suggested prompt into your other AI app, then paste its summary back into Gemini and tap “Add memory.”",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2134855269050163462",
+   "source_id": "x-2134855153945903390",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134855310074683501",
+   "posted_at": "2026-12-21T03:35:44Z",
+   "author": "GeminiApp",
+   "date": "2026-12-20",
+   "topic": "Gemini app",
+   "subcategory": "Memory & chat import",
+   "title": "Import your chat history from another AI app as a .zip",
+   "tip": "Request a data export from your other AI app (usually under Data controls or Privacy); it emails a link to download a .zip, which can take several hours up to a day. Then in Gemini go to Settings → Import memory to Gemini, tap “Add” under Import Chats, and upload the .zip (up to 5 GB).",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2134855310074683501",
+   "source_id": "x-2134855153945903390",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134855404450623688",
+   "posted_at": "2026-12-21T03:36:06Z",
+   "author": "GeminiApp",
+   "date": "2026-12-20",
+   "topic": "Gemini app",
+   "subcategory": "Memory & chat import",
+   "title": "Find, delete, and know the limits of imported chats",
+   "tip": "Imported chats appear in the left-hand Menu under “Chats,” marked with an imported chat icon. Delete a single chat from its More icon > Delete, or delete every conversation from one .zip with the trash icon next to that import entry in Settings. Only chat text comes over: images and files generated in the other app, and project files, are not imported (you can upload files to Gemini directly). Requires personalization in Gemini to be enabled and is available to users 18+.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2134855404450623688",
+   "source_id": "x-2134855153945903390",
+   "related_urls": [
+    "https://gemini.google/import-memory"
+   ],
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741095820980680-v0001",
+   "posted_at": "2026-12-20T20:01:53Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Group, sort, and filter sidebar conversations from the customize menu",
+   "tip": "Hover over the Pinned header in the left sidebar and click the slider-style customize icon to open the Customize Sidebar menu, which offers Group By, Sort By (for example Last Updated), an Archived Only toggle, and Advanced. Under Group By, choose Project to list threads under Projects: by project, Status to group them as Running and Idle, or None; pinned threads stay at the top either way.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741095820980680",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741095820980680-v0009",
+   "posted_at": "2026-12-20T20:01:53Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Collapse the sidebar's Plugins section",
+   "tip": "Hover over the Plugins header in the left sidebar and click the chevron (tooltip “Collapse Plugins”) to hide the plugin list for a cleaner workspace; click it again (“Expand Plugins”) to bring the list back.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741095820980680",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:09",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741124195520560-v0001",
+   "posted_at": "2026-12-20T20:02:00Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Fork a conversation at any turn, into the current folder or a new Git worktree",
+   "tip": "Hover over the message where you want to branch and click the fork icon in the row of actions under it, then choose Fork in Current Folder or Fork in New Git Worktree (the worktree option creates a git worktree of the repository with its own working copy). The new conversation opens with the history up to that turn and a “Forked from …” breadcrumb, so you can try a different approach without touching the original.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741124195520560",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741124195520560-v0009",
+   "posted_at": "2026-12-20T20:02:00Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Compare two runs side by side in Split View",
+   "tip": "Drag a conversation from the left sidebar into the main chat area and toward the right edge until the right half highlights as a drop zone, then drop it to open both conversations side by side, for example a fork next to its original.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741124195520560",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:09",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741151643033842-v0001",
+   "posted_at": "2026-12-20T20:02:06Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Keep prompting while a side panel is maximized with the floating composer",
+   "tip": "Maximize a diff, file, or browser tab (Maximize pane, ⇧⌘M) and a compact floating “Ask anything” pill stays docked at the bottom center. Click it to expand a full composer, send follow-ups without leaving full screen, and watch its status change (for example “1 Working”, then “Unread message”).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741151643033842",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741180923408760-v0001",
+   "posted_at": "2026-12-20T20:02:13Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Send a browser element or HTML artifact text to the agent with the element picker",
+   "tip": "Click the element picker icon (a cursor arrow in a dashed square) at the right of the built-in browser's address bar, hover to highlight an element on a live page or text inside an HTML artifact, and click it. Choose “Add to Chat” (⌘↵) to attach it as a context chip above the composer, such as <button> \"Promote canary\", or “Comment” (C) to leave an inline comment; repeat across tabs to attach several.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741180923408760",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134741208740028826-v0001",
+   "posted_at": "2026-12-20T20:02:20Z",
+   "author": "antigravity",
+   "date": "2026-12-20",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Drag a past conversation into the composer as a reference",
+   "tip": "Drag any past thread from the left sidebar and drop it onto the composer; it becomes an inline reference chip, and you can type your request after it, for example asking the agent to reuse decisions made in that earlier conversation.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2134741208740028826",
+   "source_id": "x-2134741051776565532",
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
   }
  ],
  "sources": [
@@ -7051,6 +7243,48 @@
    "date": "2026-12-19",
    "added_at": "2026-12-20T04:58:31-07:00",
    "edition": "2026-12-20"
+  },
+  {
+   "type": "thread",
+   "topic": "Gemini app",
+   "subcategory": "Memory & chat import",
+   "title": "Moving to Gemini: bring your memories and chat history from another AI app (thread)",
+   "related_urls": [
+    "https://gemini.google/import-memory",
+    "https://x.com/GeminiApp/status/2134855269050163462",
+    "https://x.com/GeminiApp/status/2134855310074683501"
+   ],
+   "summary": "Thread with the steps to import memories (Settings → Import memory to Gemini, paste the other app's summary of the suggested prompt, Add memory) and chat history (export a .zip from the other app, Add under Import Chats, upload up to 5 GB). The linked Gemini import page adds where imported chats appear, how to delete them, and what is not imported.",
+   "id": "x-2134855153945903390",
+   "author": "GeminiApp",
+   "url": "https://x.com/GeminiApp/status/2134855153945903390",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Five Antigravity app UI updates: sidebar, forking and Split View, floating composer, element picker, drag-in conversations (thread with clips)",
+   "duration_s": 13,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/",
+    "https://x.com/antigravity/status/2134741095820980680",
+    "https://x.com/antigravity/status/2134741124195520560",
+    "https://x.com/antigravity/status/2134741151643033842",
+    "https://x.com/antigravity/status/2134741180923408760",
+    "https://x.com/antigravity/status/2134741208740028826"
+   ],
+   "summary": "Recap thread of recent Antigravity app UI changes, each with a short clip. Sidebar clip (13s): the customize menu on the Pinned header with Group By Project/Status/None, Sort By, and Archived Only, plus collapsing the Plugins section. Forking clip (12s): the fork icon under a message with Fork in Current Folder and Fork in New Git Worktree, then dragging the original thread to the right edge for side-by-side Split View. Floating composer clip (8s): maximizing the Review pane leaves an “Ask anything” pill that expands into a composer. Element picker clip (11s): picking a button on a live page and text in an HTML report, each offering Comment or Add to Chat. Drag clip (5s): dropping a pinned conversation onto the composer as a reference chip.",
+   "id": "x-2134741051776565532",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2134741051776565532",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:57:20-07:00",
+   "edition": "2026-12-21"
   }
  ],
  "schema_version": 2

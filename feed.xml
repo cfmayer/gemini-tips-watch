@@ -5,8 +5,40 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-20T04:58:31-07:00</updated>
+  <updated>2026-12-21T04:57:20-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Gemini app › Memory &amp; chat import: Moving to Gemini: bring your memories and chat history from another AI app (thread)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2134855153945903390"/>
+    <link rel="related" href="https://x.com/GeminiApp/status/2134855153945903390"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2134855153945903390</id>
+    <published>2026-12-21T03:35:34Z</published>
+    <updated>2026-12-21T04:57:20-07:00</updated>
+    <author><name>@GeminiApp</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>Thread with the steps to import memories (Settings → Import memory to Gemini, paste the other app&#x27;s summary of the suggested prompt, Add memory) and chat history (export a .zip from the other app, Add under Import Chats, upload up to 5 GB). The linked Gemini import page adds where imported chats appear, how to delete them, and what is not imported.
+• Import your memories from another AI app: To bring your preferences, style, and the key things your old AI knows about you: in Gemini, go to Settings → Import memory to Gemini, copy Gemini&#x27;s suggested prompt into your other AI app, then paste its summary back into Gemini and tap “Add memory.”
+• Import your chat history from another AI app as a .zip: Request a data export from your other AI app (usually under Data controls or Privacy); it emails a link to download a .zip, which can take several hours up to a day. Then in Gemini go to Settings → Import memory to Gemini, tap “Add” under Import Chats, and upload the .zip (up to 5 GB).
+• Find, delete, and know the limits of imported chats: Imported chats appear in the left-hand Menu under “Chats,” marked with an imported chat icon. Delete a single chat from its More icon &gt; Delete, or delete every conversation from one .zip with the trash icon next to that import entry in Settings. Only chat text comes over: images and files generated in the other app, and project files, are not imported (you can upload files to Gemini directly). Requires personalization in Gemini to be enabled and is available to users 18+. (Source: https://x.com/GeminiApp/status/2134855153945903390)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Settings &amp; visibility: Five Antigravity app UI updates: sidebar, forking and Split View, floating composer, element picker, drag-in conversations (thread with clips)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2134741051776565532"/>
+    <link rel="related" href="https://x.com/antigravity/status/2134741051776565532"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2134741051776565532</id>
+    <published>2026-12-20T20:01:53Z</published>
+    <updated>2026-12-21T04:57:20-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>Recap thread of recent Antigravity app UI changes, each with a short clip. Sidebar clip (13s): the customize menu on the Pinned header with Group By Project/Status/None, Sort By, and Archived Only, plus collapsing the Plugins section. Forking clip (12s): the fork icon under a message with Fork in Current Folder and Fork in New Git Worktree, then dragging the original thread to the right edge for side-by-side Split View. Floating composer clip (8s): maximizing the Review pane leaves an “Ask anything” pill that expands into a composer. Element picker clip (11s): picking a button on a live page and text in an HTML report, each offering Comment or Add to Chat. Drag clip (5s): dropping a pinned conversation onto the composer as a reference chip.
+• 0:01 Group, sort, and filter sidebar conversations from the customize menu: Hover over the Pinned header in the left sidebar and click the slider-style customize icon to open the Customize Sidebar menu, which offers Group By, Sort By (for example Last Updated), an Archived Only toggle, and Advanced. Under Group By, choose Project to list threads under Projects: by project, Status to group them as Running and Idle, or None; pinned threads stay at the top either way.
+• 0:01 Fork a conversation at any turn, into the current folder or a new Git worktree: Hover over the message where you want to branch and click the fork icon in the row of actions under it, then choose Fork in Current Folder or Fork in New Git Worktree (the worktree option creates a git worktree of the repository with its own working copy). The new conversation opens with the history up to that turn and a “Forked from …” breadcrumb, so you can try a different approach without touching the original.
+• 0:01 Keep prompting while a side panel is maximized with the floating composer: Maximize a diff, file, or browser tab (Maximize pane, ⇧⌘M) and a compact floating “Ask anything” pill stays docked at the bottom center. Click it to expand a full composer, send follow-ups without leaving full screen, and watch its status change (for example “1 Working”, then “Unread message”).
+• 0:01 Send a browser element or HTML artifact text to the agent with the element picker: Click the element picker icon (a cursor arrow in a dashed square) at the right of the built-in browser&#x27;s address bar, hover to highlight an element on a live page or text inside an HTML artifact, and click it. Choose “Add to Chat” (⌘↵) to attach it as a context chip above the composer, such as &lt;button&gt; &quot;Promote canary&quot;, or “Comment” (C) to leave an inline comment; repeat across tabs to attach several.
+• 0:01 Drag a past conversation into the composer as a reference: Drag any past thread from the left sidebar and drop it onto the composer; it becomes an inline reference chip, and you can type your request after it, for example asking the agent to reuse decisions made in that earlier conversation.
+• 0:09 Collapse the sidebar&#x27;s Plugins section: Hover over the Plugins header in the left sidebar and click the chevron (tooltip “Collapse Plugins”) to hide the plugin list for a cleaner workspace; click it again (“Expand Plugins”) to bring the list back.
+• 0:09 Compare two runs side by side in Split View: Drag a conversation from the left sidebar into the main chat area and toward the right edge until the right half highlights as a drop zone, then drop it to open both conversations side by side, for example a fork next to its original. (Source: https://x.com/antigravity/status/2134741051776565532)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Settings &amp; visibility: Custom themes in the Antigravity app and CLI: /theme, imports, and the themes guide (thread with clips)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2134374159211741691"/>
@@ -805,34 +837,5 @@
 • Roll back experiments with /rewind: In the Antigravity app or CLI, /rewind reverts the conversation and project files to an earlier clean state after a failed experiment. The example is building a 3D Pop-Out Poster Studio from a flat poster that Nano Banana 3 splits into editable background, subject and text layers.
 • Draft swaps off-thread with /btw: In the Antigravity app or CLI, /btw drafts an aside prompt without disrupting the main thread, and /copy btw copies it to the clipboard. It is shown alongside /rewind in the Pop-Out Poster Studio example.
 • 0:18 Check the generated app with npm test: In the Antigravity CLI, run npm test to check that the generated app builds and passes its tests. (Source: https://x.com/antigravity/status/2131184327035658541)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Plans &amp; third-party agents: Use your Google AI Ultra plan in other coding agents (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130793188353085868"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2130793188353085868"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130793188353085868</id>
-    <published>2026-12-09T22:34:18Z</published>
-    <updated>2026-12-11T16:27:53-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Walkthrough of connecting a Google AI Ultra plan inside a third-party coding agent (OpenCode): /connect, pick &quot;Google AI Ultra plan&quot;, sign in, then choose a Gemini model.
-• Use your Google AI Ultra plan in other coding agents: In a 30-day pilot (through January 9, 2027), your personal Google AI Ultra plan works in Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi. Open the agent&#x27;s model provider settings, select Google AI Ultra plan, and connect the personal @gmail.com account that holds the subscription. These apps get a separate monthly allowance that leaves your other limits untouched.
-• Only connect your Ultra plan to the officially listed apps: Connecting your Google AI Ultra plan to apps that are not on the official eligible list, or to unofficial plugins or proxies, may result in permanent loss of access to the feature.
-• Work or shared plans need a Gemini API key instead: The Ultra-in-other-agents pilot needs a personal Google AI Ultra plan on a personal @gmail.com account held by the subscriber or paying family manager. Google AI Pro/Plus, Workspace, Education and shared family members are not supported; connect a paid Gemini API key instead.
-• Where to run Gemini 4 Neon with Ultra: With Google AI Ultra: Antigravity is best for everyday use and has the largest limits; third-party agents (pilot) draw from a separate pool; for high-volume use in third-party harnesses, use a Gemini API key.
-• 0:09 Connect your Ultra plan from inside OpenCode with /connect: In the OpenCode terminal agent, type /connect to start linking a Google AI Ultra plan. Pick &quot;Google AI Ultra plan&quot; in the &quot;Connect Google&quot; menu and sign in through the browser (the alternative shown is &quot;Gemini API key&quot;), then choose a Gemini model from &quot;Select model&quot;. (Source: https://x.com/GoogleAIStudio/status/2130793188353085868)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gemini agent &amp; minis: Gemini for business: a hands-on look by Peter Yang (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2130686732257448259"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2130686732257448259"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2130686732257448259</id>
-    <published>2026-12-09T15:31:17Z</published>
-    <updated>2026-12-11T16:27:53-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-11"/>
-    <summary>Gemini for business: building a writing-style skill with parallel sub-agents, choosing a model per agent task or Auto, and the connectors shown.
-• 0:36 Build a writing-style skill with parallel sub-agents: Prompt: &quot;Build a /peter-voice skill for my writing style by spinning up sub-agents to read my X, newsletter, and YouTube in parallel.&quot; Then invoke it, for example &quot;peter-voice write an example podcast guest pitch&quot;.
-• 0:59 Pick a model per agent task, or leave it on Auto: Pick a model per agent task from the model dropdown, or choose &quot;Auto&quot; so Gemini chooses the model. (Source: https://x.com/GoogleWorkspace/status/2130686732257448259)</summary>
   </entry>
 </feed>

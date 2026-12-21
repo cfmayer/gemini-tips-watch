@@ -146,6 +146,10 @@
   {
    "name": "Desktop apps (Mac & Windows)",
    "keywords": []
+  },
+  {
+   "name": "Memory & chat import",
+   "keywords": []
   }
  ],
  "Gemini Notebook (NotebookLM)": [
