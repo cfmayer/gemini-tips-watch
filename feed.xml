@@ -5,8 +5,102 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-22T04:57:45-07:00</updated>
+  <updated>2026-12-23T04:56:16-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Excaliflow: voice-controlled diagramming &amp; presentation with Gemini Live (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135631512007750132"/>
+    <link rel="related" href="https://x.com/Saboo_Shubham_/status/2135631512007750132"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135631512007750132</id>
+    <published>2026-12-23T07:00:05Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@Saboo_Shubham_</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>87s demo of the open-source Excaliflow app (built with Gemini 4 Neon in Antigravity and Gemini Live) creating a RAG pipeline flowchart by voice (0:03), adding a semantic search zone (0:13), wiring a human-approval feedback loop (0:24), styling nodes (0:39), and narrating an animated pan-and-zoom walkthrough (0:48).
+• 0:03 Build and present diagrams hands-free with Gemini Live (Excaliflow): The open-source Excaliflow app (in Shubhamsaboo/awesome-llm-apps, built with Gemini 4 Neon in Antigravity and Gemini Live&#x27;s Aoede voice) turns spoken prompts into flowcharts (0:03), splices new nodes into named dashed zones (0:13), adds backward conditional feedback arrows (0:24), applies natural-language styling such as cross-hatched fills (0:39), and runs an automated pan-and-zoom Presentation Mode that narrates each node step by step (0:48). (Source: https://x.com/Saboo_Shubham_/status/2135631512007750132)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Remote agents: Antigravity mobile app walkthrough: remote control, /swarm &amp; Cloud Run deploy (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135502136100217302"/>
+    <link rel="related" href="https://x.com/antigravity/status/2135502136100217302"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135502136100217302</id>
+    <published>2026-12-22T22:25:59Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>4m27s walkthrough of the native iOS and Android Antigravity mobile app covering the Devices switcher (0:20), Remote plugins and permission modes (0:34, 1:14), voice dictation and /swarm commands synchronized across two phones (1:23, 2:09), Turn activity and Files/Subagents sheets (2:50, 3:06), and opening a live deployed Cloud Run game (3:16).
+• 0:20 Switch between Remote and local machines from the mobile Devices sheet: In the Antigravity mobile app (iOS and Android), tap the top-left device dropdown (&quot;Remote&quot;) to open the Devices sheet and switch between All devices, Remote, or specific online computers—or tap &quot;Connect a Computer...&quot; to pair a new one—then select the target instance and project context above the prompt box when starting a new thread.
+• 1:14 Pick mobile autonomy levels and deploy free apps with Antigravity Apps: Browse Remote plugins under Settings -&gt; Plugins (including Google Cloud Antigravity Apps, which deploys up to 10 apps at no cost), and tap the permission chip next to the composer to switch between Request review (wait for human), Turbo (run without editing), and Auto (run indefinitely).
+• 2:09 Dictate build prompts, trigger /swarm, and follow live runs across iOS and Android: Tap the microphone icon to dictate a full app prompt, type / to select actions such as /swarm, /goal, /schedule, /search, or /cancel, and open the same thread on another phone (iOS or Android) to monitor synchronized subagents (cloud-setup, artist, app-builder) and confirm Terms of Service prompts inline.
+• 2:50 Inspect Turn activity logs, generated Files, and Subagents sheets on mobile: Tap the bottom &quot;subagent running&quot; chip to slide up the Turn activity sheet for step-by-step background logs, or open the top-right three-dot menu to browse generated and pinned Files and view Active vs. Previous subagents before tapping Open Link to launch the deployed Cloud Run app. (Source: https://x.com/antigravity/status/2135502136100217302)</summary>
+  </entry>
+  <entry>
+    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Prep for January&#x27;s &#x27;circling back&#x27; rush in 30 seconds with Gemini (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135488046610940396"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2135488046610940396"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135488046610940396</id>
+    <published>2026-12-22T21:30:00Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>46s Google Workspace clip outlining a three-step pre-holiday checklist: clear suggested to-dos in Gmail&#x27;s AI Inbox (0:06), pre-brief Gemini to draft a return-to-work project handoff doc (0:15), and ask Gemini in Google Calendar to book return-week meetings (0:27).
+• 0:06 Run a 3-step pre-holiday Gemini checklist across Gmail, Docs, and Calendar: Before heading out on break, clear suggested to-dos in Gmail&#x27;s AI Inbox (0:06), pre-brief Gemini to generate a single project handoff doc summarizing active work for when you return (0:15), and ask Gemini in Google Calendar to schedule key return-week meetings ahead of time (0:27). (Source: https://x.com/GoogleWorkspace/status/2135488046610940396)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Decisions API: Using decision models with A2UI + Typeahead live demo (blog &amp; video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135459105179410675"/>
+    <link rel="related" href="https://x.com/rseroter/status/2135459105179410675"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135459105179410675</id>
+    <published>2026-12-22T19:35:00Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>Google Developers Blog guide and 35s Typeahead screen recording showing a2ui-agent-experimental with gemini-decision-2 populating a Schedule meeting card live with 0 LLM calls (0:03), validating agenda inputs inline (0:10), and pruning components before falling back to A2UI Express on unmatched prompts (0:23–0:33).
+• Use a2ui-agent-experimental with gemini-decision-2 for 12x fewer UI tokens: Install a2ui-agent-experimental (PyPI) so a decision model handles UI choices—gate:needs_ui, route:template, optional components, and slot bindings—in parallel DecisionBatch calls while the LLM writes only content. Across 16 structured screens, DecisionFormat matched A2UI Express&#x27;s 93.8% pass rate with 12x fewer input tokens; use gemini-decision-2 when you need large catalogs (up to 262k tokens) or multimodal inputs (images, audio, video, PDFs).
+• Compose DecisionCascadeRouter, DecisionFormat, and ProseSurfaceUpgrader with threshold fallbacks: Run DecisionCascadeRouter before the LLM (default 0.7 threshold) to route known layouts to registered templates and send novel requests to A2UI Express with only pruned components. Pair it with DecisionFormat for slot binding, ProseSurfaceUpgrader to attach cards to plain-text replies, and server-side decision predicates (&gt;=0.5 threshold) for live field validation.
+• 0:03 Drive real-time typeahead cards with 0 LLM calls and fall back cleanly on unmatched prompts: In the A2UI Typeahead sample (gemini-decision-2 + gliner2-base-v1 at 0.70 threshold), a Schedule meeting card populates attendee, day, time, duration, and video link live as the user types with zero LLM calls and validates agenda rules inline; when a prompt like splitting a dinner bill matches no template, the router prunes the catalog to 12 of 18 components and falls back to A2UI Express (gemini-4-hydrogen). (Source: https://x.com/rseroter/status/2135459105179410675)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Workspace &amp; team plans: How to Enable Google Antigravity for Google Workspace</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135423873814278429"/>
+    <link rel="related" href="https://x.com/rseroter/status/2135423873814278429"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135423873814278429</id>
+    <published>2026-12-22T17:15:00Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>Step-by-step Google Workspace Super Admin walkthrough for purchasing Gemini Team seats, enabling pay-as-you-go overages, turning on Remote Control and third-party Claude models, and connecting the Antigravity desktop/CLI client.
+• Enable Antigravity seats and pay-as-you-go overages in Workspace Admin: As a Workspace Super Admin, go to Billing -&gt; Buy or upgrade to purchase Gemini Team Standard ($25/month, 30-day free trial) or Gemini Team Premium ($125/month) seats and assign them to users. To allow overages above quota, enable pay-as-you-go under Gemini Admin Console -&gt; Billing (which creates a Prepaid Google AI billing account), then turn on the pay-as-you-go above-quota toggle in Antigravity Admin Settings -&gt; Usage and spend.
+• Turn on Remote Control and third-party Claude models for Workspace accounts: In Antigravity Admin Settings, enable Remote Control and select allowed third-party models (Claude Opus 5.5 and Claude Sonnet 5.5); to expose Anthropic models in Gemini as well, enable them under Gemini Admin Console -&gt; Configurations. On each user&#x27;s computer, sign into Antigravity via Continue with Google, choose the Gemini Team plan, and toggle Settings -&gt; Application -&gt; Remote Control on (optionally setting a custom device name). (Source: https://x.com/rseroter/status/2135423873814278429)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Firebase &amp; app stacks: Ship AI features in your apps securely with Firebase AI Logic (6 server-side layers)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135418100619137228"/>
+    <link rel="related" href="https://x.com/Firebase/status/2135418100619137228"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135418100619137228</id>
+    <published>2026-12-22T16:52:03Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@Firebase</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>Firebase engineering guide detailing six server-side security layers for Gemini client apps: credential isolation and API key restrictions, App Check with Remote Config-gated replay protection, authenticated-users mode, per-user quotas and spend caps, locked server prompt templates, and 2nd Gen Cloud Function triggers.
+• Isolate Gemini credentials and restrict your Firebase API key: Route client AI calls through Firebase AI Logic so the Google-managed Firebase AI Logic Service Agent authorizes Gemini API requests server-side instead of shipping a Gemini API key in client bundles. In Google Cloud console, restrict the Firebase API key to firebasevertexai.googleapis.com, firebaseappcheck.googleapis.com, and needed Firebase services, remove generativelanguage.googleapis.com, and delete unused legacy Gemini Developer API keys.
+• Layer App Check replay protection, Auth mode, and per-user rate limits: Enforce Firebase App Check (permanently enforced across all projects on January 21, 2027) and gate useLimitedUseAppCheckTokens behind Firebase Remote Config (starting false, testing in Monitoring-only mode before enforcing). Enable authenticated-users mode in AI Logic -&gt; Settings so unauthenticated calls return 401, lower the default 100 RPM/user/region quota (GenerateContentRequestsPerMinutePerProjectPerUser), and set a Blaze spend cap budget slightly below your hard limit to account for usage reporting latency.
+• Lock server prompt templates and enforce paywalls with 2nd Gen Cloud Triggers: Move system instructions, schemas, and model names into locked server prompt templates and enable template-only mode to block raw client prompts (note: template-only mode currently blocks Gemini Live API and hybrid/on-device inference). To enforce plan caps or redact responses, deploy 2nd Gen Cloud Functions triggers (firebase-functions v7.2.5+) with beforeGenerateContent and afterGenerateContent, and force-refresh the client&#x27;s Firebase ID token right after upgrading a user&#x27;s custom claim since tokens cache for up to an hour. (Source: https://x.com/Firebase/status/2135418100619137228)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Skills &amp; plugins: Migrate from Claude Code to Antigravity (official docs)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135384522871148754"/>
+    <link rel="related" href="https://x.com/_philschmid/status/2135384522871148754"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135384522871148754</id>
+    <published>2026-12-22T14:38:38Z</published>
+    <updated>2026-12-23T04:56:16-07:00</updated>
+    <author><name>@_philschmid</name></author>
+    <category term="edition-2026-12-23"/>
+    <summary>Official Antigravity migration guide (shared by @_philschmid and @Saboo_Shubham_) covering the non-destructive /migrate-agent-settings skill for MCP servers, skills, slash commands, subagents, and CLAUDE.md, plus agy plugin import claude for installed plugins.
+• Import Claude Code settings non-destructively inside the Antigravity App: Run /migrate-agent-settings in any Antigravity conversation (or click &quot;Bring over my setup from other Agentic Developer Tools&quot; on the Home screen, or ask in plain English) to import Claude Code MCP servers (~/.claude.json and &lt;workspace&gt;/.mcp.json), skills (~/.claude/skills/*/SKILL.md), slash commands, subagents, and ~/.claude/CLAUDE.md into a single reversible plugin under ~/.gemini/config/plugins/&lt;plugin-name&gt;/ without modifying or deleting ~/.claude/.
+• How Claude Code tools, slash commands, and name clashes convert on import: During migration, ~/.claude/commands/*.md become skills with $ARGUMENTS and $1 rewritten into natural-language instructions, CLAUDE.md becomes rules/claude.md with trigger: always_on, and subagent tool grants map to Antigravity tools (Read/Glob/Grep -&gt; read_file, Edit/MultiEdit -&gt; edit_file, Write -&gt; write_file, Bash -&gt; run_command/manage_task, WebSearch/WebFetch -&gt; search_web). Any MCP server or subagent that clashes with built-in names (self, browser, research) is automatically prefixed with claude-.
+• Import installed Claude Code plugins with agy plugin import claude: For user-scope plugins under ~/.claude/plugins/, run agy plugin import claude (or pass a single plugin directory, add --force to re-import, or run agy plugin import to pull from both Claude Code and Gemini CLI) and verify with agy plugin list. It converts plugin.json, resolves ${CLAUDE_PLUGIN_ROOT} in .mcp.json, and translates hooks into hooks.json. If an imported MCP server declares ${VAR} variables, the plugin starts disabled until you fill in those values on its plugin page and toggle it on. (Source: https://x.com/_philschmid/status/2135384522871148754)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Commands &amp; CLI: Antigravity holiday theme screen recording showing /btw and Best of N (video)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135205459556474977"/>
@@ -712,111 +806,5 @@
 • Ask many questions about one input: Your shared input is billed once per request no matter how many questions you evaluate against it, with no output or thinking-token charges, so batch all your yes/no, choice and rubric questions about the same document, clip or transcript into one call.
 • Where a decision call fits in an agent: Use Gemini Decision 2 to verify screen state before an agent clicks, decide whether to call a tool, route a query to a faster Gemini model or escalate to deeper reasoning, rerank candidate documents or products in one request, and run dozens of compliance or rubric checks over contracts or agent histories of up to 256K tokens.
 • Use it from your existing framework: Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit and OpenCode as well as the google-genai SDKs. To start, get an API key in Google AI Studio and test prompts in the Decisions API Playground; enterprise teams can try it in public preview in Gemini for business. (Source: https://x.com/GoogleAIStudio/status/2132965473541029939)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Sorting 240 video clips with Gemini Decision 2 (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132958819831726556"/>
-    <link rel="related" href="https://x.com/DynamicWebPaige/status/2132958819831726556"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132958819831726556</id>
-    <published>2026-12-15T21:59:45Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@DynamicWebPaige</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Narrated demo: one Decision 2 call per clip answers a category choice, an indoor/outdoor yes/no and a 0-4 framing score, sorting 240 clips into 6 folders; compares latency and cost with a generative model writing JSON.
-• 0:06 Replace JSON-writing classifiers with one decision call: Instead of asking a generative model to write JSON labels, ask Decision 2 a choice question (category), a yes/no (indoor or outdoor) and a 0 to 4 score (shot framing) in one call per clip. Sorting 240 clips into 6 folders took about 700 ms per clip, over 80x faster than Gemini Flash writing JSON, and cost under $0.02 in total. (Source: https://x.com/DynamicWebPaige/status/2132958819831726556)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Gemini Decision 2 in the Decisions API (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132956308865523830"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2132956308865523830"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132956308865523830</id>
-    <published>2026-12-15T21:49:47Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Diagram-led clip: up to 256K tokens of multimodal input and up to 1,000 noul, choice or score questions per call, 0 output tokens, calibrated answers with confidence, then audio routing, robot-video risk scoring, shelf images and a 100-PDF signature check.
-• 0:02 Up to 1,000 questions per call: One Decisions API call takes up to 256K tokens of text, JSON, PDF, image, audio or video input and up to 1,000 questions, each a noul (yes/no), choice or score question.
-• 0:19 Read the confidence next to each answer: Each Decisions API answer comes back with a calibrated score and a separate confidence value. In the demo a collision-risk score of 1.41 out of 2.00 came back with confidence 0.36, a signal to look closer before acting. (Source: https://x.com/GoogleAIStudio/status/2132956308865523830)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Gemini Decision 2 use-case montage (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132956254595322110"/>
-    <link rel="related" href="https://x.com/_philschmid/status/2132956254595322110"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132956254595322110</id>
-    <published>2026-12-15T21:49:34Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@_philschmid</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Montage: PDF signature checks, live robot-video probability, a 210-page audit PDF scored against a security policy, audio call routing, tool ranking, and a Python call mixing video, image and audio inputs.
-• 0:06 Score long PDFs in one pass: Decision 2 can score a whole long document in one request: the demo checks a 210-page, 198K-token SOC 2 audit PDF against a security-policy question.
-• 0:16 Mix video, image and audio in one call: client.decisions.create with model gemini-decision-2 accepts a single input list that mixes video, image and audio parts, so one call can judge all of them together. (Source: https://x.com/_philschmid/status/2132956254595322110)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Build &amp; publish apps: Firestore Database view in AI Studio&#x27;s Build workspace</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132946277021233212"/>
-    <link rel="related" href="https://x.com/Firebase/status/2132946277021233212"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132946277021233212</id>
-    <published>2026-12-15T21:09:55Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@Firebase</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Browse and edit Firestore without leaving the editor: For any AI Studio app with Cloud Firestore enabled, the Database view in the Build workspace lets you browse root collections from a dropdown, move into subcollections through breadcrumbs, and page through documents. Documents open read-only by default; click a field to edit it inline with typed controls (up to 3 levels deep, with a Firebase Console link for deeper nesting). Creating and deleting documents asks for confirmation.
-• Tighten queries with the Optimize prompt: In the AI Studio Database view, run the Optimize prompt to tighten your app&#x27;s queries. It works without sending database rows to the model. (Source: https://x.com/Firebase/status/2132946277021233212)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Architecture: Choose the right topology for AI agents on GKE (Google Cloud blog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132935442076958812"/>
-    <link rel="related" href="https://x.com/GoogleCloudTech/status/2132935442076958812"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132935442076958812</id>
-    <published>2026-12-15T20:26:52Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@GoogleCloudTech</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Pick where the agent&#x27;s loop runs on GKE: Choose co-located (loop and tools in one sandbox) for heavy local file work, monolithic CLI harnesses or air-gapped clusters; decoupled (loop outside, driving one or more sandboxes) for untrusted code, 1:N parallel sandboxes or a managed agent service driving sandboxes in your VPC; and multi-agent handoff when steps need separation of duties.
-• Keep model keys out of the sandbox: Inject model API keys and tokens at the egress gateway on approved outbound calls instead of putting them in the container. Agent Substrate and AX verify each sandbox&#x27;s workload identity outside the container, and Agent Substrate&#x27;s checkpoint and suspend primitives let you release compute for idle sandboxes and restore them later.
-• Hand off to an independent verifier: So a prompt-injected coder agent can&#x27;t approve its own pull request, hand its work to a verifier agent with separate credentials in another sandbox, passing an immutable copy-on-write workspace snapshot over MCP, A2A or a Task API rather than sharing live sockets or memory.
-• Declare agent work once with AX: In the AX developer preview you declare a Task (the unit of work) and a Workspace (repos and tools packaged as a warm snapshot). The specs don&#x27;t depend on the cluster, so you can test on a laptop and move the same manifest to GKE with ax promote. (Source: https://x.com/GoogleCloudTech/status/2132935442076958812)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Build &amp; publish apps: AI Studio: 10 free apps, Firestore Database view and built-in analytics (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132928835847168097"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2132928835847168097"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132928835847168097</id>
-    <published>2026-12-15T20:00:37Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Short launch clip: enabling Firebase, opening the Firestore Database view with View data, publishing up to 10 apps, and the Analytics dashboards (visits, errors, countries, traffic sources, devices). Article tips come from the Google AI Studio launch post.
-• Publish up to 10 AI Studio apps at no cost: Eligible Google Cloud Starter Tier accounts can now keep up to 10 live apps on Cloud Run at no cost from Google AI Studio, up from 2, with no billing account. Click Publish in AI Studio to deploy to Cloud Run and get a live link.
-• Watch your published app in the Analytics tab: Every app you share or publish from AI Studio gets an Analytics tab. Tracking starts automatically when the app goes live, with 24-hour, 7-day, 14-day and 30-day dashboards for visits and busiest period, error rates, top referrers, device breakdown and countries.
-• 0:04 Open your Firestore data with View data: Once Firebase is enabled for an AI Studio app, click View data to open the Database view and inspect your app&#x27;s live records next to the code. (Source: https://x.com/GoogleAIStudio/status/2132928835847168097)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Skills, memory &amp; schedules: Teach Gemini how you work: skills, memory and workflow demos (livestream)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132928664312680457"/>
-    <link rel="related" href="https://x.com/GoogleCloudTech/status/2132928664312680457"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132928664312680457</id>
-    <published>2026-12-15T19:59:56Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@GoogleCloudTech</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>Google Cloud Tech livestream (Advent of Agents) with seven Gemini for business demos: Dale Markowitz&#x27;s self-maintaining wiki, Holt Skinner&#x27;s contract redlining and video compliance audit, Pedro Melendez&#x27;s performance-review tracker, Debanshu Das on editable memory and scheduled tasks, Smitha Kolan&#x27;s skill pipelines, and a mixed-file business analysis by @anniewangtech. Watched in three parts; timestamps are from the full replay.
-• 3:48 Bootstrap a self-maintaining wiki from a template: Paste the instructions URL https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/self-maintaining-wiki into Gemini and ask it to follow them to create your personal wiki, a Google Doc that tracks your priorities, tasks and meeting notes. Then ask it to look through your recent emails and meeting notes and deduce your priorities.
-• 7:29 Correct the agent with Doc comments: To fix what Gemini wrote in a Doc, highlight the text and leave a comment that starts with @gemini (for example &quot;@gemini I actually don&#x27;t care about this!&quot;). Ask Gemini to set up a comment watcher that runs every minute and a nightly &quot;dreaming pass&quot; (for example at 2 am) that reconciles the day&#x27;s work and updates your priorities.
-• 17:20 Redline contracts against your own playbook: With a contract-review skill, ask Gemini to review and redline a vendor agreement in Drive against your negotiation playbook doc, say which clauses to enforce strictly (AI model training, liability, indemnity, term), and have it apply a color-coded redline directly in the Google Doc.
-• 18:25 Call skills with / and @, then check what ran: Type / or @ in the prompt bar to invoke a specific skill or plugin. Expand the &quot;Worked for...&quot; dropdown above a response to see each step Gemini took, such as which skill it used and the code it ran.
-• 21:40 Audit several videos against a policy PDF: Point Gemini at a Drive folder of .mp4 camera feeds plus a guidelines PDF, give it a role, and ask for a compliance table with named columns (location, observed incident, policy violated with exact quote and section, severity, corrective action). It analyzes all the videos against the PDF in one request.
-• 24:23 Turn findings into a report, email and meeting in one prompt: Number the deliverables in a single prompt: draft a Google Doc report ending with recommended actions, create a Gmail draft to the right person linking the report, and place a calendar event with the high-priority items in the description. Gemini creates drafts, so you review before anything is sent.
-• 28:34 Track your accomplishments all year with a skill: Use a performance-review skill that scans your email, Drive and code repositories for accomplishments against your goals, then ask Gemini to activate monthly tracking so the tracker Doc stays current instead of being rebuilt at review time.
-• 33:25 Edit and inspect skills with Gemini itself: Invoke the skill-creator skill to edit another skill (&quot;@skill-creator Edit my @perf-review-companion&quot;), and if you don&#x27;t know what a skill does, ask &quot;read skill @&lt;name&gt; and tell me how it works&quot; or &quot;who can use this skill?&quot;.
-• 50:28 Edit Gemini&#x27;s memory file directly: Gemini keeps your preferences in a file called user_preferences.md on the Memory tab under Customize. Edit it to enforce rules, for example changing a report&#x27;s bullet order to Risks, Progress, then Next steps.
-• 54:45 Ask what Gemini remembers, and trace it: Ask Gemini what it knows about a task (&quot;What do you know about how I like my weekly pulse?&quot;) to see the rules it applies. When an answer uses memory it shows a Memory citation chip; click it to open the Memory logs and see which entry it came from.
-• 55:55 Schedule recurring work in plain language: Ask for a schedule in the prompt, such as &quot;Do this every Friday at 4 PM: draft my weekly pulse for the Meridian team from my Project Meridian notes doc,&quot; and Gemini creates a recurring background task.
-• 58:49 Review how memory changed over time: On the Memory tab, click the clock icon (View edit history) to see a timestamped log of edits to user_preferences.md made by you and by Gemini.
-• 1:01:21 Chain skills with a master skill: Write a master skill that acts as a playbook and calls your other skills, so one prompt (for example &quot;Run my youtube content pipeline on this docs page&quot;) produces a video script, YouTube metadata and social posts in parallel.
-• 1:03:53 Give a skill your voice with a real sample: To keep a writing skill from sounding generic, describe your tone in its instructions, or better, paste in something you wrote yourself, such as a past script, for it to match.
-• 1:08:28 Manage and change skills without rewriting them: The Skills menu lists skills you created and lets you switch experimental ones to Inactive instead of deleting them. To change a skill, chat in the skill editor (&quot;I want this skill to generate scripts of two person conversations&quot;) and Gemini updates its instructions.
-• 1:14:59 Analyze a whole mixed-format Drive folder: Point Gemini and a custom skill at a Drive folder holding a spreadsheet, docs, a PDF and a photo, state your gut assumptions and ask it to call you out if they&#x27;re wrong. In one request it added a summary tab to the Sheet, built a 6-slide deck and made an HTML page in Canvas; a follow-up drafted the email and calendar invite.
-• 1:27:11 Change Gemini&#x27;s theme: In Gemini, click the Settings gear at the bottom left and choose Theme to switch color palettes. (Source: https://x.com/GoogleCloudTech/status/2132928664312680457)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-22T04:57:45-07:00",
+ "last_run": "2026-12-23T04:56:16-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -119,6 +119,14 @@
    "window": "2026-12-21T11:57:20Z/2026-12-22T11:55:00Z",
    "tips_added": 26,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23",
+   "window": "2026-12-22/2026-12-23",
+   "tips_added": 17,
+   "sources_added": 7,
    "source_summaries_updated": 0
   }
  ],
@@ -6139,6 +6147,336 @@
    "video_timestamp": "0:19",
    "added_at": "2026-12-22T04:57:45-07:00",
    "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135384522871148754",
+   "posted_at": "2026-12-22T14:38:38Z",
+   "author": "_philschmid",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Import Claude Code settings non-destructively inside the Antigravity App",
+   "tip": "Run /migrate-agent-settings in any Antigravity conversation (or click \"Bring over my setup from other Agentic Developer Tools\" on the Home screen, or ask in plain English) to import Claude Code MCP servers (~/.claude.json and <workspace>/.mcp.json), skills (~/.claude/skills/*/SKILL.md), slash commands, subagents, and ~/.claude/CLAUDE.md into a single reversible plugin under ~/.gemini/config/plugins/<plugin-name>/ without modifying or deleting ~/.claude/.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/_philschmid/status/2135384522871148754",
+   "source_id": "x-2135384522871148754",
+   "related_urls": [
+    "https://antigravity.google/docs/migration/claude-code/",
+    "https://x.com/Saboo_Shubham_/status/2135432649523302544"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135384522871148754-2",
+   "posted_at": "2026-12-22T14:38:38Z",
+   "author": "_philschmid",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "How Claude Code tools, slash commands, and name clashes convert on import",
+   "tip": "During migration, ~/.claude/commands/*.md become skills with $ARGUMENTS and $1 rewritten into natural-language instructions, CLAUDE.md becomes rules/claude.md with trigger: always_on, and subagent tool grants map to Antigravity tools (Read/Glob/Grep -> read_file, Edit/MultiEdit -> edit_file, Write -> write_file, Bash -> run_command/manage_task, WebSearch/WebFetch -> search_web). Any MCP server or subagent that clashes with built-in names (self, browser, research) is automatically prefixed with claude-.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/_philschmid/status/2135384522871148754",
+   "source_id": "x-2135384522871148754",
+   "related_urls": [
+    "https://antigravity.google/docs/migration/claude-code/"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135384522871148754-3",
+   "posted_at": "2026-12-22T14:38:38Z",
+   "author": "_philschmid",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Import installed Claude Code plugins with agy plugin import claude",
+   "tip": "For user-scope plugins under ~/.claude/plugins/, run agy plugin import claude (or pass a single plugin directory, add --force to re-import, or run agy plugin import to pull from both Claude Code and Gemini CLI) and verify with agy plugin list. It converts plugin.json, resolves ${CLAUDE_PLUGIN_ROOT} in .mcp.json, and translates hooks into hooks.json. If an imported MCP server declares ${VAR} variables, the plugin starts disabled until you fill in those values on its plugin page and toggle it on.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/_philschmid/status/2135384522871148754",
+   "source_id": "x-2135384522871148754",
+   "related_urls": [
+    "https://antigravity.google/docs/migration/claude-code/"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135423873814278429",
+   "posted_at": "2026-12-22T17:15:00Z",
+   "author": "rseroter",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Enable Antigravity seats and pay-as-you-go overages in Workspace Admin",
+   "tip": "As a Workspace Super Admin, go to Billing -> Buy or upgrade to purchase Gemini Team Standard ($25/month, 30-day free trial) or Gemini Team Premium ($125/month) seats and assign them to users. To allow overages above quota, enable pay-as-you-go under Gemini Admin Console -> Billing (which creates a Prepaid Google AI billing account), then turn on the pay-as-you-go above-quota toggle in Antigravity Admin Settings -> Usage and spend.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2135423873814278429",
+   "source_id": "x-2135423873814278429",
+   "related_urls": [
+    "https://medium.com/google-cloud/how-to-enable-google-antigravity-for-google-workspace-1e2b33c2241d"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135423873814278429-2",
+   "posted_at": "2026-12-22T17:15:00Z",
+   "author": "rseroter",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "Turn on Remote Control and third-party Claude models for Workspace accounts",
+   "tip": "In Antigravity Admin Settings, enable Remote Control and select allowed third-party models (Claude Opus 5.5 and Claude Sonnet 5.5); to expose Anthropic models in Gemini as well, enable them under Gemini Admin Console -> Configurations. On each user's computer, sign into Antigravity via Continue with Google, choose the Gemini Team plan, and toggle Settings -> Application -> Remote Control on (optionally setting a custom device name).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2135423873814278429",
+   "source_id": "x-2135423873814278429",
+   "related_urls": [
+    "https://medium.com/google-cloud/how-to-enable-google-antigravity-for-google-workspace-1e2b33c2241d"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135502136100217302-v0020",
+   "posted_at": "2026-12-22T22:25:59Z",
+   "author": "antigravity",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Switch between Remote and local machines from the mobile Devices sheet",
+   "tip": "In the Antigravity mobile app (iOS and Android), tap the top-left device dropdown (\"Remote\") to open the Devices sheet and switch between All devices, Remote, or specific online computers—or tap \"Connect a Computer...\" to pair a new one—then select the target instance and project context above the prompt box when starting a new thread.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2135502136100217302",
+   "source_id": "x-2135502136100217302",
+   "video_timestamp": "0:20",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135502136100217302-v0114",
+   "posted_at": "2026-12-22T22:25:59Z",
+   "author": "antigravity",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Pick mobile autonomy levels and deploy free apps with Antigravity Apps",
+   "tip": "Browse Remote plugins under Settings -> Plugins (including Google Cloud Antigravity Apps, which deploys up to 10 apps at no cost), and tap the permission chip next to the composer to switch between Request review (wait for human), Turbo (run without editing), and Auto (run indefinitely).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2135502136100217302",
+   "source_id": "x-2135502136100217302",
+   "video_timestamp": "1:14",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135502136100217302-v0209",
+   "posted_at": "2026-12-22T22:25:59Z",
+   "author": "antigravity",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Dictate build prompts, trigger /swarm, and follow live runs across iOS and Android",
+   "tip": "Tap the microphone icon to dictate a full app prompt, type / to select actions such as /swarm, /goal, /schedule, /search, or /cancel, and open the same thread on another phone (iOS or Android) to monitor synchronized subagents (cloud-setup, artist, app-builder) and confirm Terms of Service prompts inline.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2135502136100217302",
+   "source_id": "x-2135502136100217302",
+   "video_timestamp": "2:09",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135502136100217302-v0250",
+   "posted_at": "2026-12-22T22:25:59Z",
+   "author": "antigravity",
+   "date": "2026-12-22",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Inspect Turn activity logs, generated Files, and Subagents sheets on mobile",
+   "tip": "Tap the bottom \"subagent running\" chip to slide up the Turn activity sheet for step-by-step background logs, or open the top-right three-dot menu to browse generated and pinned Files and view Active vs. Previous subagents before tapping Open Link to launch the deployed Cloud Run app.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2135502136100217302",
+   "source_id": "x-2135502136100217302",
+   "video_timestamp": "2:50",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135418100619137228",
+   "posted_at": "2026-12-22T16:52:03Z",
+   "author": "Firebase",
+   "date": "2026-12-22",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Isolate Gemini credentials and restrict your Firebase API key",
+   "tip": "Route client AI calls through Firebase AI Logic so the Google-managed Firebase AI Logic Service Agent authorizes Gemini API requests server-side instead of shipping a Gemini API key in client bundles. In Google Cloud console, restrict the Firebase API key to firebasevertexai.googleapis.com, firebaseappcheck.googleapis.com, and needed Firebase services, remove generativelanguage.googleapis.com, and delete unused legacy Gemini Developer API keys.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2135418100619137228",
+   "source_id": "x-2135418100619137228",
+   "related_urls": [
+    "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135418100619137228-2",
+   "posted_at": "2026-12-22T16:52:03Z",
+   "author": "Firebase",
+   "date": "2026-12-22",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Layer App Check replay protection, Auth mode, and per-user rate limits",
+   "tip": "Enforce Firebase App Check (permanently enforced across all projects on January 21, 2027) and gate useLimitedUseAppCheckTokens behind Firebase Remote Config (starting false, testing in Monitoring-only mode before enforcing). Enable authenticated-users mode in AI Logic -> Settings so unauthenticated calls return 401, lower the default 100 RPM/user/region quota (GenerateContentRequestsPerMinutePerProjectPerUser), and set a Blaze spend cap budget slightly below your hard limit to account for usage reporting latency.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2135418100619137228",
+   "source_id": "x-2135418100619137228",
+   "related_urls": [
+    "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135418100619137228-3",
+   "posted_at": "2026-12-22T16:52:03Z",
+   "author": "Firebase",
+   "date": "2026-12-22",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Lock server prompt templates and enforce paywalls with 2nd Gen Cloud Triggers",
+   "tip": "Move system instructions, schemas, and model names into locked server prompt templates and enable template-only mode to block raw client prompts (note: template-only mode currently blocks Gemini Live API and hybrid/on-device inference). To enforce plan caps or redact responses, deploy 2nd Gen Cloud Functions triggers (firebase-functions v7.2.5+) with beforeGenerateContent and afterGenerateContent, and force-refresh the client's Firebase ID token right after upgrading a user's custom claim since tokens cache for up to an hour.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Firebase/status/2135418100619137228",
+   "source_id": "x-2135418100619137228",
+   "related_urls": [
+    "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135459105179410675",
+   "posted_at": "2026-12-22T19:35:00Z",
+   "author": "rseroter",
+   "date": "2026-12-22",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Use a2ui-agent-experimental with gemini-decision-2 for 12x fewer UI tokens",
+   "tip": "Install a2ui-agent-experimental (PyPI) so a decision model handles UI choices—gate:needs_ui, route:template, optional components, and slot bindings—in parallel DecisionBatch calls while the LLM writes only content. Across 16 structured screens, DecisionFormat matched A2UI Express's 93.8% pass rate with 12x fewer input tokens; use gemini-decision-2 when you need large catalogs (up to 262k tokens) or multimodal inputs (images, audio, video, PDFs).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2135459105179410675",
+   "source_id": "x-2135459105179410675",
+   "related_urls": [
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135459105179410675-2",
+   "posted_at": "2026-12-22T19:35:00Z",
+   "author": "rseroter",
+   "date": "2026-12-22",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Compose DecisionCascadeRouter, DecisionFormat, and ProseSurfaceUpgrader with threshold fallbacks",
+   "tip": "Run DecisionCascadeRouter before the LLM (default 0.7 threshold) to route known layouts to registered templates and send novel requests to A2UI Express with only pruned components. Pair it with DecisionFormat for slot binding, ProseSurfaceUpgrader to attach cards to plain-text replies, and server-side decision predicates (>=0.5 threshold) for live field validation.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2135459105179410675",
+   "source_id": "x-2135459105179410675",
+   "related_urls": [
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135459105179410675-v0003",
+   "posted_at": "2026-12-22T19:35:00Z",
+   "author": "rseroter",
+   "date": "2026-12-22",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Drive real-time typeahead cards with 0 LLM calls and fall back cleanly on unmatched prompts",
+   "tip": "In the A2UI Typeahead sample (gemini-decision-2 + gliner2-base-v1 at 0.70 threshold), a Schedule meeting card populates attendee, day, time, duration, and video link live as the user types with zero LLM calls and validates agenda rules inline; when a prompt like splitting a dinner bill matches no template, the router prunes the catalog to 12 of 18 components and falls back to A2UI Express (gemini-4-hydrogen).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/rseroter/status/2135459105179410675",
+   "source_id": "x-2135459105179410675",
+   "video_timestamp": "0:03",
+   "related_urls": [
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135488046610940396-v0006",
+   "posted_at": "2026-12-22T21:30:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-22",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Run a 3-step pre-holiday Gemini checklist across Gmail, Docs, and Calendar",
+   "tip": "Before heading out on break, clear suggested to-dos in Gmail's AI Inbox (0:06), pre-brief Gemini to generate a single project handoff doc summarizing active work for when you return (0:15), and ask Gemini in Google Calendar to schedule key return-week meetings ahead of time (0:27).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2135488046610940396",
+   "source_id": "x-2135488046610940396",
+   "video_timestamp": "0:06",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135631512007750132-v0003",
+   "posted_at": "2026-12-23T07:00:05Z",
+   "author": "Saboo_Shubham_",
+   "date": "2026-12-23",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Live API & voice agents",
+   "title": "Build and present diagrams hands-free with Gemini Live (Excaliflow)",
+   "tip": "The open-source Excaliflow app (in Shubhamsaboo/awesome-llm-apps, built with Gemini 4 Neon in Antigravity and Gemini Live's Aoede voice) turns spoken prompts into flowcharts (0:03), splices new nodes into named dashed zones (0:13), adds backward conditional feedback arrows (0:24), applies natural-language styling such as cross-hatched fills (0:39), and runs an automated pan-and-zoom Presentation Mode that narrates each node step by step (0:48).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Saboo_Shubham_/status/2135631512007750132",
+   "source_id": "x-2135631512007750132",
+   "video_timestamp": "0:03",
+   "related_urls": [
+    "https://github.com/Shubhamsaboo/awesome-llm-apps"
+   ],
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
   }
  ],
  "sources": [
@@ -7993,6 +8331,125 @@
    "date": "2026-12-21",
    "added_at": "2026-12-22T04:57:45-07:00",
    "edition": "2026-12-22"
+  },
+  {
+   "type": "article",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Migrate from Claude Code to Antigravity (official docs)",
+   "related_urls": [
+    "https://antigravity.google/docs/migration/claude-code/",
+    "https://x.com/Saboo_Shubham_/status/2135432649523302544"
+   ],
+   "summary": "Official Antigravity migration guide (shared by @_philschmid and @Saboo_Shubham_) covering the non-destructive /migrate-agent-settings skill for MCP servers, skills, slash commands, subagents, and CLAUDE.md, plus agy plugin import claude for installed plugins.",
+   "id": "x-2135384522871148754",
+   "author": "_philschmid",
+   "url": "https://x.com/_philschmid/status/2135384522871148754",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "article",
+   "topic": "Antigravity",
+   "subcategory": "Workspace & team plans",
+   "title": "How to Enable Google Antigravity for Google Workspace",
+   "related_urls": [
+    "https://medium.com/google-cloud/how-to-enable-google-antigravity-for-google-workspace-1e2b33c2241d"
+   ],
+   "summary": "Step-by-step Google Workspace Super Admin walkthrough for purchasing Gemini Team seats, enabling pay-as-you-go overages, turning on Remote Control and third-party Claude models, and connecting the Antigravity desktop/CLI client.",
+   "id": "x-2135423873814278429",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2135423873814278429",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Remote agents",
+   "title": "Antigravity mobile app walkthrough: remote control, /swarm & Cloud Run deploy (video)",
+   "duration_s": 267,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "4m27s walkthrough of the native iOS and Android Antigravity mobile app covering the Devices switcher (0:20), Remote plugins and permission modes (0:34, 1:14), voice dictation and /swarm commands synchronized across two phones (1:23, 2:09), Turn activity and Files/Subagents sheets (2:50, 3:06), and opening a live deployed Cloud Run game (3:16).",
+   "id": "x-2135502136100217302",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2135502136100217302",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "article",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Ship AI features in your apps securely with Firebase AI Logic (6 server-side layers)",
+   "related_urls": [
+    "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps"
+   ],
+   "summary": "Firebase engineering guide detailing six server-side security layers for Gemini client apps: credential isolation and API key restrictions, App Check with Remote Config-gated replay protection, authenticated-users mode, per-user quotas and spend caps, locked server prompt templates, and 2nd Gen Cloud Function triggers.",
+   "id": "x-2135418100619137228",
+   "author": "Firebase",
+   "url": "https://x.com/Firebase/status/2135418100619137228",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Decisions API",
+   "title": "Using decision models with A2UI + Typeahead live demo (blog & video)",
+   "related_urls": [
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+   ],
+   "duration_s": 35,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "Google Developers Blog guide and 35s Typeahead screen recording showing a2ui-agent-experimental with gemini-decision-2 populating a Schedule meeting card live with 0 LLM calls (0:03), validating agenda inputs inline (0:10), and pruning components before falling back to A2UI Express on unmatched prompts (0:23–0:33).",
+   "id": "x-2135459105179410675",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2135459105179410675",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Prep for January's 'circling back' rush in 30 seconds with Gemini (video)",
+   "duration_s": 46,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "46s Google Workspace clip outlining a three-step pre-holiday checklist: clear suggested to-dos in Gmail's AI Inbox (0:06), pre-brief Gemini to draft a return-to-work project handoff doc (0:15), and ask Gemini in Google Calendar to book return-week meetings (0:27).",
+   "id": "x-2135488046610940396",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2135488046610940396",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Live API & voice agents",
+   "title": "Excaliflow: voice-controlled diagramming & presentation with Gemini Live (video)",
+   "related_urls": [
+    "https://github.com/Shubhamsaboo/awesome-llm-apps"
+   ],
+   "duration_s": 87,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "87s demo of the open-source Excaliflow app (built with Gemini 4 Neon in Antigravity and Gemini Live) creating a RAG pipeline flowchart by voice (0:03), adding a semantic search zone (0:13), wiring a human-approval feedback loop (0:24), styling nodes (0:39), and narrating an animated pan-and-zoom walkthrough (0:48).",
+   "id": "x-2135631512007750132",
+   "author": "Saboo_Shubham_",
+   "url": "https://x.com/Saboo_Shubham_/status/2135631512007750132",
+   "date": "2026-12-23",
+   "added_at": "2026-12-23T04:56:16-07:00",
+   "edition": "2026-12-23"
   }
  ],
  "schema_version": 2
