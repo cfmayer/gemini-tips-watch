@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-23T04:56:16-07:00",
+ "last_run": "2026-12-25T05:01:27-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -127,6 +127,14 @@
    "window": "2026-12-22/2026-12-23",
    "tips_added": 17,
    "sources_added": 7,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25",
+   "window": "2026-12-23T11:56:16Z/2026-12-25T11:53:47Z",
+   "tips_added": 13,
+   "sources_added": 10,
    "source_summaries_updated": 0
   }
  ],
@@ -6477,6 +6485,275 @@
    ],
    "added_at": "2026-12-23T04:56:16-07:00",
    "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135721025132519514-v0003",
+   "posted_at": "2026-12-23T12:55:46Z",
+   "author": "_philschmid",
+   "date": "2026-12-23",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Pair research-visuals with deep-research for charts, cutaways, and maps in Gemini 4 Neon",
+   "tip": "Install both companion skills from google-gemini/demolab with `npx skills add google-gemini/demolab --skill deep-research` and `npx skills add google-gemini/demolab --skill research-visuals`. The 30-line skill guides Gemini 4 Neon on when to render standalone HTML/SVG charts at 2x for exact data and flows, transparent Nano Banana 3 cutouts with HTML labels for cutaways, and direct minimal-text Nano Banana 3 visuals for maps and science (0:03).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/_philschmid/status/2135721025132519514",
+   "source_id": "x-2135721025132519514",
+   "video_timestamp": "0:03",
+   "related_urls": [
+    "https://github.com/google-gemini/demolab",
+    "https://x.com/_philschmid/status/2135721026877309253"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135741361278120143-v0008",
+   "posted_at": "2026-12-23T14:16:35Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-23",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Lyria music",
+   "title": "Generate a full Lyria 4 cue, then isolate a single stem in a follow-up edit turn (~$0.20)",
+   "tip": "In Google AI Studio Playground with Lyria 4 (48 kHz stereo up to 5 minutes, $0.10 per generation or edit turn, SynthID + C2PA watermarked), first generate a full arrangement (0:00), then send a follow-up edit prompt naming the stem to keep and elements to strip — e.g., \"Isolate only the bowed waterphone and eerie metallic screeching resonance. Remove the low drone and strings.\" (0:08) — to extract clean sound-design stems for roughly $0.20 total.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/DynamicWebPaige/status/2135741361278120143",
+   "source_id": "x-2135741361278120143",
+   "video_timestamp": "0:08",
+   "related_urls": [
+    "https://aistudio.google.com/new_music?model=lyria-4"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135745135556088022-v0000",
+   "posted_at": "2026-12-23T14:31:35Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-23",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Audio & transcription",
+   "title": "Script overlapping dual-speaker dialogue in gemini-3.8-flash-tts with inline tags and |backchannel| pipes",
+   "tip": "In AI Studio Playground using gemini-3.8-flash-tts (under $0.01 per clip), assign two speaker personas with expression chips (0:00) and steer non-verbal delivery with inline tags such as <heavy breath>, <whispering>...</whispering>, <short pause>, <gasp>, <pant>, <exhales>, and <phew>. Wrap interjections in pipes (|No, what|, |I did, I think I did|) inside one speaker's prompt block so the other speaker overlaps mid-line.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/DynamicWebPaige/status/2135745135556088022",
+   "source_id": "x-2135745135556088022",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135737944140870131-v0044",
+   "posted_at": "2026-12-23T14:03:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-23",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Convert any Google Doc straight into a Google Vids timeline",
+   "tip": "Open a Google Doc on desktop, click the AI sparkle icon in the top-right toolbar next to Share (0:44), and choose \"Turn into video\" (alongside \"Turn into slides\" and \"Turn this tab into audio\") to auto-generate an editable Google Vids timeline with animated graphics pulled from the document (0:46). Google Vids (vids.new) includes 6x more AI video generations at no cost through Jan 31 (0:53).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2135737944140870131",
+   "source_id": "x-2135737944140870131",
+   "video_timestamp": "0:44",
+   "related_urls": [
+    "https://vids.new"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135737944140870131-v0027",
+   "posted_at": "2026-12-23T14:03:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-23",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Record browser tabs with noise cancellation, filler-word cleanup, and clip extension in Google Vids",
+   "tip": "In Google Vids (vids.new), open the browser-tab recorder to pick Camera & screen, Screen, Camera, or Audio with Noise cancellation and Recording countdown toggles (0:27), then use the Transcript panel to spot detected filler words and timed pauses (0:31). On AI-generated clips, drag the duration slider up to 15s (0:34) or click \"Extend\" on a paused clip to continue the scene (0:38).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2135737944140870131",
+   "source_id": "x-2135737944140870131",
+   "video_timestamp": "0:27",
+   "related_urls": [
+    "https://vids.new"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135846660940894264-v0015",
+   "posted_at": "2026-12-23T21:15:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-23",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Surface action items and grouped threads with Gmail's AI Inbox",
+   "tip": "Click \"AI Inbox\" in Gmail's left sidebar directly below Inbox (0:15) to open a summary view split into \"Suggested to-dos\" (0:17) — actionable items extracted from emails with one-click Reply and checkmark approval buttons — and \"Topics to catch up on\" (0:27), which groups related threads into collapsible sections with a right-hand response panel when clicked (0:32).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2135846660940894264",
+   "source_id": "x-2135846660940894264",
+   "video_timestamp": "0:15",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "yt-FARxSG_EY98-v0045",
+   "posted_at": "2026-12-23T13:00:00Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-23",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Expose typed page-level tools to browser Gemini agents via document.modelContext (WebMCP)",
+   "tip": "Register contextual tools directly inside a web page through document.modelContext (0:45) using the Imperative API (2:08) so browser-native Gemini agents call strict typed contracts instead of scraping HTML or screenshots. Define each frontend tool object with name, description, inputSchema (JSON Schema with type: 'object', properties, string enums, and required), and an execute callback that updates app state (2:48).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=FARxSG_EY98&t=45s",
+   "source_id": "yt-FARxSG_EY98",
+   "video_timestamp": "0:45",
+   "related_urls": [
+    "https://x.com/GoogleCloudTech/status/2135722089692750025"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "yt-FARxSG_EY98-v0401",
+   "posted_at": "2026-12-23T13:00:00Z",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-23",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Pair a local terminal agent with WebMCP to bridge local code edits and browser UI controls",
+   "tip": "Connect a local terminal coding agent to a WebMCP-enabled web UI so one prompt can write schema code on the local filesystem (4:15), then invoke exposed WebMCP tools to navigate the browser to the target pipeline and switch environment controls such as Production to Staging (4:22–4:38).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=FARxSG_EY98&t=241s",
+   "source_id": "yt-FARxSG_EY98",
+   "video_timestamp": "4:01",
+   "related_urls": [
+    "https://x.com/GoogleCloudTech/status/2135722089692750025"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136110900562313622",
+   "posted_at": "2026-12-24T14:45:00Z",
+   "author": "rseroter",
+   "date": "2026-12-24",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Pick Antigravity subagent isolation: shared files, Git worktree (branch), or separate copy (share)",
+   "tip": "Antigravity lets you control conversation context and workspace isolation separately for subagents: by default a subagent starts with a clean context on the same files (useful for unbiased code reviews), while `branch` runs it in a separate Git worktree and `share` gives it a separate working copy sharing underlying repository storage (useful for throwaway PoCs).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2136110900562313622",
+   "source_id": "x-2136110900562313622",
+   "related_urls": [
+    "https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136110900562313622-2",
+   "posted_at": "2026-12-24T14:45:00Z",
+   "author": "rseroter",
+   "date": "2026-12-24",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Use Dynamic Workflows (/run-workflow) with JSON Schema finish validation for deterministic branching",
+   "tip": "Run /run-workflow to generate a Python orchestration script where agent() sets each subagent's prompt, model, workspace, type, and expected output JSON Schema. Each subagent gets a finish tool that validates its response against that schema and returns parsed data to Python, so you can branch on structured outcomes (such as planNeedsChange) in ordinary conditionals and compose runs with parallel() or pipeline().",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2136110900562313622",
+   "source_id": "x-2136110900562313622",
+   "related_urls": [
+    "https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136154688412155951",
+   "posted_at": "2026-12-24T17:39:00Z",
+   "author": "rseroter",
+   "date": "2026-12-24",
+   "topic": "Antigravity",
+   "subcategory": "Releases & changelog",
+   "title": "Antigravity v2.43.0 opens Remote Agents to all personal plans and adds /theme and plugin sync",
+   "tip": "Antigravity App v2.43.0 brings Remote Agents to all personal Google Account plans, syncs plugins between the desktop app and Remote Agents, adds custom theme plugins via /theme, and ships an enhanced file viewer. The late-December Hub/Remote Agents release also adds /btw, MCP Apps for Remote Agents, and running subagents on specific Gemini models.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2136154688412155951",
+   "source_id": "x-2136154688412155951",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136217603093729585",
+   "posted_at": "2026-12-24T21:49:00Z",
+   "author": "rseroter",
+   "date": "2026-12-24",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Pin google/agents-cli skills to a git commit SHA in pollen.yaml instead of tracking latest",
+   "tip": "Running `agents-cli update` or `npx skills add google/agents-cli` follows latest and leaves no upstream commit reference to audit. Instead, inspect available skills with `pollen show https://github.com/google/agents-cli.git`, pin the 40-char commit SHA under `revision:` in pollen.yaml (not a mutable git tag), and run `pollen update` to deploy gitignored workspace skills into .agents/skills/ for Antigravity (or pin PyPI with `uvx google-agents-cli==<version> setup`).",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/rseroter/status/2136217603093729585",
+   "source_id": "x-2136217603093729585",
+   "related_urls": [
+    "https://medium.com/google-cloud/pin-your-coding-agents-skills-to-a-commit-adk-agents-cli-antigravity-and-pollen-fd3aa066125f"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136339492994711864-v0000",
+   "posted_at": "2026-12-25T05:53:21Z",
+   "author": "antigravity",
+   "date": "2026-12-24",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Switch the Antigravity desktop UI among 30 languages without restarting",
+   "tip": "Antigravity automatically matches your system language on startup across 30 languages (including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, and Vietnamese), and you can switch anytime without restarting under Settings > Appearance > Language. Update to v2.43.1 if returning signed-in accounts do not see the Language menu.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2136339492994711864",
+   "source_id": "x-2136339492994711864",
+   "video_timestamp": "0:00",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
   }
  ],
  "sources": [
@@ -8450,6 +8727,182 @@
    "date": "2026-12-23",
    "added_at": "2026-12-23T04:56:16-07:00",
    "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "research-visuals companion skill for Gemini 4 Neon (video)",
+   "related_urls": [
+    "https://github.com/google-gemini/demolab",
+    "https://x.com/_philschmid/status/2135721026877309253"
+   ],
+   "duration_s": 20,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "20s showcase of the 30-line research-visuals companion skill for Gemini 4 Neon across five visual categories — Charts, Biology, Cutaways, Maps, and Systems (0:03) — combining 2x HTML/SVG charts with transparent Nano Banana 3 cutaways and maps.",
+   "id": "x-2135721025132519514",
+   "author": "_philschmid",
+   "url": "https://x.com/_philschmid/status/2135721025132519514",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Lyria music",
+   "title": "Isolate single stems in Lyria 4 via follow-up edit turns (video)",
+   "related_urls": [
+    "https://aistudio.google.com/new_music?model=lyria-4"
+   ],
+   "duration_s": 20,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "20s Google AI Studio Playground recording showing Lyria 4 generating a 3:19 horror cue (0:00) and a follow-up edit turn isolating only the bowed waterphone stem while removing the low drone and strings (0:08) for ~$0.20 total.",
+   "id": "x-2135741361278120143",
+   "author": "DynamicWebPaige",
+   "url": "https://x.com/DynamicWebPaige/status/2135741361278120143",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini API & AI Studio",
+   "subcategory": "Audio & transcription",
+   "title": "Overlapping dual-speaker dialogue in gemini-3.8-flash-tts (video)",
+   "duration_s": 21,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "21s AI Studio Playground recording demonstrating gemini-3.8-flash-tts with two speaker personas (Arlo and Hali), expression chips, inline non-verbal tags (<heavy breath>, <whispering>, <gasp>, <phew>), and |backchannel| pipe overlaps (0:00).",
+   "id": "x-2135745135556088022",
+   "author": "DynamicWebPaige",
+   "url": "https://x.com/DynamicWebPaige/status/2135745135556088022",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Turn Google Docs into videos & Google Vids 2026 features (video)",
+   "related_urls": [
+    "https://vids.new"
+   ],
+   "duration_s": 59,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "59s Google Vids demo covering browser-tab recording with noise cancellation and transcript filler-word/pause detection (0:27–0:31), extending AI clips up to 15s or via the Extend button (0:34–0:38), and turning any Google Doc into a video from the top-right AI sparkle menu (0:44–0:46).",
+   "id": "x-2135737944140870131",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2135737944140870131",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Triage action items and threads with Gmail AI Inbox (video)",
+   "duration_s": 49,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "49s walkthrough of Gmail's AI Inbox: opening AI Inbox from the left sidebar below Inbox (0:15), acting on Suggested to-dos with Reply and checkmark buttons (0:17), and expanding Topics to catch up on with a right-hand response panel (0:27–0:32).",
+   "id": "x-2135846660940894264",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2135846660940894264",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "yt-FARxSG_EY98",
+   "url": "https://www.youtube.com/watch?v=FARxSG_EY98",
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Make your website agent ready with WebMCP (YouTube)",
+   "related_urls": [
+    "https://x.com/GoogleCloudTech/status/2135722089692750025"
+   ],
+   "duration_s": 329,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "5m29s Google Cloud Tech walkthrough by Hugo Zanini showing how to expose typed frontend tools to browser Gemini agents via document.modelContext (0:45), define tools with name/description/inputSchema/execute (2:48), and pair a local terminal agent with WebMCP to bridge local code edits and browser UI controls (4:01–4:38).",
+   "author": "GoogleCloudTech",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "article",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Spec-Driven Development, Google Antigravity, and Outbox Pattern (Architecture Weekly)",
+   "related_urls": [
+    "https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity"
+   ],
+   "summary": "Oskar Dudycz's hands-on evaluation of Google Antigravity on an open-source codebase, covering subagent context vs. workspace isolation (default shared files, branch worktrees, share copies) and Dynamic Workflows (/run-workflow) with JSON Schema finish validation.",
+   "id": "x-2136110900562313622",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2136110900562313622",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "article",
+   "topic": "Antigravity",
+   "subcategory": "Releases & changelog",
+   "title": "Google Antigravity Changelog (v2.43.0 & late-December Hub updates)",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "summary": "Antigravity App v2.43.0 and late-December Hub release notes covering Remote Agents on all personal Google Account plans, /theme custom themes, plugin sync, enhanced file viewer, /btw, MCP Apps for Remote Agents, and model-specific subagents.",
+   "id": "x-2136154688412155951",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2136154688412155951",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "article",
+   "topic": "Antigravity",
+   "subcategory": "Skills & plugins",
+   "title": "Pin your coding agent's skills to a commit: ADK, agents-cli, Antigravity and pollen",
+   "related_urls": [
+    "https://medium.com/google-cloud/pin-your-coding-agents-skills-to-a-commit-adk-agents-cli-antigravity-and-pollen-fd3aa066125f"
+   ],
+   "summary": "Mazlum Tosun's guide to treating coding-agent skills as supply-chain dependencies by pinning google/agents-cli skills to a 40-char git commit SHA in pollen.yaml and deploying them to .agents/skills/ for Antigravity.",
+   "id": "x-2136217603093729585",
+   "author": "rseroter",
+   "url": "https://x.com/rseroter/status/2136217603093729585",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Settings & visibility",
+   "title": "Antigravity desktop app localized in 30 languages (video)",
+   "related_urls": [
+    "https://antigravity.google/docs/changelog/?tab=hub"
+   ],
+   "duration_s": 10,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "10s carousel of Antigravity's localized desktop UI across 30 languages (0:00); matches system language on startup and switches without restarting under Settings > Appearance > Language (v2.43.1 fixes returning signed-in accounts).",
+   "id": "x-2136339492994711864",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2136339492994711864",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:01:27-07:00",
+   "edition": "2026-12-25"
   }
  ],
  "schema_version": 2

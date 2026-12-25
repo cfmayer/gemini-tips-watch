@@ -5,8 +5,131 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-23T04:56:16-07:00</updated>
+  <updated>2026-12-25T05:01:27-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Antigravity › Settings &amp; visibility: Antigravity desktop app localized in 30 languages (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136339492994711864"/>
+    <link rel="related" href="https://x.com/antigravity/status/2136339492994711864"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136339492994711864</id>
+    <published>2026-12-25T05:53:21Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>10s carousel of Antigravity&#x27;s localized desktop UI across 30 languages (0:00); matches system language on startup and switches without restarting under Settings &gt; Appearance &gt; Language (v2.43.1 fixes returning signed-in accounts).
+• 0:00 Switch the Antigravity desktop UI among 30 languages without restarting: Antigravity automatically matches your system language on startup across 30 languages (including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, and Vietnamese), and you can switch anytime without restarting under Settings &gt; Appearance &gt; Language. Update to v2.43.1 if returning signed-in accounts do not see the Language menu. (Source: https://x.com/antigravity/status/2136339492994711864)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Skills &amp; plugins: Pin your coding agent&#x27;s skills to a commit: ADK, agents-cli, Antigravity and pollen</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136217603093729585"/>
+    <link rel="related" href="https://x.com/rseroter/status/2136217603093729585"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136217603093729585</id>
+    <published>2026-12-24T21:49:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Mazlum Tosun&#x27;s guide to treating coding-agent skills as supply-chain dependencies by pinning google/agents-cli skills to a 40-char git commit SHA in pollen.yaml and deploying them to .agents/skills/ for Antigravity.
+• Pin google/agents-cli skills to a git commit SHA in pollen.yaml instead of tracking latest: Running `agents-cli update` or `npx skills add google/agents-cli` follows latest and leaves no upstream commit reference to audit. Instead, inspect available skills with `pollen show https://github.com/google/agents-cli.git`, pin the 40-char commit SHA under `revision:` in pollen.yaml (not a mutable git tag), and run `pollen update` to deploy gitignored workspace skills into .agents/skills/ for Antigravity (or pin PyPI with `uvx google-agents-cli==&lt;version&gt; setup`). (Source: https://x.com/rseroter/status/2136217603093729585)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Releases &amp; changelog: Google Antigravity Changelog (v2.43.0 &amp; late-December Hub updates)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136154688412155951"/>
+    <link rel="related" href="https://x.com/rseroter/status/2136154688412155951"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136154688412155951</id>
+    <published>2026-12-24T17:39:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Antigravity App v2.43.0 and late-December Hub release notes covering Remote Agents on all personal Google Account plans, /theme custom themes, plugin sync, enhanced file viewer, /btw, MCP Apps for Remote Agents, and model-specific subagents.
+• Antigravity v2.43.0 opens Remote Agents to all personal plans and adds /theme and plugin sync: Antigravity App v2.43.0 brings Remote Agents to all personal Google Account plans, syncs plugins between the desktop app and Remote Agents, adds custom theme plugins via /theme, and ships an enhanced file viewer. The late-December Hub/Remote Agents release also adds /btw, MCP Apps for Remote Agents, and running subagents on specific Gemini models. (Source: https://x.com/rseroter/status/2136154688412155951)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Agents &amp; /swarm: Spec-Driven Development, Google Antigravity, and Outbox Pattern (Architecture Weekly)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136110900562313622"/>
+    <link rel="related" href="https://x.com/rseroter/status/2136110900562313622"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136110900562313622</id>
+    <published>2026-12-24T14:45:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@rseroter</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Oskar Dudycz&#x27;s hands-on evaluation of Google Antigravity on an open-source codebase, covering subagent context vs. workspace isolation (default shared files, branch worktrees, share copies) and Dynamic Workflows (/run-workflow) with JSON Schema finish validation.
+• Pick Antigravity subagent isolation: shared files, Git worktree (branch), or separate copy (share): Antigravity lets you control conversation context and workspace isolation separately for subagents: by default a subagent starts with a clean context on the same files (useful for unbiased code reviews), while `branch` runs it in a separate Git worktree and `share` gives it a separate working copy sharing underlying repository storage (useful for throwaway PoCs).
+• Use Dynamic Workflows (/run-workflow) with JSON Schema finish validation for deterministic branching: Run /run-workflow to generate a Python orchestration script where agent() sets each subagent&#x27;s prompt, model, workspace, type, and expected output JSON Schema. Each subagent gets a finish tool that validates its response against that schema and returns parsed data to Python, so you can branch on structured outcomes (such as planNeedsChange) in ordinary conditionals and compose runs with parallel() or pipeline(). (Source: https://x.com/rseroter/status/2136110900562313622)</summary>
+  </entry>
+  <entry>
+    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Triage action items and threads with Gmail AI Inbox (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135846660940894264"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2135846660940894264"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135846660940894264</id>
+    <published>2026-12-23T21:15:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>49s walkthrough of Gmail&#x27;s AI Inbox: opening AI Inbox from the left sidebar below Inbox (0:15), acting on Suggested to-dos with Reply and checkmark buttons (0:17), and expanding Topics to catch up on with a right-hand response panel (0:27–0:32).
+• 0:15 Surface action items and grouped threads with Gmail&#x27;s AI Inbox: Click &quot;AI Inbox&quot; in Gmail&#x27;s left sidebar directly below Inbox (0:15) to open a summary view split into &quot;Suggested to-dos&quot; (0:17) — actionable items extracted from emails with one-click Reply and checkmark approval buttons — and &quot;Topics to catch up on&quot; (0:27), which groups related threads into collapsible sections with a right-hand response panel when clicked (0:32). (Source: https://x.com/GoogleWorkspace/status/2135846660940894264)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Audio &amp; transcription: Overlapping dual-speaker dialogue in gemini-3.8-flash-tts (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135745135556088022"/>
+    <link rel="related" href="https://x.com/DynamicWebPaige/status/2135745135556088022"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135745135556088022</id>
+    <published>2026-12-23T14:31:35Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@DynamicWebPaige</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>21s AI Studio Playground recording demonstrating gemini-3.8-flash-tts with two speaker personas (Arlo and Hali), expression chips, inline non-verbal tags (&lt;heavy breath&gt;, &lt;whispering&gt;, &lt;gasp&gt;, &lt;phew&gt;), and |backchannel| pipe overlaps (0:00).
+• 0:00 Script overlapping dual-speaker dialogue in gemini-3.8-flash-tts with inline tags and |backchannel| pipes: In AI Studio Playground using gemini-3.8-flash-tts (under $0.01 per clip), assign two speaker personas with expression chips (0:00) and steer non-verbal delivery with inline tags such as &lt;heavy breath&gt;, &lt;whispering&gt;...&lt;/whispering&gt;, &lt;short pause&gt;, &lt;gasp&gt;, &lt;pant&gt;, &lt;exhales&gt;, and &lt;phew&gt;. Wrap interjections in pipes (|No, what|, |I did, I think I did|) inside one speaker&#x27;s prompt block so the other speaker overlaps mid-line. (Source: https://x.com/DynamicWebPaige/status/2135745135556088022)</summary>
+  </entry>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Lyria music: Isolate single stems in Lyria 4 via follow-up edit turns (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135741361278120143"/>
+    <link rel="related" href="https://x.com/DynamicWebPaige/status/2135741361278120143"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135741361278120143</id>
+    <published>2026-12-23T14:16:35Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@DynamicWebPaige</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>20s Google AI Studio Playground recording showing Lyria 4 generating a 3:19 horror cue (0:00) and a follow-up edit turn isolating only the bowed waterphone stem while removing the low drone and strings (0:08) for ~$0.20 total.
+• 0:08 Generate a full Lyria 4 cue, then isolate a single stem in a follow-up edit turn (~$0.20): In Google AI Studio Playground with Lyria 4 (48 kHz stereo up to 5 minutes, $0.10 per generation or edit turn, SynthID + C2PA watermarked), first generate a full arrangement (0:00), then send a follow-up edit prompt naming the stem to keep and elements to strip — e.g., &quot;Isolate only the bowed waterphone and eerie metallic screeching resonance. Remove the low drone and strings.&quot; (0:08) — to extract clean sound-design stems for roughly $0.20 total. (Source: https://x.com/DynamicWebPaige/status/2135741361278120143)</summary>
+  </entry>
+  <entry>
+    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Turn Google Docs into videos &amp; Google Vids 2026 features (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135737944140870131"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2135737944140870131"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135737944140870131</id>
+    <published>2026-12-23T14:03:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>59s Google Vids demo covering browser-tab recording with noise cancellation and transcript filler-word/pause detection (0:27–0:31), extending AI clips up to 15s or via the Extend button (0:34–0:38), and turning any Google Doc into a video from the top-right AI sparkle menu (0:44–0:46).
+• 0:27 Record browser tabs with noise cancellation, filler-word cleanup, and clip extension in Google Vids: In Google Vids (vids.new), open the browser-tab recorder to pick Camera &amp; screen, Screen, Camera, or Audio with Noise cancellation and Recording countdown toggles (0:27), then use the Transcript panel to spot detected filler words and timed pauses (0:31). On AI-generated clips, drag the duration slider up to 15s (0:34) or click &quot;Extend&quot; on a paused clip to continue the scene (0:38).
+• 0:44 Convert any Google Doc straight into a Google Vids timeline: Open a Google Doc on desktop, click the AI sparkle icon in the top-right toolbar next to Share (0:44), and choose &quot;Turn into video&quot; (alongside &quot;Turn into slides&quot; and &quot;Turn this tab into audio&quot;) to auto-generate an editable Google Vids timeline with animated graphics pulled from the document (0:46). Google Vids (vids.new) includes 6x more AI video generations at no cost through Jan 31 (0:53). (Source: https://x.com/GoogleWorkspace/status/2135737944140870131)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Architecture: Make your website agent ready with WebMCP (YouTube)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-yt-FARxSG_EY98"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=FARxSG_EY98"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-yt-FARxSG_EY98</id>
+    <published>2026-12-23T13:00:00Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>5m29s Google Cloud Tech walkthrough by Hugo Zanini showing how to expose typed frontend tools to browser Gemini agents via document.modelContext (0:45), define tools with name/description/inputSchema/execute (2:48), and pair a local terminal agent with WebMCP to bridge local code edits and browser UI controls (4:01–4:38).
+• 0:45 Expose typed page-level tools to browser Gemini agents via document.modelContext (WebMCP): Register contextual tools directly inside a web page through document.modelContext (0:45) using the Imperative API (2:08) so browser-native Gemini agents call strict typed contracts instead of scraping HTML or screenshots. Define each frontend tool object with name, description, inputSchema (JSON Schema with type: &#x27;object&#x27;, properties, string enums, and required), and an execute callback that updates app state (2:48).
+• 4:01 Pair a local terminal agent with WebMCP to bridge local code edits and browser UI controls: Connect a local terminal coding agent to a WebMCP-enabled web UI so one prompt can write schema code on the local filesystem (4:15), then invoke exposed WebMCP tools to navigate the browser to the target pipeline and switch environment controls such as Production to Staging (4:22–4:38). (Source: https://www.youtube.com/watch?v=FARxSG_EY98)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Skills &amp; plugins: research-visuals companion skill for Gemini 4 Neon (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135721025132519514"/>
+    <link rel="related" href="https://x.com/_philschmid/status/2135721025132519514"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2135721025132519514</id>
+    <published>2026-12-23T12:55:46Z</published>
+    <updated>2026-12-25T05:01:27-07:00</updated>
+    <author><name>@_philschmid</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>20s showcase of the 30-line research-visuals companion skill for Gemini 4 Neon across five visual categories — Charts, Biology, Cutaways, Maps, and Systems (0:03) — combining 2x HTML/SVG charts with transparent Nano Banana 3 cutaways and maps.
+• 0:03 Pair research-visuals with deep-research for charts, cutaways, and maps in Gemini 4 Neon: Install both companion skills from google-gemini/demolab with `npx skills add google-gemini/demolab --skill deep-research` and `npx skills add google-gemini/demolab --skill research-visuals`. The 30-line skill guides Gemini 4 Neon on when to render standalone HTML/SVG charts at 2x for exact data and flows, transparent Nano Banana 3 cutouts with HTML labels for cutaways, and direct minimal-text Nano Banana 3 visuals for maps and science (0:03). (Source: https://x.com/_philschmid/status/2135721025132519514)</summary>
+  </entry>
   <entry>
     <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Excaliflow: voice-controlled diagramming &amp; presentation with Gemini Live (video)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2135631512007750132"/>
@@ -666,145 +789,5 @@
     <category term="edition-2026-12-17"/>
     <summary>Short demo: chatting about objects on camera, the model correcting a user who calls an orange an apple, and natural interruptions. Same clip was also posted by @Saboo_Shubham_.
 • Gemini Live 1 has 70 languages and 2,000 voices: Gemini Live 1 supports 70 languages and 2,000 voices and is production ready; Gemini Live Duplex 1 can see, listen and talk at the same time. (Source: https://x.com/OfficialLoganK/status/2133291819282886742)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Gemini Live Duplex 1 and Gemini Live 1 in AI Studio (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291717407494608"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2133291717407494608"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291717407494608</id>
-    <published>2026-12-16T20:02:34Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Live-action promo, no UI: Duplex 1 interrupting a pitch rehearsal on request, rapid back-and-forth debate, guessing whiteboard drawings live and judging outfits through the camera. Try it at ai.studio/live-duplex.
-• 0:07 Try Duplex in AI Studio and give it rules for when to jump in: Try Gemini Live Duplex 1 at ai.studio/live-duplex. Because it listens while it talks, you can give it a rule up front, such as telling it to interrupt you whenever you slip into jargon during a pitch rehearsal, and it will cut in mid-sentence. (Source: https://x.com/GoogleAIStudio/status/2133291717407494608)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Sorting 20,000 wedding photos with Gemini Decision 2 (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133282246601912774"/>
-    <link rel="related" href="https://x.com/DynamicWebPaige/status/2133282246601912774"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133282246601912774</id>
-    <published>2026-12-16T19:24:56Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@DynamicWebPaige</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Demo app: a client.decisions.create call with gemini-decision-2 runs five mixed checks per photo in one pass with 0 output tokens, sorts 20,000 files into buckets, and compares latency and cost with a model writing JSON; 3,000 album keepers selected.
-• 0:16 Cull a huge photo and video archive in one pass per file: Run several mixed checks on each photo in one Decisions call, for example a yes/no is_sharp, a moment category and a candid score, then sort files into buckets like Ceremony, Portraits and Reception. Sorting 20,000 mixed photos and videos with five checks per file cost $1.78 in total. (Source: https://x.com/DynamicWebPaige/status/2133282246601912774)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Evals &amp; agent loops: Agent eval gates: from PR to production sizing (X article)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133265804770619735"/>
-    <link rel="related" href="https://x.com/GoogleCloudTech/status/2133265804770619735"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133265804770619735</id>
-    <published>2026-12-16T18:19:36Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GoogleCloudTech</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Put a free pre-merge gate before any eval tokens: Run ruff, pip-audit and pytest on a plain CPU runner when a PR opens (under 30 seconds, no cloud credentials), so broken or vulnerable changes stop before containers are built or evaluation tokens are spent.
-• Stage agents on a zero-traffic Cloud Run tag: Deploy each staging revision behind a tagged dark URL (--tag sha-&lt;commit&gt; with --no-traffic), require IAM bearer tokens, and use --session-affinity so multi-turn sessions stay on one revision while checks run.
-• Use Gemini as an independent judge with adk eval: Don&#x27;t let a model grade itself. The guide keeps a Gemma 4 endpoint as the agent under test and runs adk eval with Gemini 3.8 Flash as the auto-rater, checking exact tool trajectory, semantic equivalence (5 samples, pass on 3 of 5), tool-use efficiency, groundedness (hallucinations_v1) and policy safety.
-• Load-test with the tool-call multiplier in mind: Each tool-using question can trigger several sequential LLM calls (K = 2 here), so U concurrent users produce 2U model calls. Run a small concurrent multi-turn smoke test against the dark revision with a P95 latency ceiling, and size capacity with Little&#x27;s Law: required RPCs/sec = concurrent users x K / target P95.
-• Use Workload Identity Federation instead of JSON keys: Let GitHub Actions exchange a short-lived OIDC token for temporary Google Cloud permissions instead of storing service account JSON keys in GitHub Secrets. Scrub any production prompts with Sensitive Data Protection before adding them to your golden eval set. (Source: https://x.com/GoogleCloudTech/status/2133265804770619735)</summary>
-  </entry>
-  <entry>
-    <title>Gemini Notebook (NotebookLM) › Studio outputs: Immersive Audio Overviews in Gemini Notebook (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133255134331502683"/>
-    <link rel="related" href="https://x.com/Gemini_Notebook/status/2133255134331502683"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133255134331502683</id>
-    <published>2026-12-16T17:37:12Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@Gemini_Notebook</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Promo clip: music and sound effects, accents in 80+ languages, up to 10 speakers, then the Customize Audio Overview flow (Immersive beta format, Suggested shows or Custom prompt, Generate now) producing a dramatized history episode.
-• Set hosts, roles, music and sound effects: Immersive Audio Overviews add music and sound effects, and you can set up to 10 hosts and their roles (single speaker, co-anchors, host plus guest and so on). Available to Pro and Ultra users on mobile and web first, rolling out to Free users over the coming weeks.
-• 0:20 Make an Immersive Audio Overview: Click Audio Overview to open Customize Audio Overview, choose the Immersive (beta) format, then pick one of the Suggested shows or choose Custom and describe the show you want before clicking Generate now. (Source: https://x.com/Gemini_Notebook/status/2133255134331502683)</summary>
-  </entry>
-  <entry>
-    <title>Gemini app › Desktop apps (Mac &amp; Windows): Gemini app for Windows: Alt+G mini chat, window sharing and connected folders</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133248076739661946"/>
-    <link rel="related" href="https://x.com/GeminiApp/status/2133248076739661946"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133248076739661946</id>
-    <published>2026-12-16T17:09:09Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GeminiApp</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Press Alt+G for mini chat on Windows: In the Gemini app for Windows, press Alt+G to open mini chat over any app, share a window to get help with what&#x27;s on screen, and connect local folders so Gemini can organize and edit files on your PC. Mini chat and window sharing work with Workspace accounts too; connected folders are for personal accounts (18+) and not available in the EEA, UK, Switzerland or Nigeria. (Source: https://x.com/GeminiApp/status/2133248076739661946)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Agents &amp; /swarm: Migrating 110+ WordPress posts to Hugo with Antigravity /swarm (Mete Atamel)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133239227991351739"/>
-    <link rel="related" href="https://x.com/rseroter/status/2133239227991351739"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133239227991351739</id>
-    <published>2026-12-16T16:34:00Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Kick off a big migration with one /swarm prompt: Mete Atamel moved 110+ WordPress posts to Hugo with a single prompt: &quot;/swarm Yes please import all missing blog posts from wordpress and also make sure the formatting/links from oldly and newly imported blog posts are good as much as possible. In the end, tell me what you did.&quot; The whole audit, import, cleanup, deploy and verification took about 15 minutes of wall-clock time.
-• Audit before migrating: Before changing files, have Antigravity compare the old site with your repo. Querying the public WordPress.com REST API instead of scraping pages surfaced missing posts, a near-duplicate title and local posts that weren&#x27;t imports at all.
-• Give workers disjoint ownership plus a read-only verifier: The swarm coordinator split the work by directory so no two workers could edit the same file (two importers by year range and a polisher for existing posts), and added a read-only verifier that waited for every author to post done, then built the site and checked every image and link. Result: no merge conflicts.
-• Spot-check a diverse sample before pushing: Before committing, ask Antigravity to pick around 10 varied pages (code blocks, embeds, galleries, rewritten links) to check in a local preview.
-• Point the agent at the browser tab with the error: When a deploy failed, telling Antigravity &quot;There&#x27;s a netlify error, you can see in one of my tabs&quot; was enough: through Chrome DevTools MCP it read the open deploy page, found the error and handed the fix back to the right worker. (Source: https://x.com/rseroter/status/2133239227991351739)</summary>
-  </entry>
-  <entry>
-    <title>Gemini app › Desktop apps (Mac &amp; Windows): Gemini app for Mac: free computer use, Apple app connections and files beside chat (thread)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133238511910396355"/>
-    <link rel="related" href="https://x.com/GeminiApp/status/2133238511910396355"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133238511910396355</id>
-    <published>2026-12-16T16:31:09Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GeminiApp</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Hand off clicking and form-filling to computer use on Mac: Computer use in the Gemini app for Mac is now free of charge. Hand it clicking, typing and form-filling across your files, apps and the web, such as prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.
-• Connect Apple Mail, Notes, Reminders, Calendar and Messages: On Mac you can connect Apple Mail, Notes, Reminders, Calendar and Messages to Gemini. Use it to pull follow-ups from texts and emails into Reminders, turn trip notes into Calendar events, or prep for tomorrow&#x27;s meetings from your Notes.
-• Turn local files into docs, decks and sheets beside the chat: Connected folders, notes, CSVs or PDFs can be turned into a doc, deck, spreadsheet or web app in Google Workspace, or into .docx, .pptx and .xlsx files. Each draft opens in a tab next to your chat so you can review and refine it before saving. (Source: https://x.com/GeminiApp/status/2133238511910396355)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Evals &amp; agent loops: Tuning evaluation metrics to your agent&#x27;s domain (Google Developers blog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133226896515289339"/>
-    <link rel="related" href="https://x.com/rseroter/status/2133226896515289339"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133226896515289339</id>
-    <published>2026-12-16T15:45:00Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Start with a built-in AutoRater, then add domain graders: A built-in AutoRater in the Gemini platform Evaluation Service needs no rubrics or reference answers: it writes a checklist from each conversation and your agent&#x27;s instructions, which is good for triage. To hill-climb fixes reliably, add graders tuned to your domain.
-• Use the simplest grader for each check: Use Python for rules you can check directly in the trace, fixed yes/no rubrics for rules that need judgment but hold in every session, and a two-step judge (first write a checklist for this conversation, then grade it) when each conversation has its own goal. Add weights in Python when some failures are worse than others.
-• Count missed failures and false alarms separately: Calibrate judges against human labels from a domain expert, not another model. Overall agreement misleads when failures are rare: if 2 of 20 sessions fail, a judge that passes all 20 still agrees 90% of the time while missing both failures.
-• Pin fixed rubrics for rules that never change: Built-in AutoRaters write new rubrics every run, which adds noise for stable rules: across three identical runs, 7 of 24 sessions changed verdict. Register calibrated metrics as shared, read-only resources so a score change means the agent changed.
-• Grade each sub-agent by filtering the trace: A StepBasedLLMMetric can preprocess the trace in Python, for example keeping only the user&#x27;s turns, hand-offs and one sub-agent&#x27;s events, so the judge isn&#x27;t distracted and you can see which sub-agent caused a failure.
-• Let your coding agent build the metrics with the customization skill: The agent-platform-autorater-customization skill inspects your session traces, proposes checks with failure counts and quotes, writes the grader code and reruns it during calibration. You sign off three times: what counts as good, Agree/Disagree on each grade, and the calibrated metrics before they&#x27;re registered. (Source: https://x.com/rseroter/status/2133226896515289339)</summary>
-  </entry>
-  <entry>
-    <title>Antigravity › Workspace &amp; team plans: Antigravity for Google Workspace accounts: plans, setup and admin controls</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132979003937968482"/>
-    <link rel="related" href="https://x.com/antigravity/status/2132979003937968482"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132979003937968482</id>
-    <published>2026-12-15T23:19:58Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@antigravity</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Use Antigravity with a Workspace work account: Antigravity now works with Google Workspace accounts across the Antigravity app, the CLI and supported IDE extensions. Admins turn it on by picking a Gemini Team plan for per-user quotas, or by loading prepaid credits for pay-as-you-go access.
-• Skip the Google Cloud project setup: Using Antigravity with a Workspace account beyond the limited starter quota no longer needs the Google Cloud console, a project or IAM permissions. Once your admin enables a Team plan or prepaid credits, update to Antigravity desktop 2.41.1 or later (or CLI 1.5.31 or later) and sign in with your Workspace account.
-• Request an upgrade from inside Antigravity: If your organization hasn&#x27;t turned on a Team plan or prepaid credits yet, send an upgrade request directly from Antigravity. Your Workspace admin gets an email with a direct link to enable a Team plan or add prepaid credits.
-• Team Standard vs Team Premium: Team Standard includes Gemini model entitlements for Antigravity comparable to Google AI Pro; Team Premium has 5x the quota of Team Standard, comparable to Google AI Ultra. Both include Gemini under one seat. Organizations that want to pay only for usage can turn on pay-as-you-go credits with no seat fee.
-• Let prepaid credits absorb overages: Opt into pay-as-you-go prepaid credits so usage past a Team plan&#x27;s included quota (and any third-party model usage) draws from a prepaid balance, with optional monthly auto-reload caps. Third-party models are off by default; an admin must enable prepaid credits and allow third-party models (not available on Workspace Business Starter or Enterprise Starter).
-• Set org-wide Antigravity controls in Gemini&#x27;s admin console: Admins can choose allowed AI models, set permission presets (including sandboxing), configure built-in browser and MCP server controls, set auto-reload limits, review usage and share the desktop and CLI downloads with developers from Gemini&#x27;s admin console. Turning Antigravity access on or off and seat licensing stay in the Google Admin console.
-• Check eligibility before you buy: Team plans and pay-as-you-go credits are for Workspace Business and Enterprise customers who buy directly from Google on automatic online billing. Invoiced, reseller-managed and legacy Workspace accounts aren&#x27;t supported yet.
-• Find approved AI tools in the AI discovery hub: Workspace users in eligible organizations can open approved AI apps such as Antigravity, Gemini and Gemini Notebook from the new AI discovery hub, see built-in features like Help me write in Docs and Audio Overviews in Drive, and check which models their organization has enabled. (Source: https://x.com/antigravity/status/2132979003937968482)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Gemini Decision 2: what changed and where to use it (X article)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2132965473541029939"/>
-    <link rel="related" href="https://x.com/GoogleAIStudio/status/2132965473541029939"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2132965473541029939</id>
-    <published>2026-12-15T22:26:12Z</published>
-    <updated>2026-12-16T05:13:20-07:00</updated>
-    <author><name>@GoogleAIStudio</name></author>
-    <category term="edition-2026-12-16"/>
-    <summary>• Move to gemini-decision-2: Existing Gemini Decision users only need to change the model code to gemini-decision-2 (and follow the migration guide). The price is unchanged at $0.10 per 1M input tokens and $0 for output, with a 256K context and 120 to 170 ms end-to-end latency.
-• Score raw audio without a speech-to-text step: Gemini Decision 2 takes audio directly, so you can route support calls or run call quality and compliance checks straight from the recording instead of transcribing first.
-• Ask many questions about one input: Your shared input is billed once per request no matter how many questions you evaluate against it, with no output or thinking-token charges, so batch all your yes/no, choice and rubric questions about the same document, clip or transcript into one call.
-• Where a decision call fits in an agent: Use Gemini Decision 2 to verify screen state before an agent clicks, decide whether to call a tool, route a query to a faster Gemini model or escalate to deeper reasoning, rerank candidate documents or products in one request, and run dozens of compliance or rubric checks over contracts or agent histories of up to 256K tokens.
-• Use it from your existing framework: Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit and OpenCode as well as the google-genai SDKs. To start, get an API key in Google AI Studio and test prompts in the Decisions API Playground; enterprise teams can try it in public preview in Gemini for business. (Source: https://x.com/GoogleAIStudio/status/2132965473541029939)</summary>
   </entry>
 </feed>
