@@ -5,8 +5,35 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-25T05:01:27-07:00</updated>
+  <updated>2026-12-27T04:54:11-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Gemini API &amp; AI Studio › Build &amp; publish apps: Build vibe-coded applications with AI Studio and Cloud SQL (Google Cloud docs)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136914951243489367"/>
+    <link rel="related" href="https://x.com/GoogleCloudTech/status/2136914951243489367"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136914951243489367</id>
+    <published>2026-12-26T20:00:00Z</published>
+    <updated>2026-12-27T04:54:11-07:00</updated>
+    <author><name>@GoogleCloudTech</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>Cloud SQL for PostgreSQL guide to creating a database-backed app in Google AI Studio build mode: enabling Cloud SQL from the chat card, iterating on schema through prompts, publishing to Cloud Run, and Starter Tier limits.
+• Back an AI Studio build-mode app with Cloud SQL for PostgreSQL: In build mode, name the database explicitly in the prompt (for example &quot;Build an expense tracker app using Cloud SQL&quot;). When the Enable Database card appears in chat, click Enable Cloud SQL for the defaults or Settings to pick a project and region; the agent then deploys the Cloud SQL for PostgreSQL instance, creates the schema, and wires up the code. Later feature prompts such as &quot;I want to add a custom description for each expense&quot; update both the code and the table columns.
+• Choose the AI Studio project and region carefully: they stick for every Cloud service you add: The project and location you pick for an app&#x27;s first integrated feature apply to everything you add later (Cloud SQL, Firestore, Firebase Authentication, Cloud Run), and that location can&#x27;t be changed afterward. Starter Tier allows 2 apps with Cloud SQL; upgrading to a standard Google Cloud project raises that to 10 per user per region. If your organization enforces domain-restricted sharing (on by default for Google Cloud organizations created on or after May 3, 2024), the AI Studio integration may be blocked. (Source: https://x.com/GoogleCloudTech/status/2136914951243489367)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Remote agents: Build a holiday virtual fireplace with Antigravity Apps (Antigravity blog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136872647807922298"/>
+    <link rel="related" href="https://x.com/antigravity/status/2136872647807922298"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2136872647807922298</id>
+    <published>2026-12-26T17:11:55Z</published>
+    <updated>2026-12-27T04:54:11-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>Timothy Jordan&#x27;s walkthrough for shipping a full-stack web app from Antigravity Remote Agents to a live .cloud.run URL on the Google Cloud Starter Tier, with five starter prompts and an optional follow-up prompt that adds a TV kiosk mode and Google Cast receiver.
+• Deploy a web app from Remote Agents to a live .cloud.run URL with Antigravity Apps: Open a Remote Agents conversation on antigravity.google.com, in the Antigravity App (switch the composer from This Computer to Remote), or in Antigravity Mobile. When Antigravity asks to connect Google Cloud, click Add or Sign in (Connect on mobile) with the same personal Google Account; no manual plugin setup is needed. Antigravity Apps works on Google AI Pro and Ultra personal plans, and eligible accounts get a no-cost Google Cloud Starter Tier project with up to 10 live Cloud Run apps on .cloud.run domains and no credit card, or you can deploy to a standard billed project.
+• Structure an Antigravity Apps build prompt: deploy target, subdomain pick, Nano Banana assets, verify the live URL: Open with the deploy target (&quot;Build and deploy ... using Antigravity Apps on Google Cloud Starter Tier with a .cloud.run domain&quot;), then ask it to &quot;suggest a few available .cloud.run names ... and let me pick one to map&quot;. Ask for lightweight WebP art generated with Nano Banana (transparent cutouts plus separate sprites) composited on an HTML5 Canvas, sound synthesized with the Web Audio API instead of audio files, plain HTML/CSS/JS with no database or sign-in, and a final check that the live .cloud.run URL loads cleanly.
+• Add a TV kiosk mode and Cast receiver with a follow-up prompt in the same conversation: After the first deploy, send a follow-up in the same Remote Agents conversation asking for a TV Kiosk Mode (?tv=1, hidden controls, screen wake lock) for Chrome Tab Casting, plus a Google Cast Custom Web Receiver and a Cast button, then redeploy to the same .cloud.run domain. Chrome Tab Casting with ?tv=1 works right away at no cost; a native in-app Cast button needs a one-time $5 Google Cast Developer Console account and runs in Chrome on desktop and Android, not iOS browsers. (Source: https://x.com/antigravity/status/2136872647807922298)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Settings &amp; visibility: Antigravity desktop app localized in 30 languages (video)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136339492994711864"/>
@@ -763,31 +790,5 @@
 • Let the agent give you a morning rundown: The agent sends a tailored rundown of priorities, schedule clashes and key updates in the morning, then stays quiet unless something needs a heads-up, like a double-booking or an urgent email. In the demo it spots a calendar conflict and offers to reschedule it and draft the replies.
 • Choose which Google apps it can use; it asks before acting: Pick the Google apps the agent may use, such as Gmail and Calendar, and it connects context across them. It always asks for your 1-tap approval before it sends, books or buys anything.
 • 0:13 Set up recurring checks with a plain prompt: Ask the agent for a repeating task in plain words. The demo prompt is &quot;Check my emails for my bookings and tickets every Monday&quot;; the same chat also handles one-off asks like finding a live event or making a poster. (Source: https://x.com/GeminiApp/status/2133298338791645281)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › Editing &amp; layers: Nano Banana 3 in Google Pics: remove backgrounds and make wrapping paper (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133294847255588954"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2133294847255588954"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133294847255588954</id>
-    <published>2026-12-16T20:15:00Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Five steps at pics.new: upload, Refine &gt; Remove background, prompt a new background, queue area edits and apply them together, then turn the image into a repeating pattern and print.
-• 0:07 Remove a background in one click in Google Pics: Open pics.new, upload an image (drag and drop, or from Drive or Photos), then choose Refine &gt; Remove background to cut out the subject with Nano Banana 3. Paid subscription required.
-• 0:15 Queue several area edits, then apply them together: Draw a selection over part of the image and type what to add; you can queue several edits and then click Apply to run them all at once (the demo applies 4 edits).
-• 0:23 Turn an image into a repeating pattern to print: After editing, use the main prompt bar to turn the image into a repeating wrapping-paper pattern, then click Print. (Source: https://x.com/GoogleWorkspace/status/2133294847255588954)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Gemini Live 1 and Live Duplex 1 launch clip (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291819282886742"/>
-    <link rel="related" href="https://x.com/OfficialLoganK/status/2133291819282886742"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133291819282886742</id>
-    <published>2026-12-16T20:02:59Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@OfficialLoganK</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Short demo: chatting about objects on camera, the model correcting a user who calls an orange an apple, and natural interruptions. Same clip was also posted by @Saboo_Shubham_.
-• Gemini Live 1 has 70 languages and 2,000 voices: Gemini Live 1 supports 70 languages and 2,000 voices and is production ready; Gemini Live Duplex 1 can see, listen and talk at the same time. (Source: https://x.com/OfficialLoganK/status/2133291819282886742)</summary>
   </entry>
 </feed>
