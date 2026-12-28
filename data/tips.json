@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-27T04:54:11-07:00",
+ "last_run": "2026-12-28T05:02:32-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -142,6 +142,14 @@
    "edition": "2026-12-27",
    "window": "2026-12-26T11:54:00Z/2026-12-27T11:55:00Z",
    "tips_added": 5,
+   "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28",
+   "window": "2026-12-27/2026-12-28",
+   "tips_added": 9,
    "sources_added": 2,
    "source_summaries_updated": 0
   }
@@ -6857,6 +6865,177 @@
    ],
    "added_at": "2026-12-27T04:54:11-07:00",
    "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137356588222460088-v0056",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Use the Needs you filter on the mobile Home view to find blocked runs",
+   "tip": "The Antigravity mobile app's Home view has filter pills at the top (Pinned, Unread, Needs you, Archived). Tap Needs you to see a live count of the runs waiting on your input; notifications are designed to reach you only when a run is blocked or finished.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "0:56",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0132",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Switch between paired machines and Remote from one switcher",
+   "tip": "Tap the switcher at the top left of the Home screen (Antigravity logo plus your current environment, such as Remote) to open the Devices menu, then pick All devices, Remote, or one of your paired machines.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "1:32",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0156",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Start a run from the mobile composer and set environment, project, and model",
+   "tip": "Tap the ask bar at the bottom of Home (\"Ask anything, or start a run\") to open the composer. Selectors above the keyboard set the environment, project, and model for the run; the paperclip attaches Photos, Camera, Files, Browser, Mentions, or Actions, and the mic gives voice input.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "1:56",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0223",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Approve agent requests and answer clarifying questions one-handed",
+   "tip": "When an agent pauses for permission, the request appears right above the composer: choose a scope such as Allow once, Allow for this session, Deny, or Other..., then tap Submit (or Skip). Clarifying questions are pinned at the bottom of the chat as an expandable list; pick an option or Other to type your own, then tap Next.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "2:23",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0304",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Leave inline comments on a plan and send them as one batch",
+   "tip": "Tap a step checklist in the chat to open the full implementation plan, then press and drag over a passage to highlight it and type a New Comment. Comments are staged in a Review panel at the bottom so you can collect several and send them together (Send 1 comment, and so on).",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "3:04",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0321",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Review code diffs and live previews without leaving the app",
+   "tip": "Tap a code change in the chat to see the list of changed files, then tap a file for its diff. Links to running browser previews open inside the app instead of a mobile browser.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "3:21",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137356588222460088-v0350",
+   "posted_at": "2026-12-28T01:14:55Z",
+   "author": "antigravity",
+   "date": "2026-12-27",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "Unfold a foldable or use a tablet for a side-by-side chat and review layout",
+   "tip": "Closed, a foldable uses the one-handed layout; unfold it and the app switches to a side-by-side workspace with the chat on the left, and plans, files, and diffs you tap open in the right pane so you can read while steering the agent. You can tuck the side pane away for full screen, and fold or unfold mid-task without losing your place.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/antigravity/status/2137356588222460088",
+   "source_id": "x-2137356588222460088",
+   "video_timestamp": "3:50",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137447476391199208",
+   "posted_at": "2026-12-28T07:16:04Z",
+   "author": "Saboo_Shubham_",
+   "date": "2026-12-28",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Replay a 100-agent Antigravity SDK fleet on Agent Substrate locally, no model or cluster needed",
+   "tip": "Clone Shubhamsaboo/awesome-llm-apps, cd into advanced_ai_agents/multi_agent_apps/agent_substrate_fleet, and run python3 app.py (Python 3.11+). Open http://127.0.0.1:8174/ and click Replay handoff to follow one agent pause on one worker and resume from its snapshot, with files and conversation intact, on another. The replay is a recorded Gemini Helium run of 100 agents sharing 20 workers.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Saboo_Shubham_/status/2137447476391199208",
+   "source_id": "x-2137447476391199208",
+   "related_urls": [
+    "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet"
+   ],
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137447476391199208-2",
+   "posted_at": "2026-12-28T07:16:04Z",
+   "author": "Saboo_Shubham_",
+   "date": "2026-12-28",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "Run the Agent Substrate fleet demo yourself, scripted first, then with --gemini",
+   "tip": "After the repo's Linux setup guide, run ./demo up, then one command per fresh cluster: ./demo run --small (3 agents, 2 workers), ./demo run (20 agents, 5 workers), or ./demo run --fleet (100 agents, 20 workers). Scripted mode needs no model key or cloud account; add --gemini for billable Gemini Helium calls on your Google Cloud project (set GEMINI_MODEL to override gemini-helium). Run ./demo down afterwards to remove the cluster, snapshots and registry.",
+   "source_type": "article",
+   "tags": [],
+   "source_url": "https://x.com/Saboo_Shubham_/status/2137447476391199208",
+   "source_id": "x-2137447476391199208",
+   "related_urls": [
+    "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet"
+   ],
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
   }
  ],
  "sources": [
@@ -9038,6 +9217,38 @@
    "date": "2026-12-26",
    "added_at": "2026-12-27T04:54:11-07:00",
    "edition": "2026-12-27"
+  },
+  {
+   "type": "video",
+   "topic": "Antigravity",
+   "subcategory": "Mobile app",
+   "title": "How the Antigravity mobile app for Android and iOS was designed: Home, approvals, plan review, foldables (video)",
+   "duration_s": 282,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "4:42 walkthrough by a Google Antigravity interaction designer. Between design-rationale segments it shows the Home view filters (Needs you), the Devices switcher for paired machines and Remote, the composer with environment/project/model selectors and attachments, one-handed approvals and clarifying questions above the composer, inline plan comments staged in a Review panel, code diffs and in-app previews, and the side-by-side layout on unfolded foldables.",
+   "id": "x-2137356588222460088",
+   "author": "antigravity",
+   "url": "https://x.com/antigravity/status/2137356588222460088",
+   "date": "2026-12-27",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "type": "article",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Architecture",
+   "title": "100 Antigravity SDK agents on 20 workers with Agent Substrate (GitHub example)",
+   "related_urls": [
+    "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_substrate_fleet"
+   ],
+   "summary": "Open-source example in awesome-llm-apps: Agent Substrate gives each Antigravity SDK agent a sandboxed actor that snapshots files and conversation when paused, so 100 agents share 20 workers. Includes a local replay viewer of a recorded Gemini Helium run and a ./demo script for scripted or Gemini-backed runs on a kind cluster.",
+   "id": "x-2137447476391199208",
+   "author": "Saboo_Shubham_",
+   "url": "https://x.com/Saboo_Shubham_/status/2137447476391199208",
+   "date": "2026-12-28",
+   "added_at": "2026-12-28T05:02:32-07:00",
+   "edition": "2026-12-28"
   }
  ],
  "schema_version": 2

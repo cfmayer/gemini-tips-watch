@@ -5,8 +5,39 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-27T04:54:11-07:00</updated>
+  <updated>2026-12-28T05:02:32-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>ADK &amp; Google Cloud › Architecture: 100 Antigravity SDK agents on 20 workers with Agent Substrate (GitHub example)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137447476391199208"/>
+    <link rel="related" href="https://x.com/Saboo_Shubham_/status/2137447476391199208"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137447476391199208</id>
+    <published>2026-12-28T07:16:04Z</published>
+    <updated>2026-12-28T05:02:32-07:00</updated>
+    <author><name>@Saboo_Shubham_</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>Open-source example in awesome-llm-apps: Agent Substrate gives each Antigravity SDK agent a sandboxed actor that snapshots files and conversation when paused, so 100 agents share 20 workers. Includes a local replay viewer of a recorded Gemini Helium run and a ./demo script for scripted or Gemini-backed runs on a kind cluster.
+• Replay a 100-agent Antigravity SDK fleet on Agent Substrate locally, no model or cluster needed: Clone Shubhamsaboo/awesome-llm-apps, cd into advanced_ai_agents/multi_agent_apps/agent_substrate_fleet, and run python3 app.py (Python 3.11+). Open http://127.0.0.1:8174/ and click Replay handoff to follow one agent pause on one worker and resume from its snapshot, with files and conversation intact, on another. The replay is a recorded Gemini Helium run of 100 agents sharing 20 workers.
+• Run the Agent Substrate fleet demo yourself, scripted first, then with --gemini: After the repo&#x27;s Linux setup guide, run ./demo up, then one command per fresh cluster: ./demo run --small (3 agents, 2 workers), ./demo run (20 agents, 5 workers), or ./demo run --fleet (100 agents, 20 workers). Scripted mode needs no model key or cloud account; add --gemini for billable Gemini Helium calls on your Google Cloud project (set GEMINI_MODEL to override gemini-helium). Run ./demo down afterwards to remove the cluster, snapshots and registry. (Source: https://x.com/Saboo_Shubham_/status/2137447476391199208)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Mobile app: How the Antigravity mobile app for Android and iOS was designed: Home, approvals, plan review, foldables (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137356588222460088"/>
+    <link rel="related" href="https://x.com/antigravity/status/2137356588222460088"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137356588222460088</id>
+    <published>2026-12-28T01:14:55Z</published>
+    <updated>2026-12-28T05:02:32-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>4:42 walkthrough by a Google Antigravity interaction designer. Between design-rationale segments it shows the Home view filters (Needs you), the Devices switcher for paired machines and Remote, the composer with environment/project/model selectors and attachments, one-handed approvals and clarifying questions above the composer, inline plan comments staged in a Review panel, code diffs and in-app previews, and the side-by-side layout on unfolded foldables.
+• 0:56 Use the Needs you filter on the mobile Home view to find blocked runs: The Antigravity mobile app&#x27;s Home view has filter pills at the top (Pinned, Unread, Needs you, Archived). Tap Needs you to see a live count of the runs waiting on your input; notifications are designed to reach you only when a run is blocked or finished.
+• 1:32 Switch between paired machines and Remote from one switcher: Tap the switcher at the top left of the Home screen (Antigravity logo plus your current environment, such as Remote) to open the Devices menu, then pick All devices, Remote, or one of your paired machines.
+• 1:56 Start a run from the mobile composer and set environment, project, and model: Tap the ask bar at the bottom of Home (&quot;Ask anything, or start a run&quot;) to open the composer. Selectors above the keyboard set the environment, project, and model for the run; the paperclip attaches Photos, Camera, Files, Browser, Mentions, or Actions, and the mic gives voice input.
+• 2:23 Approve agent requests and answer clarifying questions one-handed: When an agent pauses for permission, the request appears right above the composer: choose a scope such as Allow once, Allow for this session, Deny, or Other..., then tap Submit (or Skip). Clarifying questions are pinned at the bottom of the chat as an expandable list; pick an option or Other to type your own, then tap Next.
+• 3:04 Leave inline comments on a plan and send them as one batch: Tap a step checklist in the chat to open the full implementation plan, then press and drag over a passage to highlight it and type a New Comment. Comments are staged in a Review panel at the bottom so you can collect several and send them together (Send 1 comment, and so on).
+• 3:21 Review code diffs and live previews without leaving the app: Tap a code change in the chat to see the list of changed files, then tap a file for its diff. Links to running browser previews open inside the app instead of a mobile browser.
+• 3:50 Unfold a foldable or use a tablet for a side-by-side chat and review layout: Closed, a foldable uses the one-handed layout; unfold it and the app switches to a side-by-side workspace with the chat on the left, and plans, files, and diffs you tap open in the right pane so you can read while steering the agent. You can tuck the side pane away for full screen, and fold or unfold mid-task without losing your place. (Source: https://x.com/antigravity/status/2137356588222460088)</summary>
+  </entry>
   <entry>
     <title>Gemini API &amp; AI Studio › Build &amp; publish apps: Build vibe-coded applications with AI Studio and Cloud SQL (Google Cloud docs)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2136914951243489367"/>
@@ -756,39 +787,5 @@
     <category term="edition-2026-12-17"/>
     <summary>• Feed the Decisions guide to your agent as Markdown: The Decisions API guide has 9 multimodal examples and is agent friendly: add .md to the URL to get a Markdown version for your coding agent.
 • Know the limits of each question type: choice questions take 2 to 255 fixed options; score questions are an ordered rubric with 2 to 10 levels recommended; noul is a yes/no gate. One pass can answer 1,000 questions with 0 output tokens, over text, image, video, audio or PDF. (Source: https://x.com/_philschmid/status/2133468323325325703)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Live API &amp; voice agents: Building with Gemini Live Duplex 1 and Live 1 on Interactions (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133367314980782579"/>
-    <link rel="related" href="https://x.com/_philschmid/status/2133367314980782579"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133367314980782579</id>
-    <published>2026-12-17T01:02:58Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@_philschmid</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Code walkthrough: backend creates an interaction and mints an auth token, the browser connects over WebRTC with the @google/genai SDK, JSON control events (transcripts, function calls) arrive on a data channel, WebSockets for backends, and reconnecting long sessions.
-• Keep your API key off clients with scoped auth tokens: The Gemini Live API now runs on Interactions. Your backend creates an Interaction and mints a scoped auth_token for the client, so your API key never reaches the browser. The browser posts one SDP offer over HTTPS and then streams straight to Gemini with no backend media relay.
-• Use WebRTC with echo cancellation in client apps: Use WebRTC for browser and mobile clients and turn on echoCancellation so the model&#x27;s own playback doesn&#x27;t trigger false barge-ins. Use WebSockets for backends.
-• On WebSockets, stream silence and keep buffers short: When using Gemini Live Duplex 1 over WebSockets, stream zero-PCM silence every 100 to 500 ms and keep playback buffers near 250 ms.
-• Render transcripts as rolling captions: Show transcripts as rolling captions keyed by transcript_id, and read the source field (&quot;user&quot; or &quot;model&quot;) to label who is speaking.
-• Call .complete() when the call ends: Call .complete() when a call ends; paid-tier Duplex 1 bills per second.
-• Pick gemini-live-1 or gemini-live-duplex-1: Use gemini-live-1 for 70+ languages, mid-session text turns, manual VAD or partner SDKs. Use gemini-live-duplex-1 (tuned for English) when you need overlapping dialogue and live vision.
-• 0:33 Listen on the data channel for transcripts and tool calls: Over WebRTC, control events arrive as JSON on a data channel separate from the audio, so you can update captions from transcript events and run backend logic when a function_call event arrives.
-• 0:43 Reconnect by reusing the interaction: For long sessions, add reconnection logic: a dropped stream can resume by reusing the same interaction id and auth token. (Source: https://x.com/_philschmid/status/2133367314980782579)</summary>
-  </entry>
-  <entry>
-    <title>Gemini app › Gemini agent &amp; Live: The new Gemini agent: everything it can do (thread with clips)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133298338791645281"/>
-    <link rel="related" href="https://x.com/GeminiApp/status/2133298338791645281"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133298338791645281</id>
-    <published>2026-12-16T20:29:41Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@GeminiApp</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Seven short UI clips (4-18 s each): one running chat with prompts like a recurring Monday email check, a proactive calendar-conflict alert, parallel tasks with a Working on it status, Gemini Live inventorying bins into a Sheet, 1-tap approval, standard chats, and the Agent tab.
-• Keep errands in one ongoing agent chat: In the Gemini agent, keep everything in one running conversation: ask what time a museum opens, hand off getting tickets, and move on while Gemini does the legwork in the same chat.
-• Let the agent give you a morning rundown: The agent sends a tailored rundown of priorities, schedule clashes and key updates in the morning, then stays quiet unless something needs a heads-up, like a double-booking or an urgent email. In the demo it spots a calendar conflict and offers to reschedule it and draft the replies.
-• Choose which Google apps it can use; it asks before acting: Pick the Google apps the agent may use, such as Gmail and Calendar, and it connects context across them. It always asks for your 1-tap approval before it sends, books or buys anything.
-• 0:13 Set up recurring checks with a plain prompt: Ask the agent for a repeating task in plain words. The demo prompt is &quot;Check my emails for my bookings and tickets every Monday&quot;; the same chat also handles one-off asks like finding a live event or making a poster. (Source: https://x.com/GeminiApp/status/2133298338791645281)</summary>
   </entry>
 </feed>
