@@ -5,8 +5,45 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-28T05:02:32-07:00</updated>
+  <updated>2026-12-29T04:58:17-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Gemini app › Image styles &amp; editing: Restyle a photo from the Images tab without writing a long prompt</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137731721760227552"/>
+    <link rel="related" href="https://x.com/GeminiApp/status/2137731721760227552"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137731721760227552</id>
+    <published>2026-12-29T02:05:34Z</published>
+    <updated>2026-12-29T04:58:17-07:00</updated>
+    <author><name>@GeminiApp</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• Restyle a photo from the Images tab without writing a long prompt: In the Gemini app, select the Images tab, or choose Create images from the + menu, to apply a whole new aesthetic to your photos without complex prompting. (Source: https://x.com/GeminiApp/status/2137731721760227552)</summary>
+  </entry>
+  <entry>
+    <title>Nano Banana 3 &amp; images › In Antigravity &amp; Workspace: Google Pics Inspiration Gallery: start from a style, then batch edits (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137613300477182464"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2137613300477182464"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137613300477182464</id>
+    <published>2026-12-28T18:15:00Z</published>
+    <updated>2026-12-29T04:58:17-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>1:25 screen recording: filter the Google Pics Inspiration Gallery to Posters, use a design as a style reference to generate a sneaker launch poster with Nano Banana 3, queue two region edits (one with an imported reference photo) and apply them together, edit poster text inline, and add a final glow effect. Ends with pics.new.
+• 0:14 Start a Google Pics design from the Inspiration Gallery instead of a blank prompt: Open Google Pics (pics.new on desktop), filter the Inspiration Gallery with the category tabs (for example Posters), and click a design to use it as a style reference. Then describe your idea in the box (&quot;Describe your idea, or drop an image to match this style&quot;), and Nano Banana 3 generates several variations in that style that you can pick from in the left sidebar.
+• 0:36 Queue several region edits in Google Pics and apply them in one pass: Drag a selection box over part of the image, type the edit for that area (use + to attach a reference image, such as Import from Photos), and click Add. Repeat for other areas, then click Apply 2 edits (the count matches your queue) to regenerate once with all changes.
+• 0:51 Fix poster text in Google Pics without regenerating the image: Hover over generated text on the canvas, choose Edit text, type the new copy and click Save. Text changes apply directly, so you can correct dates and titles without spending an AI edit. (Source: https://x.com/GoogleWorkspace/status/2137613300477182464)</summary>
+  </entry>
+  <entry>
+    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Gmail Live, built with Gemini: a creator asks her inbox hands-free (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137549885301739524"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2137549885301739524"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137549885301739524</id>
+    <published>2026-12-28T14:03:01Z</published>
+    <updated>2026-12-29T04:58:17-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>1:02 vertical montage of a creative entrepreneur using Gmail Live on her phone: tapping Ask Gmail, asking about urgent tasks, next week&#x27;s deadlines, her flight&#x27;s terminal and gate, and reminders from her team, with spoken and written answers. Availability note: paid Google Workspace and Google One plans in the US.
+• 0:21 Ask Gmail Live by voice for what&#x27;s due, flight gates, and team reminders: In the Gmail mobile app, tap Ask Gmail and speak your question instead of searching or reading threads: for example &quot;Is there anything urgent due today?&quot;, &quot;Can you check on what&#x27;s due next week?&quot;, &quot;What terminal and gate is my flight going out of today?&quot;, or &quot;Did I get any reminders from my VA or my team?&quot;. Gemini scans your inbox and answers aloud with a written transcript. Gmail Live is available on paid Google Workspace and Google One plans in the US. (Source: https://x.com/GoogleWorkspace/status/2137549885301739524)</summary>
+  </entry>
   <entry>
     <title>ADK &amp; Google Cloud › Architecture: 100 Antigravity SDK agents on 20 workers with Agent Substrate (GitHub example)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137447476391199208"/>
@@ -752,40 +789,5 @@
 • Inspect PR architecture visually with repo-walkthrough: Turn a large PR diff or repository into an interactive dependency graph and video walkthrough with the open-source repo-walkthrough tool so you can trace how files connect and catch structural issues before merging.
 • Run parallel Gemini sub-agents for multi-viewport visual QA: Launch your web app across phone, tablet, and laptop viewports simultaneously and have Gemini sub-agents inspect screenshots and video recordings in parallel; let a coordinator agent filter false positives and surface only actionable UI defects.
 • Use audio review and a final cleanup pass on huge PRs: Reduce reading fatigue by converting long PR notes into an audio-review webpage with per-paragraph playback and completion checkboxes, then finish with a dedicated prompt asking your AI assistant to simplify over-engineered code, remove dead code and unused imports, and add varied-type data tests. (Source: https://x.com/GoogleCloudTech/status/2133604470655180843)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Using Gmail Live (Gemini Live in Gmail) for business travel (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133578801363784147"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2133578801363784147"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133578801363784147</id>
-    <published>2026-12-17T15:03:20Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Mobile walkthrough: tapping the Gemini sparkle icon in Gmail opens Gmail Live for hands-free voice queries that pull flight numbers/times and client meeting prep items from recent emails.
-• 0:15 Tap the Gemini sparkle in Gmail for hands-free Gmail Live prep: Tap the Gemini sparkle icon in the top-right corner of the Gmail app to open Gmail Live and ask spoken questions across your inbox—such as pulling flight numbers and times for an upcoming trip or asking a follow-up to extract client meeting prep and action items from recent emails. (Source: https://x.com/GoogleWorkspace/status/2133578801363784147)</summary>
-  </entry>
-  <entry>
-    <title>Nano Banana 3 &amp; images › In Antigravity &amp; Workspace: Building a 12-layer parallax game with Nano Banana 3 layers and Antigravity</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133259181268615501"/>
-    <link rel="related" href="https://x.com/PicardParis/status/2133259181268615501"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133259181268615501</id>
-    <published>2026-12-16T17:53:17Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@PicardParis</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Build a multi-layer parallax game with Nano Banana 3 layers and Antigravity /goal: Combine Nano Banana 3&#x27;s layer generation with an Antigravity /goal plan.md workflow to generate separated parallax background layers and wire up a playable 16-bit game in under 30 minutes. (Source: https://x.com/PicardParis/status/2133259181268615501)</summary>
-  </entry>
-  <entry>
-    <title>Gemini API &amp; AI Studio › Decisions API: Decisions API recap: question types and an agent-friendly guide</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133468323325325703"/>
-    <link rel="related" href="https://x.com/_philschmid/status/2133468323325325703"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133468323325325703</id>
-    <published>2026-12-17T07:44:20Z</published>
-    <updated>2026-12-17T04:56:29-07:00</updated>
-    <author><name>@_philschmid</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Feed the Decisions guide to your agent as Markdown: The Decisions API guide has 9 multimodal examples and is agent friendly: add .md to the URL to get a Markdown version for your coding agent.
-• Know the limits of each question type: choice questions take 2 to 255 fixed options; score questions are an ordered rubric with 2 to 10 levels recommended; noul is a yes/no gate. One pass can answer 1,000 questions with 0 output tokens, over text, image, video, audio or PDF. (Source: https://x.com/_philschmid/status/2133468323325325703)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-28T05:02:32-07:00",
+ "last_run": "2026-12-29T04:58:17-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -151,6 +151,14 @@
    "window": "2026-12-27/2026-12-28",
    "tips_added": 9,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29",
+   "window": "2026-12-28/2026-12-29",
+   "tips_added": 5,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -7036,6 +7044,98 @@
    ],
    "added_at": "2026-12-28T05:02:32-07:00",
    "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137731721760227552",
+   "posted_at": "2026-12-29T02:05:34Z",
+   "author": "GeminiApp",
+   "date": "2026-12-28",
+   "topic": "Gemini app",
+   "subcategory": "Image styles & editing",
+   "title": "Restyle a photo from the Images tab without writing a long prompt",
+   "tip": "In the Gemini app, select the Images tab, or choose Create images from the + menu, to apply a whole new aesthetic to your photos without complex prompting.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/GeminiApp/status/2137731721760227552",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29",
+   "source_id": "x-2137731721760227552"
+  },
+  {
+   "id": "x-2137613300477182464-v0014",
+   "posted_at": "2026-12-28T18:15:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-28",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Start a Google Pics design from the Inspiration Gallery instead of a blank prompt",
+   "tip": "Open Google Pics (pics.new on desktop), filter the Inspiration Gallery with the category tabs (for example Posters), and click a design to use it as a style reference. Then describe your idea in the box (\"Describe your idea, or drop an image to match this style\"), and Nano Banana 3 generates several variations in that style that you can pick from in the left sidebar.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2137613300477182464",
+   "source_id": "x-2137613300477182464",
+   "video_timestamp": "0:14",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137613300477182464-v0036",
+   "posted_at": "2026-12-28T18:15:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-28",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Queue several region edits in Google Pics and apply them in one pass",
+   "tip": "Drag a selection box over part of the image, type the edit for that area (use + to attach a reference image, such as Import from Photos), and click Add. Repeat for other areas, then click Apply 2 edits (the count matches your queue) to regenerate once with all changes.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2137613300477182464",
+   "source_id": "x-2137613300477182464",
+   "video_timestamp": "0:36",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137613300477182464-v0051",
+   "posted_at": "2026-12-28T18:15:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-28",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Fix poster text in Google Pics without regenerating the image",
+   "tip": "Hover over generated text on the canvas, choose Edit text, type the new copy and click Save. Text changes apply directly, so you can correct dates and titles without spending an AI edit.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2137613300477182464",
+   "source_id": "x-2137613300477182464",
+   "video_timestamp": "0:51",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137549885301739524-v0021",
+   "posted_at": "2026-12-28T14:03:01Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-28",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Ask Gmail Live by voice for what's due, flight gates, and team reminders",
+   "tip": "In the Gmail mobile app, tap Ask Gmail and speak your question instead of searching or reading threads: for example \"Is there anything urgent due today?\", \"Can you check on what's due next week?\", \"What terminal and gate is my flight going out of today?\", or \"Did I get any reminders from my VA or my team?\". Gemini scans your inbox and answers aloud with a written transcript. Gmail Live is available on paid Google Workspace and Google One plans in the US.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2137549885301739524",
+   "source_id": "x-2137549885301739524",
+   "video_timestamp": "0:21",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
   }
  ],
  "sources": [
@@ -9249,6 +9349,48 @@
    "date": "2026-12-28",
    "added_at": "2026-12-28T05:02:32-07:00",
    "edition": "2026-12-28"
+  },
+  {
+   "type": "video",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Google Pics Inspiration Gallery: start from a style, then batch edits (video)",
+   "duration_s": 86,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "1:25 screen recording: filter the Google Pics Inspiration Gallery to Posters, use a design as a style reference to generate a sneaker launch poster with Nano Banana 3, queue two region edits (one with an imported reference photo) and apply them together, edit poster text inline, and add a final glow effect. Ends with pics.new.",
+   "id": "x-2137613300477182464",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2137613300477182464",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "type": "video",
+   "topic": "Gemini in Workspace",
+   "subcategory": "Gmail, Docs & Sheets",
+   "title": "Gmail Live, built with Gemini: a creator asks her inbox hands-free (video)",
+   "duration_s": 62,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "1:02 vertical montage of a creative entrepreneur using Gmail Live on her phone: tapping Ask Gmail, asking about urgent tasks, next week's deadlines, her flight's terminal and gate, and reminders from her team, with spoken and written answers. Availability note: paid Google Workspace and Google One plans in the US.",
+   "id": "x-2137549885301739524",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2137549885301739524",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2137731721760227552",
+   "type": "post",
+   "title": null,
+   "author": "GeminiApp",
+   "url": "https://x.com/GeminiApp/status/2137731721760227552",
+   "date": "2026-12-28",
+   "added_at": "2026-12-29T04:58:17-07:00",
+   "edition": "2026-12-29"
   }
  ],
  "schema_version": 2
