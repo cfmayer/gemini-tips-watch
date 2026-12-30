@@ -5,8 +5,37 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-29T04:58:17-07:00</updated>
+  <updated>2026-12-30T05:01:59-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Antigravity › Skills &amp; plugins: Antigravity: File Viewer on desktop, sandbox forking, MCP Apps and synced plugins (thread with 2 clips)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2138005673271075090"/>
+    <link rel="related" href="https://x.com/antigravity/status/2138005673271075090"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2138005673271075090</id>
+    <published>2026-12-29T20:14:16Z</published>
+    <updated>2026-12-30T05:01:59-07:00</updated>
+    <author><name>@antigravity</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>Four updates for remote agents across web and desktop, available for personal Google Accounts on the web and in the latest app. Includes a 14s clip of the Enhanced File Viewer (Raw/Preview toggle, CSV table, SVG annotate toolbar) and a 12s clip of Fork in New Sandbox, both watched.
+• Use interactive MCP Apps inside remote agent chats: Connected MCP plugins in remote agents on the web can now show live dashboards, previews and tool UIs right in the remote browser chat and side panel, so you interact with them instead of reading raw JSON or text output.
+• Install a Marketplace plugin once and it follows you between desktop and web: Install and sign in to a Marketplace plugin once, and it stays synced across the Antigravity app and remote agents on the web. Synced plugins that include hooks pause for local review before they activate on desktop, so check and approve them there.
+• 0:01 Preview remote-agent files richly in the Antigravity desktop app: Rich side-panel previews of files from remote agents (HTML, charts, tables, Markdown, notebooks, images and SVGs) now work in the Antigravity desktop app as well as on the web. Open a file from the Artifacts panel and flip the Raw/Preview toggle to see an HTML dashboard rendered with interactive charts; CSVs open as formatted tables, and SVGs get an image toolbar (Annotate, Pan, zoom, Fit, 1:1) where you can drag to select a region to comment on. Use the Filter files box to narrow the file list. Also live for Workspace and Enterprise plans in the app.
+• 0:01 Fork a remote session into a new sandbox to try an alternative in parallel: In a remote agent chat on the web, click the Fork in New Sandbox icon (a branching arrow) under an agent message. It starts a new sandbox that copies artifacts and uncommitted edits from the running one and keeps the chat history, so you can ask the fork for a different direction (for example &quot;Try a compact dark-mode layout instead&quot;) while the original agent keeps working. (Source: https://x.com/antigravity/status/2138005673271075090)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Firebase &amp; app stacks: Building a cooking assistant with Firebase AI Logic (Gemini Live + function calling on Android)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137971980162801830"/>
+    <link rel="related" href="https://x.com/Firebase/status/2137971980162801830"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2137971980162801830</id>
+    <published>2026-12-29T18:00:16Z</published>
+    <updated>2026-12-30T05:01:59-07:00</updated>
+    <author><name>@Firebase</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Keep the Gemini Live model name and prompt in Remote Config: In a Firebase AI Logic Live app, store the live model name and the system-instruction template in Firebase Remote Config, then fill placeholders such as {{title}} and {{ingredients}} at runtime with the current context. You can switch models or rewrite the prompt without users installing a new app version. Firebase recommends Server Prompt Templates for protecting model config and prompts, but templates don&#x27;t support bidirectional streaming yet.
+• Throttle camera frames sent to a Gemini Live session: When streaming video to a Gemini Live model from Android, send at most one frame per second: compress each bitmap to JPEG (quality 80 in the example) and pass it to liveSession.sendVideoRealtime. Request CAMERA and RECORD_AUDIO permissions, and declare the camera feature with android:required=&quot;false&quot; so devices without a camera can still install the app.
+• Let a Gemini Live assistant change app state with function calling: Declare a tool with FunctionDeclaration (for example addIngredientToGroceryList with an ingredient string parameter), pass it in tools when creating the liveModel, and tell the model in the system instructions when to call it. Start the session with a handler that checks functionCall.name, performs the action (here writing the item to the signed-in user&#x27;s grocery list) and returns a FunctionResponsePart with a result message.
+• Turn on App Check before shipping a Firebase AI Logic app: Firebase AI Logic client SDKs manage the secure streaming connection for Gemini Live, so you don&#x27;t need your own backend or WebSocket handling. Before going to production, add App Check (with Firebase Authentication) so only your legitimate app on untampered devices can call your Firebase backend, protecting against billing fraud, app impersonation and data poisoning. (Source: https://x.com/Firebase/status/2137971980162801830)</summary>
+  </entry>
   <entry>
     <title>Gemini app › Image styles &amp; editing: Restyle a photo from the Images tab without writing a long prompt</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2137731721760227552"/>
@@ -762,32 +791,5 @@
     <author><name>@GeminiApp</name></author>
     <category term="edition-2026-12-18"/>
     <summary>• Connect Gmail, Photos, Drive, Calendar, and Maps in Gemini agent: Tap Agent in Gemini&#x27;s left menu (free for eligible users in the U.S., Canada, Australia, and South Korea on Android, iOS, web, macOS, and Windows) to catch expiring credits buried in old emails, pair reminders with documents pulled from Google Photos, file a photographed document into the right Google Drive folder, or pull nearby Google Maps ideas ahead of a trip. (Source: https://x.com/GeminiApp/status/2133623342573949182)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Architecture: Google Developer Knowledge API &amp; MCP with unauthenticated access</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133608662740418984"/>
-    <link rel="related" href="https://x.com/rseroter/status/2133608662740418984"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133608662740418984</id>
-    <published>2026-12-17T17:02:00Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@rseroter</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Access 25 Google doc sets via Developer Knowledge API and MCP with no auth: Point your coding agent at Google&#x27;s Developer Knowledge API or MCP server without authentication to search and fetch up-to-date Markdown across 25 Google developer doc sets using documents.searchDocumentChunks, documents.get, documents.batchGet, and citation-grounded answerQuery. (Source: https://x.com/rseroter/status/2133608662740418984)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; workflows › Evaluating outputs: 7 practical ways to review massive agent-generated PRs (YK Sugi, X article)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133604470655180843"/>
-    <link rel="related" href="https://x.com/GoogleCloudTech/status/2133604470655180843"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133604470655180843</id>
-    <published>2026-12-17T16:45:20Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@GoogleCloudTech</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Run parallel AI code reviewers with severity voting: Before opening a massive agent-generated PR, run multiple automated AI reviewers in parallel and have them vote on severity so only issues multiple reviewers agree on get flagged, cutting single-reviewer noise.
-• Interrogate massive diffs interactively in Antigravity: Instead of reading thousands of generated lines sequentially, open the PR in Antigravity and ask targeted questions against the diff—how data flow changes across modified modules, why a state transition holds, or whether a function can be simplified—alongside a side-by-side diff of the riskiest modules.
-• Audit test coverage through a generated TESTING.md first: Have your AI assistant generate a TESTING.md summarizing every test suite run in the PR, what behaviors each suite verifies, and how tests executed. Scan TESTING.md for missing edge cases or mocked-out assertions, then open only the questionable test files.
-• Inspect PR architecture visually with repo-walkthrough: Turn a large PR diff or repository into an interactive dependency graph and video walkthrough with the open-source repo-walkthrough tool so you can trace how files connect and catch structural issues before merging.
-• Run parallel Gemini sub-agents for multi-viewport visual QA: Launch your web app across phone, tablet, and laptop viewports simultaneously and have Gemini sub-agents inspect screenshots and video recordings in parallel; let a coordinator agent filter false positives and surface only actionable UI defects.
-• Use audio review and a final cleanup pass on huge PRs: Reduce reading fatigue by converting long PR notes into an audio-review webpage with per-paragraph playback and completion checkboxes, then finish with a dedicated prompt asking your AI assistant to simplify over-engineered code, remove dead code and unused imports, and add varied-type data tests. (Source: https://x.com/GoogleCloudTech/status/2133604470655180843)</summary>
   </entry>
 </feed>
