@@ -5,8 +5,47 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/gemini-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/"/>
   <id>https://cfmayer.github.io/gemini-tips-watch/</id>
-  <updated>2026-12-30T05:01:59-07:00</updated>
+  <updated>2026-12-31T05:01:53-07:00</updated>
   <author><name>Gemini Tips Watch</name></author>
+  <entry>
+    <title>Nano Banana 3 &amp; images › In Antigravity &amp; Workspace: Nano Banana 3 in Google Pics: detach, swap, add and mock up (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2138360725571596507"/>
+    <link rel="related" href="https://x.com/GoogleWorkspace/status/2138360725571596507"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2138360725571596507</id>
+    <published>2026-12-30T19:45:00Z</published>
+    <updated>2026-12-31T05:01:53-07:00</updated>
+    <author><name>@GoogleWorkspace</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>1:45 screen recording: start a travel book cover from a Posters style reference, change the background for a selected area, detach the cyclist and replace it with an uploaded image, add foreground leaves with Generate with Gemini, make the scene feel like summer, edit the cover text inline, then turn the cover into a studio product photo. Ends with pics.new.
+• 0:33 Detach a subject in Google Pics and swap in your own image: Click a person or object in the image; after Detecting objects... a menu offers Remove, Replace and Detach. Choose Detach to lift it onto its own editable layer, then use + Add &gt; Upload from computer (or Add from Drive / Import from Photos) to replace it with your file, and click Apply 1 edit. The rest of the image stays as it was.
+• 0:51 Add a new element exactly where you draw it in Google Pics: Choose + Add &gt; Generate with Gemini, draw a box where the new item should go, and describe it (for example &quot;Add some foreground leaves&quot;). Only that area is generated.
+• 1:29 Turn a finished flat design into a product mockup: When the design is done, use the main prompt box to recast the whole image, for example &quot;Create a product photo for the pre-order of the book in a professional studio&quot;, to turn a flat book cover into a photographed 3D product shot. (Source: https://x.com/GoogleWorkspace/status/2138360725571596507)</summary>
+  </entry>
+  <entry>
+    <title>Antigravity › Agents &amp; /swarm: Multi-agent modes in Antigravity: /swarm vs. /teamwork (diagram)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2138345622813991140"/>
+    <link rel="related" href="https://x.com/DynamicWebPaige/status/2138345622813991140"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2138345622813991140</id>
+    <published>2026-12-30T18:44:59Z</published>
+    <updated>2026-12-31T05:01:53-07:00</updated>
+    <author><name>@DynamicWebPaige</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>Answer to a reader asking when to use which, with a comparison chart citing the Antigravity documentation: flat live-steered message board vs. spec-first milestone hierarchy.
+• Pick /swarm or /teamwork by the shape of the job: /swarm starts right away with no setup: a @coordinator, workers and a @verifier share one message board and coordinate through @mentions, the verifier checks diffs and tests live, you can steer while it runs, and idle workers wait at zero token cost until someone mentions them. Use it for independent files, tests or parallel lookups that take minutes. /teamwork opens with a short scoping interview and a written spec you approve, then an orchestrator sends milestone sub-teams (workers plus a critic) and an independent auditor checks the criteria at the end. Use it for multi-milestone builds, migrations and deep research that run for hours or days, mostly on their own. (Source: https://x.com/DynamicWebPaige/status/2138345622813991140)</summary>
+  </entry>
+  <entry>
+    <title>ADK &amp; Google Cloud › Firebase &amp; app stacks: Native spend caps in the Firebase console, including Gemini Developer API (video)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2138319205308977608"/>
+    <link rel="related" href="https://x.com/Firebase/status/2138319205308977608"/>
+    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2138319205308977608</id>
+    <published>2026-12-30T17:00:01Z</published>
+    <updated>2026-12-31T05:01:53-07:00</updated>
+    <author><name>@Firebase</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>3:03 tutorial by Firebase DevRel: find Service-level spend caps under Usage and billing &gt; Account and budgets (Blaze plan), set a monthly cap on Gemini Developer API (AI Logic), get 50%/80% alert emails, see the Service paused state at 100%, lift the cap to resume (up to an hour), and handle paused-service errors in the client.
+• 0:28 Cap monthly Gemini Developer API spend in the Firebase console: On the Blaze (pay as you go) plan, click the gear next to Project Overview &gt; Usage and billing &gt; Account and budgets tab, and scroll to Service-level spend caps. Type a monthly limit next to Gemini Developer API (AI Logic) or Agent Platform API (AI Logic) (Cloud Run for App Hosting and Functions are listed too) and click Configure. Billing admins get email alerts at 50% and 80% of the cap.
+• 1:25 Know what a hit spend cap does and how to resume: At 100% of the cap the service is paused: the console shows Service paused under the limit and a project banner warns that committed spend such as committed use discounts (CUDs) is paused too. To resume, click Lift next to the service under Service-level spend caps; it can take up to an hour for the service to come back. Handle the resulting errors in your client so the app degrades gracefully while paused. (Source: https://x.com/Firebase/status/2138319205308977608)</summary>
+  </entry>
   <entry>
     <title>Antigravity › Skills &amp; plugins: Antigravity: File Viewer on desktop, sandbox forking, MCP Apps and synced plugins (thread with 2 clips)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2138005673271075090"/>
@@ -757,39 +796,5 @@
     <author><name>@rseroter</name></author>
     <category term="edition-2026-12-18"/>
     <summary>• Grade sandbox agent outcomes with Harbor on the Gemini platform: Use the preview of Harbor support in the Google Cloud Gemini platform Evaluation Service to test agents against actual container outcomes rather than chat replies or logs: package each task with instruction.md, environment/Dockerfile, task.toml, and a post-run tests/test.sh verifier. (Source: https://x.com/rseroter/status/2133645910496436310)</summary>
-  </entry>
-  <entry>
-    <title>Gemini in Workspace › Gmail, Docs &amp; Sheets: Turn Docs, PDFs, or Word files into videos in Google Vids (video)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133634586261262414"/>
-    <link rel="related" href="https://x.com/GoogleWorkspace/status/2133634586261262414"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133634586261262414</id>
-    <published>2026-12-17T18:45:01Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@GoogleWorkspace</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Desktop UI demo of Google Vids Docs to video: pick a Drive document, choose video type (Summary), duration (1 min), and visual style (3D illustration), then review/edit the Gemini-generated script and AI voiceover before creating.
-• 0:04 Turn Docs, PDFs, or Word files into narrated videos in Google Vids: On desktop in Google Vids, choose Docs to video, pick a Google Doc, PDF, or Word file from Drive, set the video type (such as Summary), duration, and visual style (for example, 3D illustration), then review and edit the Gemini-generated scene script and AI voiceover before clicking Create. (Source: https://x.com/GoogleWorkspace/status/2133634586261262414)</summary>
-  </entry>
-  <entry>
-    <title>ADK &amp; Google Cloud › Firebase &amp; app stacks: Firebase AI Logic SDK adds Nano Banana 3 image generation</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133629243128938661"/>
-    <link rel="related" href="https://x.com/Firebase/status/2133629243128938661"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133629243128938661</id>
-    <published>2026-12-17T18:23:47Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@Firebase</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Generate and edit images in-app with Nano Banana 3 in Firebase AI Logic: Call model gemini-nano-banana-3 through the Firebase AI Logic SDKs for image generation and conversational editing directly from mobile and web apps (billing required; gemini-4-hydrogen stays available without billing for general multimodal tasks). (Source: https://x.com/Firebase/status/2133629243128938661)</summary>
-  </entry>
-  <entry>
-    <title>Gemini app › Gemini agent &amp; Live: Real-world Gemini agent workflows across Google apps (thread)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/gemini-tips-watch/#s-x-2133623342573949182"/>
-    <link rel="related" href="https://x.com/GeminiApp/status/2133623342573949182"/>
-    <id>https://cfmayer.github.io/gemini-tips-watch/#s-x-2133623342573949182</id>
-    <published>2026-12-17T18:01:06Z</published>
-    <updated>2026-12-18T05:04:43-07:00</updated>
-    <author><name>@GeminiApp</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Connect Gmail, Photos, Drive, Calendar, and Maps in Gemini agent: Tap Agent in Gemini&#x27;s left menu (free for eligible users in the U.S., Canada, Australia, and South Korea on Android, iOS, web, macOS, and Windows) to catch expiring credits buried in old emails, pair reminders with documents pulled from Google Photos, file a photographed document into the right Google Drive folder, or pull nearby Google Maps ideas ahead of a trip. (Source: https://x.com/GeminiApp/status/2133623342573949182)</summary>
   </entry>
 </feed>

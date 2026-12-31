@@ -8,7 +8,7 @@
   "keep_rule": "Gemini and Google-AI-tooling",
   "scope_note": "Only Gemini and Google AI tooling is covered here. Tips about Claude, ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Gemini, Antigravity or another Google AI product."
  },
- "last_run": "2026-12-30T05:01:59-07:00",
+ "last_run": "2026-12-31T05:01:53-07:00",
  "window": {
   "start": "2026-12-04",
   "end": "2026-12-11"
@@ -167,6 +167,14 @@
    "window": "2026-12-29T11:55:00Z/2026-12-30T12:00:00Z",
    "tips_added": 8,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31",
+   "window": "2026-12-30T12:00:00Z/2026-12-31T12:00:00Z",
+   "tips_added": 6,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -7290,6 +7298,117 @@
    ],
    "added_at": "2026-12-30T05:01:59-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138345622813991140",
+   "posted_at": "2026-12-30T18:44:59Z",
+   "author": "DynamicWebPaige",
+   "date": "2026-12-30",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Pick /swarm or /teamwork by the shape of the job",
+   "tip": "/swarm starts right away with no setup: a @coordinator, workers and a @verifier share one message board and coordinate through @mentions, the verifier checks diffs and tests live, you can steer while it runs, and idle workers wait at zero token cost until someone mentions them. Use it for independent files, tests or parallel lookups that take minutes. /teamwork opens with a short scoping interview and a written spec you approve, then an orchestrator sends milestone sub-teams (workers plus a critic) and an independent auditor checks the criteria at the end. Use it for multi-milestone builds, migrations and deep research that run for hours or days, mostly on their own.",
+   "source_type": "post",
+   "tags": [],
+   "source_url": "https://x.com/DynamicWebPaige/status/2138345622813991140",
+   "source_id": "x-2138345622813991140",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138360725571596507-v0033",
+   "posted_at": "2026-12-30T19:45:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-30",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Detach a subject in Google Pics and swap in your own image",
+   "tip": "Click a person or object in the image; after Detecting objects... a menu offers Remove, Replace and Detach. Choose Detach to lift it onto its own editable layer, then use + Add > Upload from computer (or Add from Drive / Import from Photos) to replace it with your file, and click Apply 1 edit. The rest of the image stays as it was.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2138360725571596507",
+   "source_id": "x-2138360725571596507",
+   "video_timestamp": "0:33",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138360725571596507-v0051",
+   "posted_at": "2026-12-30T19:45:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-30",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Add a new element exactly where you draw it in Google Pics",
+   "tip": "Choose + Add > Generate with Gemini, draw a box where the new item should go, and describe it (for example \"Add some foreground leaves\"). Only that area is generated.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2138360725571596507",
+   "source_id": "x-2138360725571596507",
+   "video_timestamp": "0:51",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138360725571596507-v0129",
+   "posted_at": "2026-12-30T19:45:00Z",
+   "author": "GoogleWorkspace",
+   "date": "2026-12-30",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Turn a finished flat design into a product mockup",
+   "tip": "When the design is done, use the main prompt box to recast the whole image, for example \"Create a product photo for the pre-order of the book in a professional studio\", to turn a flat book cover into a photographed 3D product shot.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/GoogleWorkspace/status/2138360725571596507",
+   "source_id": "x-2138360725571596507",
+   "video_timestamp": "1:29",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138319205308977608-v0028",
+   "posted_at": "2026-12-30T17:00:01Z",
+   "author": "Firebase",
+   "date": "2026-12-30",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Cap monthly Gemini Developer API spend in the Firebase console",
+   "tip": "On the Blaze (pay as you go) plan, click the gear next to Project Overview > Usage and billing > Account and budgets tab, and scroll to Service-level spend caps. Type a monthly limit next to Gemini Developer API (AI Logic) or Agent Platform API (AI Logic) (Cloud Run for App Hosting and Functions are listed too) and click Configure. Billing admins get email alerts at 50% and 80% of the cap.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2138319205308977608",
+   "source_id": "x-2138319205308977608",
+   "video_timestamp": "0:28",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138319205308977608-v0125",
+   "posted_at": "2026-12-30T17:00:01Z",
+   "author": "Firebase",
+   "date": "2026-12-30",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Know what a hit spend cap does and how to resume",
+   "tip": "At 100% of the cap the service is paused: the console shows Service paused under the limit and a project banner warns that committed spend such as committed use discounts (CUDs) is paused too. To resume, click Lift next to the service under Service-level spend caps; it can take up to an hour for the service to come back. Handle the resulting errors in your client so the app degrades gracefully while paused.",
+   "source_type": "video",
+   "tags": [
+    "video"
+   ],
+   "source_url": "https://x.com/Firebase/status/2138319205308977608",
+   "source_id": "x-2138319205308977608",
+   "video_timestamp": "1:25",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
   }
  ],
  "sources": [
@@ -9570,6 +9689,51 @@
    "date": "2026-12-29",
    "added_at": "2026-12-30T05:01:59-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "type": "post",
+   "topic": "Antigravity",
+   "subcategory": "Agents & /swarm",
+   "title": "Multi-agent modes in Antigravity: /swarm vs. /teamwork (diagram)",
+   "summary": "Answer to a reader asking when to use which, with a comparison chart citing the Antigravity documentation: flat live-steered message board vs. spec-first milestone hierarchy.",
+   "id": "x-2138345622813991140",
+   "author": "DynamicWebPaige",
+   "url": "https://x.com/DynamicWebPaige/status/2138345622813991140",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "topic": "Nano Banana 3 & images",
+   "subcategory": "In Antigravity & Workspace",
+   "title": "Nano Banana 3 in Google Pics: detach, swap, add and mock up (video)",
+   "duration_s": 106,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "1:45 screen recording: start a travel book cover from a Posters style reference, change the background for a selected area, detach the cyclist and replace it with an uploaded image, add foreground leaves with Generate with Gemini, make the scene feel like summer, edit the cover text inline, then turn the cover into a studio product photo. Ends with pics.new.",
+   "id": "x-2138360725571596507",
+   "author": "GoogleWorkspace",
+   "url": "https://x.com/GoogleWorkspace/status/2138360725571596507",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "topic": "ADK & Google Cloud",
+   "subcategory": "Firebase & app stacks",
+   "title": "Native spend caps in the Firebase console, including Gemini Developer API (video)",
+   "duration_s": 183,
+   "has_local_copy": true,
+   "summary_status": "done",
+   "summary": "3:03 tutorial by Firebase DevRel: find Service-level spend caps under Usage and billing > Account and budgets (Blaze plan), set a monthly cap on Gemini Developer API (AI Logic), get 50%/80% alert emails, see the Service paused state at 100%, lift the cap to resume (up to an hour), and handle paused-service errors in the client.",
+   "id": "x-2138319205308977608",
+   "author": "Firebase",
+   "url": "https://x.com/Firebase/status/2138319205308977608",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:01:53-07:00",
+   "edition": "2026-12-31"
   }
  ],
  "schema_version": 2
